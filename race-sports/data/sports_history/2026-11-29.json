@@ -1931,7 +1931,7 @@
       "start_label": "16:30",
       "start_timestamp": 1795937400,
       "time_known": true,
-      "status": "SCHEDULED",
+      "status": "FINAL",
       "title": "인천 vs 강원",
       "home": "인천",
       "away": "강원",
@@ -1976,7 +1976,16 @@
         "min_team_games": 5
       },
       "model_validated": true,
-      "model_state": "VALIDATED_HOLDOUT"
+      "model_state": "VALIDATED_HOLDOUT",
+      "result": {
+        "official": true,
+        "status": "CONFIRMED",
+        "home_score": 1,
+        "away_score": 4,
+        "winner_key": "AWAY",
+        "source": "KLEAGUE_OFFICIAL",
+        "updated_at": "2026-11-29T19:18:23.770329+09:00"
+      }
     },
     {
       "id": "SPORTS-SOCCER-401875031",
@@ -3010,7 +3019,7 @@
     },
     "performance": {
       "version": "SPORTS_TOP3_PERFORMANCE_V5_PENDING_SOURCE_RECHECK",
-      "updated_at": "2026-11-29T18:28:36+09:00",
+      "updated_at": "2026-11-29T19:18:26+09:00",
       "summary": {
         "overall": {
           "picks": 46,
@@ -3398,7 +3407,7 @@
     },
     "oos_probability_report": {
       "version": "SPORTS_TOP3_PROBABILITY_REPORT_V1_TRUE_OOS_WILSON95",
-      "generated_at": "2026-11-29T18:28:36+09:00",
+      "generated_at": "2026-11-29T19:18:27+09:00",
       "overall": {
         "observed": 551,
         "evaluated": 464,
@@ -3982,5 +3991,23 @@
     "errors": [],
     "updated_at": "2026-11-29T18:23:08.690358+09:00",
     "status_contract": "PASS_ONLY_WHEN_AT_LEAST_ONE_EVENT_ENRICHED; NO_ELIGIBLE_LEAGUE_AND_NO_MATCH_ARE_NON_ERROR_STATES"
+  },
+  "fast_results": {
+    "version": "SPORTS_FAST_RESULTS_V1_RESULT_ONLY",
+    "updated_at": "2026-11-29T19:18:21+09:00",
+    "polled_sports": [
+      "SOCCER"
+    ],
+    "field_changes": 2,
+    "providers": [
+      {
+        "sport": "SOCCER",
+        "status": "PASS",
+        "matched": 11,
+        "field_changes": 2,
+        "provider": "ESPN_PUBLIC+KLEAGUE_OFFICIAL"
+      }
+    ],
+    "policy": "RESULT_ONLY_DELTA; CURRENT_EVENT_IDS_ONLY; NO_EVENT_INSERT; NO_ODDS_OR_MODEL_MUTATION; NO_STATUS_DOWNGRADE"
   }
 }
