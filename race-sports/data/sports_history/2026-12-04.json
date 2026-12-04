@@ -1,7 +1,7 @@
 {
   "date": "2026-12-04",
-  "time": "11:02:18",
-  "generated_at": "2026-12-04T11:02:18.351119+09:00",
+  "time": "14:55:15",
+  "generated_at": "2026-12-04T14:55:15.132279+09:00",
   "domain": "SPORTS",
   "source_contract": "CONFIGURED_TOP_TIER_SOURCE_LABELED",
   "enabled_sports": [
@@ -62,7 +62,7 @@
     {
       "provider": "SPORTS_ODDS_MULTIBOOK",
       "sport": "ALL",
-      "status": "PARTIAL",
+      "status": "NO_ELIGIBLE_LEAGUE",
       "plan_mode": "AMATEUR_LEAGUE_AWARE",
       "events_enriched": 0,
       "outcomes_enriched": 0,
@@ -86,6 +86,19 @@
           "events": 0
         },
         {
+          "sport": "BASKETBALL",
+          "status": "SKIP",
+          "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+          "local_scheduled_competitions": [
+            "KBL"
+          ],
+          "unsupported_on_amateur": [
+            "KBL"
+          ],
+          "league_ids": [],
+          "events": 0
+        },
+        {
           "sport": "VOLLEYBALL",
           "status": "SKIP",
           "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
@@ -95,16 +108,8 @@
           "events": 0
         }
       ],
-      "errors": [
-        {
-          "sport": "BASKETBALL",
-          "league_ids": [
-            "NBA"
-          ],
-          "error": "HTTP_429: {\"success\":false,\"error\":\"Rate limit exceeded\"}"
-        }
-      ],
-      "updated_at": "2026-12-04T11:02:27.776233+09:00",
+      "errors": [],
+      "updated_at": "2026-12-04T14:55:21.262910+09:00",
       "status_contract": "PASS_ONLY_WHEN_AT_LEAST_ONE_EVENT_ENRICHED; NO_ELIGIBLE_LEAGUE_AND_NO_MATCH_ARE_NON_ERROR_STATES"
     }
   ],
@@ -135,7 +140,7 @@
           "odds_source": "ESPN_PUBLIC_ODDS",
           "odds_provider": "DraftKings",
           "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
-          "odds_updated_at": "2026-12-04T11:02:19.180801+09:00",
+          "odds_updated_at": "2026-12-04T14:55:15.715088+09:00",
           "odds_data_state": "FRESH",
           "name_ko": "토트넘 홋스퍼",
           "model_p": 0.47079106755209416,
@@ -149,7 +154,7 @@
           "odds_source": "ESPN_PUBLIC_ODDS",
           "odds_provider": "DraftKings",
           "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
-          "odds_updated_at": "2026-12-04T11:02:19.180801+09:00",
+          "odds_updated_at": "2026-12-04T14:55:15.715088+09:00",
           "odds_data_state": "FRESH",
           "name_ko": "무승부",
           "model_p": 0.2395261955498011,
@@ -163,7 +168,7 @@
           "odds_source": "ESPN_PUBLIC_ODDS",
           "odds_provider": "DraftKings",
           "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
-          "odds_updated_at": "2026-12-04T11:02:19.180801+09:00",
+          "odds_updated_at": "2026-12-04T14:55:15.715088+09:00",
           "odds_data_state": "FRESH",
           "name_ko": "풀럼",
           "model_p": 0.2896827368981047,
@@ -182,7 +187,7 @@
         "away_score": 1,
         "winner_key": "DRAW",
         "source": "ESPN_PUBLIC",
-        "updated_at": "2026-12-04T11:02:18.627890+09:00"
+        "updated_at": "2026-12-04T14:55:15.307568+09:00"
       },
       "odds_source": "ESPN_PUBLIC_ODDS",
       "odds_provider": "DraftKings",
@@ -217,7 +222,7 @@
       "start_label": "09:30",
       "start_timestamp": 1796344200,
       "time_known": true,
-      "status": "LIVE",
+      "status": "FINAL",
       "title": "Miami Heat vs Washington Wizards",
       "home": "Miami Heat",
       "away": "Washington Wizards",
@@ -228,9 +233,9 @@
           "name": "Miami Heat",
           "odds": 1.2364,
           "odds_source": "ESPN_PUBLIC_ODDS",
-          "odds_provider": "DraftKings",
+          "odds_provider": "Draft Kings",
           "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
-          "odds_updated_at": "2026-12-04T11:02:21.887196+09:00",
+          "odds_updated_at": "2026-12-04T14:55:17.207410+09:00",
           "odds_data_state": "FRESH",
           "name_ko": "마이애미 히트",
           "model_p": 0.8058189512037396,
@@ -242,9 +247,9 @@
           "name": "Washington Wizards",
           "odds": 4.31,
           "odds_source": "ESPN_PUBLIC_ODDS",
-          "odds_provider": "DraftKings",
+          "odds_provider": "Draft Kings",
           "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
-          "odds_updated_at": "2026-12-04T11:02:21.887196+09:00",
+          "odds_updated_at": "2026-12-04T14:55:17.207410+09:00",
           "odds_data_state": "FRESH",
           "name_ko": "워싱턴 위저즈",
           "model_p": 0.19418104879626047,
@@ -256,12 +261,17 @@
       "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
       "data_state": "FRESH",
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261203",
-      "score": {
-        "home": 57,
-        "away": 73
+      "result": {
+        "official": false,
+        "status": "CONFIRMED",
+        "home_score": 125,
+        "away_score": 121,
+        "winner_key": "HOME",
+        "source": "ESPN_PUBLIC",
+        "updated_at": "2026-12-04T14:55:17.094028+09:00"
       },
       "odds_source": "ESPN_PUBLIC_ODDS",
-      "odds_provider": "DraftKings",
+      "odds_provider": "Draft Kings",
       "odds_state": "SOURCE_LABELED_MARKET",
       "odds_data_state": "FRESH",
       "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910086",
@@ -293,7 +303,7 @@
       "start_label": "10:00",
       "start_timestamp": 1796346000,
       "time_known": true,
-      "status": "LIVE",
+      "status": "FINAL",
       "title": "Chicago Bulls vs Cleveland Cavaliers",
       "home": "Chicago Bulls",
       "away": "Cleveland Cavaliers",
@@ -304,9 +314,9 @@
           "name": "Chicago Bulls",
           "odds": 2.57,
           "odds_source": "ESPN_PUBLIC_ODDS",
-          "odds_provider": "DraftKings",
+          "odds_provider": "Draft Kings",
           "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
-          "odds_updated_at": "2026-12-04T11:02:21.848623+09:00",
+          "odds_updated_at": "2026-12-04T14:55:17.238316+09:00",
           "odds_data_state": "FRESH",
           "name_ko": "시카고 불스",
           "model_p": 0.45642177927103783,
@@ -318,9 +328,9 @@
           "name": "Cleveland Cavaliers",
           "odds": 1.5319,
           "odds_source": "ESPN_PUBLIC_ODDS",
-          "odds_provider": "DraftKings",
+          "odds_provider": "Draft Kings",
           "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
-          "odds_updated_at": "2026-12-04T11:02:21.848623+09:00",
+          "odds_updated_at": "2026-12-04T14:55:17.238316+09:00",
           "odds_data_state": "FRESH",
           "name_ko": "클리블랜드 캐벌리어스",
           "model_p": 0.5435782207289621,
@@ -332,12 +342,17 @@
       "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
       "data_state": "FRESH",
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261203",
-      "score": {
-        "home": 52,
-        "away": 50
+      "result": {
+        "official": false,
+        "status": "CONFIRMED",
+        "home_score": 104,
+        "away_score": 116,
+        "winner_key": "AWAY",
+        "source": "ESPN_PUBLIC",
+        "updated_at": "2026-12-04T14:55:17.094056+09:00"
       },
       "odds_source": "ESPN_PUBLIC_ODDS",
-      "odds_provider": "DraftKings",
+      "odds_provider": "Draft Kings",
       "odds_state": "SOURCE_LABELED_MARKET",
       "odds_data_state": "FRESH",
       "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910087",
@@ -369,7 +384,7 @@
       "start_label": "12:00",
       "start_timestamp": 1796353200,
       "time_known": true,
-      "status": "SCHEDULED",
+      "status": "FINAL",
       "title": "Portland Trail Blazers vs Utah Jazz",
       "home": "Portland Trail Blazers",
       "away": "Utah Jazz",
@@ -380,9 +395,9 @@
           "name": "Portland Trail Blazers",
           "odds": 1.2364,
           "odds_source": "ESPN_PUBLIC_ODDS",
-          "odds_provider": "DraftKings",
+          "odds_provider": "Draft Kings",
           "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
-          "odds_updated_at": "2026-12-04T11:02:21.843730+09:00",
+          "odds_updated_at": "2026-12-04T14:55:17.302137+09:00",
           "odds_data_state": "FRESH",
           "name_ko": "포틀랜드 트레일블레이저스",
           "model_p": 0.8019396159782929,
@@ -394,9 +409,9 @@
           "name": "Utah Jazz",
           "odds": 4.31,
           "odds_source": "ESPN_PUBLIC_ODDS",
-          "odds_provider": "DraftKings",
+          "odds_provider": "Draft Kings",
           "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
-          "odds_updated_at": "2026-12-04T11:02:21.843730+09:00",
+          "odds_updated_at": "2026-12-04T14:55:17.302137+09:00",
           "odds_data_state": "FRESH",
           "name_ko": "유타 재즈",
           "model_p": 0.19806038402170711,
@@ -408,8 +423,17 @@
       "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
       "data_state": "FRESH",
       "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261203",
+      "result": {
+        "official": false,
+        "status": "CONFIRMED",
+        "home_score": 118,
+        "away_score": 109,
+        "winner_key": "HOME",
+        "source": "ESPN_PUBLIC",
+        "updated_at": "2026-12-04T14:55:17.094071+09:00"
+      },
       "odds_source": "ESPN_PUBLIC_ODDS",
-      "odds_provider": "DraftKings",
+      "odds_provider": "Draft Kings",
       "odds_state": "SOURCE_LABELED_MARKET",
       "odds_data_state": "FRESH",
       "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910089",
@@ -537,7 +561,7 @@
     "policy": "CURRENT_SOURCE_AUTHORITATIVE_NO_PHANTOM_RECOVERY",
     "hard_failures": [],
     "stale_events": 0,
-    "sports_multibook_status": "PARTIAL"
+    "sports_multibook_status": "NO_ELIGIBLE_LEAGUE"
   },
   "team_name_localization": {
     "language": "ko",
@@ -546,7 +570,7 @@
   },
   "odds_provider": {
     "provider": "SportsGameOdds",
-    "status": "PARTIAL",
+    "status": "NO_ELIGIBLE_LEAGUE",
     "plan_mode": "AMATEUR_LEAGUE_AWARE",
     "events_enriched": 0,
     "outcomes_enriched": 0,
@@ -570,6 +594,19 @@
         "events": 0
       },
       {
+        "sport": "BASKETBALL",
+        "status": "SKIP",
+        "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+        "local_scheduled_competitions": [
+          "KBL"
+        ],
+        "unsupported_on_amateur": [
+          "KBL"
+        ],
+        "league_ids": [],
+        "events": 0
+      },
+      {
         "sport": "VOLLEYBALL",
         "status": "SKIP",
         "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
@@ -579,16 +616,8 @@
         "events": 0
       }
     ],
-    "errors": [
-      {
-        "sport": "BASKETBALL",
-        "league_ids": [
-          "NBA"
-        ],
-        "error": "HTTP_429: {\"success\":false,\"error\":\"Rate limit exceeded\"}"
-      }
-    ],
-    "updated_at": "2026-12-04T11:02:27.776233+09:00",
+    "errors": [],
+    "updated_at": "2026-12-04T14:55:21.262910+09:00",
     "status_contract": "PASS_ONLY_WHEN_AT_LEAST_ONE_EVENT_ENRICHED; NO_ELIGIBLE_LEAGUE_AND_NO_MATCH_ARE_NON_ERROR_STATES"
   }
 }
