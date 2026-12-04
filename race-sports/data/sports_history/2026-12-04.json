@@ -1,0 +1,594 @@
+{
+  "date": "2026-12-04",
+  "time": "11:02:18",
+  "generated_at": "2026-12-04T11:02:18.351119+09:00",
+  "domain": "SPORTS",
+  "source_contract": "CONFIGURED_TOP_TIER_SOURCE_LABELED",
+  "enabled_sports": [
+    "SOCCER",
+    "BASEBALL",
+    "BASKETBALL",
+    "VOLLEYBALL"
+  ],
+  "providers": [
+    {
+      "provider": "SPORTS_SOCCER_ESPN_PUBLIC+KLEAGUE_OFFICIAL",
+      "sport": "SOCCER",
+      "status": "PASS",
+      "requests": 24,
+      "successful_requests": 24,
+      "raw_events": 17,
+      "top_tier_events": 1,
+      "odds_events": 1,
+      "odds_summary_requests": 1,
+      "failures": []
+    },
+    {
+      "provider": "SPORTS_BASEBALL_ESPN_PUBLIC+KBO_OFFICIAL",
+      "sport": "BASEBALL",
+      "status": "PASS",
+      "requests": 3,
+      "successful_requests": 3,
+      "raw_events": 0,
+      "top_tier_events": 0,
+      "odds_events": 0,
+      "odds_summary_requests": 0,
+      "failures": []
+    },
+    {
+      "provider": "SPORTS_BASKETBALL_ESPN_PUBLIC+KBL_OFFICIAL",
+      "sport": "BASKETBALL",
+      "status": "PASS",
+      "requests": 6,
+      "successful_requests": 6,
+      "raw_events": 7,
+      "top_tier_events": 5,
+      "odds_events": 3,
+      "odds_summary_requests": 3,
+      "failures": []
+    },
+    {
+      "provider": "SPORTS_VOLLEYBALL_DAUM_SPORTS_PUBLIC_FALLBACK",
+      "sport": "VOLLEYBALL",
+      "status": "PASS",
+      "requests": 2,
+      "successful_requests": 2,
+      "raw_events": 0,
+      "top_tier_events": 0,
+      "odds_events": 0,
+      "odds_summary_requests": 0,
+      "failures": []
+    },
+    {
+      "provider": "SPORTS_ODDS_MULTIBOOK",
+      "sport": "ALL",
+      "status": "PARTIAL",
+      "plan_mode": "AMATEUR_LEAGUE_AWARE",
+      "events_enriched": 0,
+      "outcomes_enriched": 0,
+      "meta": [
+        {
+          "sport": "SOCCER",
+          "status": "SKIP",
+          "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+          "local_scheduled_competitions": [],
+          "unsupported_on_amateur": [],
+          "league_ids": [],
+          "events": 0
+        },
+        {
+          "sport": "BASEBALL",
+          "status": "SKIP",
+          "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+          "local_scheduled_competitions": [],
+          "unsupported_on_amateur": [],
+          "league_ids": [],
+          "events": 0
+        },
+        {
+          "sport": "VOLLEYBALL",
+          "status": "SKIP",
+          "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+          "local_scheduled_competitions": [],
+          "unsupported_on_amateur": [],
+          "league_ids": [],
+          "events": 0
+        }
+      ],
+      "errors": [
+        {
+          "sport": "BASKETBALL",
+          "league_ids": [
+            "NBA"
+          ],
+          "error": "HTTP_429: {\"success\":false,\"error\":\"Rate limit exceeded\"}"
+        }
+      ],
+      "updated_at": "2026-12-04T11:02:27.776233+09:00",
+      "status_contract": "PASS_ONLY_WHEN_AT_LEAST_ONE_EVENT_ENRICHED; NO_ELIGIBLE_LEAGUE_AND_NO_MATCH_ARE_NON_ERROR_STATES"
+    }
+  ],
+  "events": [
+    {
+      "id": "SPORTS-SOCCER-401878749",
+      "provider_event_id": "401878749",
+      "domain": "SPORTS",
+      "sport": "SOCCER",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "Premier League",
+      "event_date": "2026-12-04",
+      "start_time": "05:00",
+      "start_label": "05:00",
+      "start_timestamp": 1796328000,
+      "time_known": true,
+      "status": "FINAL",
+      "title": "Tottenham Hotspur vs Fulham",
+      "home": "Tottenham Hotspur",
+      "away": "Fulham",
+      "market_type": "THREE_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Tottenham Hotspur",
+          "odds": 1.9091,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-04T11:02:19.180801+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "토트넘 홋스퍼",
+          "model_p": 0.47079106755209416,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "DRAW",
+          "name": "무승부",
+          "odds": 3.5,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-04T11:02:19.180801+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "무승부",
+          "model_p": 0.2395261955498011,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Fulham",
+          "odds": 4.2,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-04T11:02:19.180801+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "풀럼",
+          "model_p": 0.2896827368981047,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261203",
+      "result": {
+        "official": false,
+        "status": "CONFIRMED",
+        "home_score": 1,
+        "away_score": 1,
+        "winner_key": "DRAW",
+        "source": "ESPN_PUBLIC",
+        "updated_at": "2026-12-04T11:02:18.627890+09:00"
+      },
+      "odds_source": "ESPN_PUBLIC_ODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "SOURCE_LABELED_MARKET",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401878749",
+      "home_ko": "토트넘 홋스퍼",
+      "away_ko": "풀럼",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "Premier League",
+        "competition_games": 3309,
+        "home_team_games": 332,
+        "away_team_games": 235,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-BASKETBALL-401910086",
+      "provider_event_id": "401910086",
+      "domain": "SPORTS",
+      "sport": "BASKETBALL",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "NBA",
+      "event_date": "2026-12-04",
+      "start_time": "09:30",
+      "start_label": "09:30",
+      "start_timestamp": 1796344200,
+      "time_known": true,
+      "status": "LIVE",
+      "title": "Miami Heat vs Washington Wizards",
+      "home": "Miami Heat",
+      "away": "Washington Wizards",
+      "market_type": "TWO_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Miami Heat",
+          "odds": 1.2364,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-04T11:02:21.887196+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "마이애미 히트",
+          "model_p": 0.8058189512037396,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Washington Wizards",
+          "odds": 4.31,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-04T11:02:21.887196+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "워싱턴 위저즈",
+          "model_p": 0.19418104879626047,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261203",
+      "score": {
+        "home": 57,
+        "away": 73
+      },
+      "odds_source": "ESPN_PUBLIC_ODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "SOURCE_LABELED_MARKET",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910086",
+      "home_ko": "마이애미 히트",
+      "away_ko": "워싱턴 위저즈",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "NBA",
+        "competition_games": 11960,
+        "home_team_games": 834,
+        "away_team_games": 752,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-BASKETBALL-401910087",
+      "provider_event_id": "401910087",
+      "domain": "SPORTS",
+      "sport": "BASKETBALL",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "NBA",
+      "event_date": "2026-12-04",
+      "start_time": "10:00",
+      "start_label": "10:00",
+      "start_timestamp": 1796346000,
+      "time_known": true,
+      "status": "LIVE",
+      "title": "Chicago Bulls vs Cleveland Cavaliers",
+      "home": "Chicago Bulls",
+      "away": "Cleveland Cavaliers",
+      "market_type": "TWO_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Chicago Bulls",
+          "odds": 2.57,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-04T11:02:21.848623+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "시카고 불스",
+          "model_p": 0.45642177927103783,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Cleveland Cavaliers",
+          "odds": 1.5319,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-04T11:02:21.848623+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "클리블랜드 캐벌리어스",
+          "model_p": 0.5435782207289621,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261203",
+      "score": {
+        "home": 52,
+        "away": 50
+      },
+      "odds_source": "ESPN_PUBLIC_ODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "SOURCE_LABELED_MARKET",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910087",
+      "home_ko": "시카고 불스",
+      "away_ko": "클리블랜드 캐벌리어스",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "NBA",
+        "competition_games": 11960,
+        "home_team_games": 747,
+        "away_team_games": 799,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-BASKETBALL-401910089",
+      "provider_event_id": "401910089",
+      "domain": "SPORTS",
+      "sport": "BASKETBALL",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "NBA",
+      "event_date": "2026-12-04",
+      "start_time": "12:00",
+      "start_label": "12:00",
+      "start_timestamp": 1796353200,
+      "time_known": true,
+      "status": "SCHEDULED",
+      "title": "Portland Trail Blazers vs Utah Jazz",
+      "home": "Portland Trail Blazers",
+      "away": "Utah Jazz",
+      "market_type": "TWO_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Portland Trail Blazers",
+          "odds": 1.2364,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-04T11:02:21.843730+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "포틀랜드 트레일블레이저스",
+          "model_p": 0.8019396159782929,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Utah Jazz",
+          "odds": 4.31,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-04T11:02:21.843730+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "유타 재즈",
+          "model_p": 0.19806038402170711,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261203",
+      "odds_source": "ESPN_PUBLIC_ODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "SOURCE_LABELED_MARKET",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910089",
+      "home_ko": "포틀랜드 트레일블레이저스",
+      "away_ko": "유타 재즈",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "NBA",
+        "competition_games": 11960,
+        "home_team_games": 781,
+        "away_team_games": 783,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-BASKETBALL-KBL-S49G01N80",
+      "provider_event_id": "S49G01N80",
+      "domain": "SPORTS",
+      "sport": "BASKETBALL",
+      "provider": "KBL_OFFICIAL",
+      "provider_kind": "OFFICIAL_JSON_API",
+      "competition": "KBL",
+      "event_date": "2026-12-04",
+      "start_time": "19:00",
+      "start_label": "19:00",
+      "start_timestamp": 1796378400,
+      "time_known": true,
+      "status": "SCHEDULED",
+      "title": "부산 KCC vs 서울 삼성",
+      "home": "부산 KCC",
+      "away": "서울 삼성",
+      "market_type": "TWO_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "부산 KCC",
+          "model_p": 0.4651148676962811,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "서울 삼성",
+          "model_p": 0.5348851323037189,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "KBL_SEASON_GRADE_1",
+      "data_state": "FRESH",
+      "source_url": "https://api.kbl.or.kr/match/list?fromDate=20261204&toDate=20261204&tcodeList=all&seasonGrade=1",
+      "venue": "부산사직체육관",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "KBL",
+        "competition_games": 2244,
+        "home_team_games": 139,
+        "away_team_games": 238,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-BASKETBALL-KBL-S49G01N81",
+      "provider_event_id": "S49G01N81",
+      "domain": "SPORTS",
+      "sport": "BASKETBALL",
+      "provider": "KBL_OFFICIAL",
+      "provider_kind": "OFFICIAL_JSON_API",
+      "competition": "KBL",
+      "event_date": "2026-12-04",
+      "start_time": "19:00",
+      "start_label": "19:00",
+      "start_timestamp": 1796378400,
+      "time_known": true,
+      "status": "SCHEDULED",
+      "title": "수원 KT vs 울산 현대모비스",
+      "home": "수원 KT",
+      "away": "울산 현대모비스",
+      "market_type": "TWO_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "수원 KT",
+          "model_p": 0.6443174707523377,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "울산 현대모비스",
+          "model_p": 0.3556825292476623,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "KBL_SEASON_GRADE_1",
+      "data_state": "FRESH",
+      "source_url": "https://api.kbl.or.kr/match/list?fromDate=20261204&toDate=20261204&tcodeList=all&seasonGrade=1",
+      "venue": "수원 KT 소닉붐 아레나",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "KBL",
+        "competition_games": 2244,
+        "home_team_games": 271,
+        "away_team_games": 261,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    }
+  ],
+  "integrity": {
+    "policy": "CURRENT_SOURCE_AUTHORITATIVE_NO_PHANTOM_RECOVERY",
+    "hard_failures": [],
+    "stale_events": 0,
+    "sports_multibook_status": "PARTIAL"
+  },
+  "team_name_localization": {
+    "language": "ko",
+    "translated_fields": 8,
+    "missing_team_names": []
+  },
+  "odds_provider": {
+    "provider": "SportsGameOdds",
+    "status": "PARTIAL",
+    "plan_mode": "AMATEUR_LEAGUE_AWARE",
+    "events_enriched": 0,
+    "outcomes_enriched": 0,
+    "meta": [
+      {
+        "sport": "SOCCER",
+        "status": "SKIP",
+        "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+        "local_scheduled_competitions": [],
+        "unsupported_on_amateur": [],
+        "league_ids": [],
+        "events": 0
+      },
+      {
+        "sport": "BASEBALL",
+        "status": "SKIP",
+        "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+        "local_scheduled_competitions": [],
+        "unsupported_on_amateur": [],
+        "league_ids": [],
+        "events": 0
+      },
+      {
+        "sport": "VOLLEYBALL",
+        "status": "SKIP",
+        "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+        "local_scheduled_competitions": [],
+        "unsupported_on_amateur": [],
+        "league_ids": [],
+        "events": 0
+      }
+    ],
+    "errors": [
+      {
+        "sport": "BASKETBALL",
+        "league_ids": [
+          "NBA"
+        ],
+        "error": "HTTP_429: {\"success\":false,\"error\":\"Rate limit exceeded\"}"
+      }
+    ],
+    "updated_at": "2026-12-04T11:02:27.776233+09:00",
+    "status_contract": "PASS_ONLY_WHEN_AT_LEAST_ONE_EVENT_ENRICHED; NO_ELIGIBLE_LEAGUE_AND_NO_MATCH_ARE_NON_ERROR_STATES"
+  }
+}
