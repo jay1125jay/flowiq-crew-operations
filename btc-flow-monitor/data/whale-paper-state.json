@@ -2,7 +2,7 @@
   "schema_version": 8,
   "paper_only": true,
   "starting_equity_usd": 1000.0,
-  "cash_usd": 591.4417560623541,
+  "cash_usd": 591.241756062354,
   "realized_net_pnl_usd": -408.5582439376458,
   "wallets": {
     "0x3ff54fd26855db3758d0b5ae7aed47440c47f705": "SHORT",
@@ -54,7 +54,7 @@
     "0xbf49647d017805fcc576ac10f33a788e636f4258": "FLAT",
     "0x469e9a7f624b04c24f0e64edf8d8a277e6bf58a5": "SHORT",
     "0x5db201ae15f9702f0a0ff9f00b8c1c18355373d0": "FLAT",
-    "0x023a3d058020fb76cca98f01b3c48c8938a22355": "LONG",
+    "0x023a3d058020fb76cca98f01b3c48c8938a22355": "SHORT",
     "0xe867fbdad3291530e41530301ecb77693850c78e": "FLAT",
     "0x6859da14835424957a1e6b397d8026b1d9ff7e1e": "SHORT",
     "0xe86b057f5eb764c9738d6b0d38170befd0723664": "SHORT",
@@ -71,9 +71,22 @@
     "0xdf954bbe619273a56e0cfa90dad8382195dc7d72": "SHORT",
     "0xac45086d25bdb4e25a9db3ded7ad36d3044e6c33": "FLAT",
     "0xa45118be7a5154c0bf6d3765a8b435ba8515bef9": "SHORT",
-    "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05": "LONG"
+    "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05": "LONG",
+    "0x5d2f4460ac3514ada79f5d9838916e508ab39bb7": "FLAT"
   },
-  "positions": {},
+  "positions": {
+    "0x023a3d058020fb76cca98f01b3c48c8938a22355": {
+      "side": "SHORT",
+      "entry_price": 43268.515550000004,
+      "quantity_btc": 0.009244597253117456,
+      "notional_usd": 400.0,
+      "margin_usd": 200.0,
+      "entry_fee_usd": 0.2,
+      "entry_at": "2026-12-05T21:09:07.619994+00:00",
+      "liquidation_price": 64686.43074725001,
+      "verified_at_entry": true
+    }
+  },
   "closed_trades": [
     {
       "wallet": "0x2cffce91b4e0c81df18726ff66b31b2b1545e1ad",
@@ -108,32 +121,50 @@
       "reason": "LIQUIDATED"
     }
   ],
-  "updated_at": "2026-12-05T12:58:00.283158+00:00",
-  "btc_mid_usd": 41367.5,
+  "updated_at": "2026-12-05T21:09:07.619994+00:00",
+  "btc_mid_usd": 43281.5,
   "status": "PAPER_VALIDATING",
   "active_wallets": 0,
-  "open_positions": 0,
+  "open_positions": 1,
   "closed_trade_count": 2,
   "events_latest": [
     {
-      "wallet": "0x8af700ba841f30e0a3fcb0ee4c4a9d223e1efa05",
+      "wallet": "0x5d2f4460ac3514ada79f5d9838916e508ab39bb7",
       "action": "BASELINE_ONLY",
-      "direction": "LONG"
+      "direction": "FLAT"
+    },
+    {
+      "wallet": "0x023a3d058020fb76cca98f01b3c48c8938a22355",
+      "action": "DIRECTION_CHANGE",
+      "from": "LONG",
+      "to": "SHORT"
     }
   ],
-  "unrealized_pnl_usd": 0.0,
-  "estimated_equity_usd": 591.4418,
-  "selected_candidate_wallets": 2,
-  "verified_wallets": 1,
+  "unrealized_pnl_usd": -0.4402,
+  "estimated_equity_usd": 590.8016,
+  "selected_candidate_wallets": 3,
+  "verified_wallets": 3,
   "leverage_test_mode": "INDEPENDENT_2X_5X_10X_FUTURES_PAPER",
   "leverage_accounts": {
     "2": {
       "leverage": 2,
       "starting_equity_usd": 1000.0,
-      "cash_usd": 591.4417560623541,
+      "cash_usd": 591.241756062354,
       "realized_net_pnl_usd": -408.5582439376458,
       "funding_paid_usd": 11.835104537645833,
-      "positions": {},
+      "positions": {
+        "0x023a3d058020fb76cca98f01b3c48c8938a22355": {
+          "side": "SHORT",
+          "entry_price": 43268.515550000004,
+          "quantity_btc": 0.009244597253117456,
+          "notional_usd": 400.0,
+          "margin_usd": 200.0,
+          "entry_fee_usd": 0.2,
+          "entry_at": "2026-12-05T21:09:07.619994+00:00",
+          "liquidation_price": 64686.43074725001,
+          "verified_at_entry": true
+        }
+      },
       "closed_trades": [
         {
           "wallet": "0x2cffce91b4e0c81df18726ff66b31b2b1545e1ad",
@@ -169,22 +200,22 @@
         }
       ],
       "liquidations": 2,
-      "unrealized_pnl_usd": 0.0,
+      "unrealized_pnl_usd": -0.4402,
       "accrued_funding_usd": 0.0,
-      "estimated_equity_usd": 591.4418,
-      "open_positions": 0,
+      "estimated_equity_usd": 590.8016,
+      "open_positions": 1,
       "closed_trade_count": 2,
       "paper_only": true,
-      "margin_used_usd": 0,
-      "margin_limit_usd": 354.8651,
-      "margin_usage_pct": 0.0,
-      "free_equity_usd": 591.4418,
+      "margin_used_usd": 200.0,
+      "margin_limit_usd": 354.481,
+      "margin_usage_pct": 33.85,
+      "free_equity_usd": 390.8016,
       "risk_blocks": 10
     },
     "5": {
       "leverage": 5,
       "starting_equity_usd": 1000.0,
-      "cash_usd": 589.655686416809,
+      "cash_usd": 589.155686416809,
       "realized_net_pnl_usd": -409.344313583191,
       "funding_paid_usd": 17.056555083190975,
       "positions": {
@@ -208,6 +239,17 @@
           "entry_fee_usd": 0.5,
           "entry_at": "2026-12-03T09:30:20.328498+00:00",
           "liquidation_price": 66135.95076075,
+          "verified_at_entry": true
+        },
+        "0x023a3d058020fb76cca98f01b3c48c8938a22355": {
+          "side": "SHORT",
+          "entry_price": 43268.515550000004,
+          "quantity_btc": 0.02311149313279364,
+          "notional_usd": 1000.0,
+          "margin_usd": 200.0,
+          "entry_fee_usd": 0.5,
+          "entry_at": "2026-12-05T21:09:07.619994+00:00",
+          "liquidation_price": 51705.876082250004,
           "verified_at_entry": true
         }
       },
@@ -246,22 +288,22 @@
         }
       ],
       "liquidations": 2,
-      "unrealized_pnl_usd": 606.5265,
-      "accrued_funding_usd": 6.7515,
-      "estimated_equity_usd": 1196.1822,
-      "open_positions": 2,
+      "unrealized_pnl_usd": 541.0603,
+      "accrued_funding_usd": 6.9561,
+      "estimated_equity_usd": 1130.216,
+      "open_positions": 3,
       "closed_trade_count": 2,
       "paper_only": true,
-      "margin_used_usd": 400.0,
+      "margin_used_usd": 600.0,
       "margin_limit_usd": 600.0,
-      "margin_usage_pct": 33.44,
-      "free_equity_usd": 796.1822,
+      "margin_usage_pct": 53.09,
+      "free_equity_usd": 530.216,
       "risk_blocks": 8
     },
     "10": {
       "leverage": 10,
       "starting_equity_usd": 1000.0,
-      "cash_usd": 390.04410656181255,
+      "cash_usd": 389.04410656181255,
       "realized_net_pnl_usd": -607.9558934381874,
       "funding_paid_usd": 30.612707938187505,
       "positions": {
@@ -285,6 +327,17 @@
           "entry_fee_usd": 1.0,
           "entry_at": "2026-12-03T09:30:20.328498+00:00",
           "liquidation_price": 60601.56157575,
+          "verified_at_entry": true
+        },
+        "0x023a3d058020fb76cca98f01b3c48c8938a22355": {
+          "side": "SHORT",
+          "entry_price": 43268.515550000004,
+          "quantity_btc": 0.04622298626558728,
+          "notional_usd": 2000.0,
+          "margin_usd": 200.0,
+          "entry_fee_usd": 1.0,
+          "entry_at": "2026-12-05T21:09:07.619994+00:00",
+          "liquidation_price": 47379.02452725,
           "verified_at_entry": true
         }
       },
@@ -339,16 +392,16 @@
         }
       ],
       "liquidations": 3,
-      "unrealized_pnl_usd": 1213.0531,
-      "accrued_funding_usd": 13.5029,
-      "estimated_equity_usd": 1603.0972,
-      "open_positions": 2,
+      "unrealized_pnl_usd": 1082.1205,
+      "accrued_funding_usd": 13.9122,
+      "estimated_equity_usd": 1471.1646,
+      "open_positions": 3,
       "closed_trade_count": 3,
       "paper_only": true,
-      "margin_used_usd": 400.0,
+      "margin_used_usd": 600.0,
       "margin_limit_usd": 600.0,
-      "margin_usage_pct": 24.95,
-      "free_equity_usd": 1203.0972,
+      "margin_usage_pct": 40.78,
+      "free_equity_usd": 871.1646,
       "risk_blocks": 7
     }
   },
