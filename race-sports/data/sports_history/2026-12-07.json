@@ -1,0 +1,2508 @@
+{
+  "date": "2026-12-07",
+  "time": "02:45:07",
+  "generated_at": "2026-12-07T02:45:07.020574+09:00",
+  "domain": "SPORTS",
+  "source_contract": "CONFIGURED_TOP_TIER_SOURCE_LABELED",
+  "enabled_sports": [
+    "SOCCER",
+    "BASEBALL",
+    "BASKETBALL",
+    "VOLLEYBALL"
+  ],
+  "providers": [
+    {
+      "provider": "SPORTS_SOCCER_ESPN_PUBLIC+KLEAGUE_OFFICIAL",
+      "sport": "SOCCER",
+      "status": "PASS",
+      "requests": 33,
+      "successful_requests": 33,
+      "raw_events": 33,
+      "top_tier_events": 10,
+      "odds_events": 10,
+      "odds_summary_requests": 10,
+      "failures": []
+    },
+    {
+      "provider": "SPORTS_BASEBALL_ESPN_PUBLIC+KBO_OFFICIAL",
+      "sport": "BASEBALL",
+      "status": "PASS",
+      "requests": 3,
+      "successful_requests": 3,
+      "raw_events": 0,
+      "top_tier_events": 0,
+      "odds_events": 0,
+      "odds_summary_requests": 0,
+      "failures": []
+    },
+    {
+      "provider": "SPORTS_BASKETBALL_ESPN_PUBLIC+KBL_OFFICIAL",
+      "sport": "BASKETBALL",
+      "status": "PASS",
+      "requests": 10,
+      "successful_requests": 10,
+      "raw_events": 12,
+      "top_tier_events": 8,
+      "odds_events": 7,
+      "odds_summary_requests": 7,
+      "failures": []
+    },
+    {
+      "provider": "SPORTS_VOLLEYBALL_DAUM_SPORTS_PUBLIC_FALLBACK",
+      "sport": "VOLLEYBALL",
+      "status": "PASS",
+      "requests": 2,
+      "successful_requests": 2,
+      "raw_events": 0,
+      "top_tier_events": 0,
+      "odds_events": 0,
+      "odds_summary_requests": 0,
+      "failures": []
+    },
+    {
+      "provider": "SPORTS_ODDS_MULTIBOOK",
+      "sport": "ALL",
+      "status": "PASS",
+      "plan_mode": "AMATEUR_LEAGUE_AWARE",
+      "events_enriched": 6,
+      "outcomes_enriched": 12,
+      "meta": [
+        {
+          "sport": "SOCCER",
+          "status": "SKIP",
+          "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+          "local_scheduled_competitions": [
+            "AFC Champions League Elite",
+            "LaLiga",
+            "Ligue 1",
+            "Serie A"
+          ],
+          "unsupported_on_amateur": [
+            "AFC Champions League Elite",
+            "LaLiga",
+            "Ligue 1",
+            "Serie A"
+          ],
+          "league_ids": [],
+          "events": 0
+        },
+        {
+          "sport": "BASEBALL",
+          "status": "SKIP",
+          "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+          "local_scheduled_competitions": [],
+          "unsupported_on_amateur": [],
+          "league_ids": [],
+          "events": 0
+        },
+        {
+          "sport": "BASKETBALL",
+          "status": "PASS",
+          "events": 7,
+          "next_cursor": null,
+          "league_ids": [
+            "NBA"
+          ],
+          "bookmaker_filter": "PLAN_ACCESSIBLE_BOOKMAKERS",
+          "query_mode": "AMATEUR_LEAGUE_AWARE_MAIN_MONEYLINE",
+          "local_scheduled_competitions": [
+            "KBL",
+            "NBA"
+          ],
+          "unsupported_on_amateur": [
+            "KBL"
+          ]
+        },
+        {
+          "sport": "VOLLEYBALL",
+          "status": "SKIP",
+          "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+          "local_scheduled_competitions": [],
+          "unsupported_on_amateur": [],
+          "league_ids": [],
+          "events": 0
+        }
+      ],
+      "errors": [],
+      "updated_at": "2026-12-07T02:45:17.881357+09:00",
+      "status_contract": "PASS_ONLY_WHEN_AT_LEAST_ONE_EVENT_ENRICHED; NO_ELIGIBLE_LEAGUE_AND_NO_MATCH_ARE_NON_ERROR_STATES"
+    }
+  ],
+  "events": [
+    {
+      "id": "SPORTS-SOCCER-401882785",
+      "provider_event_id": "401882785",
+      "domain": "SPORTS",
+      "sport": "SOCCER",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "LaLiga",
+      "event_date": "2026-12-07",
+      "start_time": "00:15",
+      "start_label": "00:15",
+      "start_timestamp": 1796570100,
+      "time_known": true,
+      "status": "FINAL",
+      "title": "Athletic Club vs Real Madrid",
+      "home": "Athletic Club",
+      "away": "Real Madrid",
+      "market_type": "THREE_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Athletic Club",
+          "odds": 5.75,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.597937+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "아틀레틱 클루브",
+          "model_p": 0.15825246715146538,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "DRAW",
+          "name": "무승부",
+          "odds": 4.6,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.597937+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "무승부",
+          "model_p": 0.20555206881888735,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Real Madrid",
+          "odds": 1.5263,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.597937+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "레알 마드리드",
+          "model_p": 0.6361954640296472,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206",
+      "result": {
+        "official": false,
+        "status": "CONFIRMED",
+        "home_score": 1,
+        "away_score": 1,
+        "winner_key": "DRAW",
+        "source": "ESPN_PUBLIC",
+        "updated_at": "2026-12-07T02:45:07.152000+09:00"
+      },
+      "odds_source": "ESPN_PUBLIC_ODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "SOURCE_LABELED_MARKET",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882785",
+      "home_ko": "아틀레틱 클루브",
+      "away_ko": "레알 마드리드",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "LaLiga",
+        "competition_games": 3376,
+        "home_team_games": 337,
+        "away_team_games": 340,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-SOCCER-401876380",
+      "provider_event_id": "401876380",
+      "domain": "SPORTS",
+      "sport": "SOCCER",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "Ligue 1",
+      "event_date": "2026-12-07",
+      "start_time": "01:15",
+      "start_label": "01:15",
+      "start_timestamp": 1796573700,
+      "time_known": true,
+      "status": "LIVE",
+      "title": "Stade Rennais vs Brest",
+      "home": "Stade Rennais",
+      "away": "Brest",
+      "market_type": "THREE_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Stade Rennais",
+          "odds": 1.9091,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.567342+09:00",
+          "odds_data_state": "FRESH",
+          "model_p": 0.4868677655855438,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "DRAW",
+          "name": "무승부",
+          "odds": 3.8,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.567342+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "무승부",
+          "model_p": 0.23634669565735447,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Brest",
+          "odds": 3.8,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.567342+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "브레스트",
+          "model_p": 0.27678553875710177,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206",
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "odds_source": "ESPN_PUBLIC_ODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "SOURCE_LABELED_MARKET",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876380",
+      "away_ko": "브레스트",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "Ligue 1",
+        "competition_games": 3022,
+        "home_team_games": 312,
+        "away_team_games": 257,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-SOCCER-401879209",
+      "provider_event_id": "401879209",
+      "domain": "SPORTS",
+      "sport": "SOCCER",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "Premier League",
+      "event_date": "2026-12-07",
+      "start_time": "01:30",
+      "start_label": "01:30",
+      "start_timestamp": 1796574600,
+      "time_known": true,
+      "status": "LIVE",
+      "title": "Tottenham Hotspur vs Arsenal",
+      "home": "Tottenham Hotspur",
+      "away": "Arsenal",
+      "market_type": "THREE_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Tottenham Hotspur",
+          "odds": 3.9,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.592264+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "토트넘 홋스퍼",
+          "model_p": 0.16815719256233905,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "DRAW",
+          "name": "무승부",
+          "odds": 3.55,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.592264+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "무승부",
+          "model_p": 0.20838078021802003,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Arsenal",
+          "odds": 1.9524,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.592264+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "아스널",
+          "model_p": 0.623462027219641,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/scoreboard?dates=20261206",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "odds_source": "ESPN_PUBLIC_ODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "SOURCE_LABELED_MARKET",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/eng.1/summary?event=401879209",
+      "home_ko": "토트넘 홋스퍼",
+      "away_ko": "아스널",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "Premier League",
+        "competition_games": 3316,
+        "home_team_games": 333,
+        "away_team_games": 333,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-SOCCER-401884710",
+      "provider_event_id": "401884710",
+      "domain": "SPORTS",
+      "sport": "SOCCER",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "Bundesliga",
+      "event_date": "2026-12-07",
+      "start_time": "01:30",
+      "start_label": "01:30",
+      "start_timestamp": 1796574600,
+      "time_known": true,
+      "status": "LIVE",
+      "title": "SV Elversberg vs VfB Stuttgart",
+      "home": "SV Elversberg",
+      "away": "VfB Stuttgart",
+      "market_type": "THREE_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "SV Elversberg",
+          "odds": 2.95,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.587173+09:00",
+          "odds_data_state": "FRESH",
+          "model_p": 0.40774134386120836,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "DRAW",
+          "name": "무승부",
+          "odds": 3.75,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.587173+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "무승부",
+          "model_p": 0.25215579196128657,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "VfB Stuttgart",
+          "odds": 2.1,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.587173+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "슈투트가르트",
+          "model_p": 0.34010286417750507,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/scoreboard?dates=20261206",
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "odds_source": "ESPN_PUBLIC_ODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "SOURCE_LABELED_MARKET",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ger.1/summary?event=401884710",
+      "away_ko": "슈투트가르트",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "Bundesliga",
+        "competition_games": 2662,
+        "home_team_games": 5,
+        "away_team_games": 263,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-SOCCER-401875006",
+      "provider_event_id": "401875006",
+      "domain": "SPORTS",
+      "sport": "SOCCER",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "Serie A",
+      "event_date": "2026-12-07",
+      "start_time": "02:00",
+      "start_label": "02:00",
+      "start_timestamp": 1796576400,
+      "time_known": true,
+      "status": "LIVE",
+      "title": "Juventus vs Udinese",
+      "home": "Juventus",
+      "away": "Udinese",
+      "market_type": "THREE_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Juventus",
+          "odds": 1.4444,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.559732+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "유벤투스",
+          "model_p": 0.6563111034836693,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "DRAW",
+          "name": "무승부",
+          "odds": 4.0,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.559732+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "무승부",
+          "model_p": 0.20094357164069268,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Udinese",
+          "odds": 7.0,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.559732+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "우디네세",
+          "model_p": 0.142745324875638,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206",
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "odds_source": "ESPN_PUBLIC_ODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "SOURCE_LABELED_MARKET",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875006",
+      "home_ko": "유벤투스",
+      "away_ko": "우디네세",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "Serie A",
+        "competition_games": 3345,
+        "home_team_games": 335,
+        "away_team_games": 335,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-SOCCER-401882782",
+      "provider_event_id": "401882782",
+      "domain": "SPORTS",
+      "sport": "SOCCER",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "LaLiga",
+      "event_date": "2026-12-07",
+      "start_time": "02:30",
+      "start_label": "02:30",
+      "start_timestamp": 1796578200,
+      "time_known": true,
+      "status": "LIVE",
+      "title": "Getafe vs Valencia",
+      "home": "Getafe",
+      "away": "Valencia",
+      "market_type": "THREE_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Getafe",
+          "odds": 2.7,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.582300+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "헤타페",
+          "model_p": 0.3786908704872964,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "DRAW",
+          "name": "무승부",
+          "odds": 2.85,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.582300+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "무승부",
+          "model_p": 0.2581656175828467,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Valencia",
+          "odds": 3.1,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.582300+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "발렌시아",
+          "model_p": 0.363143511929857,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206",
+      "score": {
+        "home": 0,
+        "away": 0
+      },
+      "odds_source": "ESPN_PUBLIC_ODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "SOURCE_LABELED_MARKET",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882782",
+      "home_ko": "헤타페",
+      "away_ko": "발렌시아",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "LaLiga",
+        "competition_games": 3376,
+        "home_team_games": 338,
+        "away_team_games": 337,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-SOCCER-401874995",
+      "provider_event_id": "401874995",
+      "domain": "SPORTS",
+      "sport": "SOCCER",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "Serie A",
+      "event_date": "2026-12-07",
+      "start_time": "04:45",
+      "start_label": "04:45",
+      "start_timestamp": 1796586300,
+      "time_known": true,
+      "status": "SCHEDULED",
+      "title": "AC Milan vs Parma",
+      "home": "AC Milan",
+      "away": "Parma",
+      "market_type": "THREE_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "AC Milan",
+          "odds": 1.2632,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.682504+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "AC 밀란",
+          "model_p": 0.684785476041555,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "DRAW",
+          "name": "무승부",
+          "odds": 5.5,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.682504+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "무승부",
+          "model_p": 0.1940578956699226,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Parma",
+          "odds": 9.5,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.682504+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "파르마",
+          "model_p": 0.1211566282885223,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/scoreboard?dates=20261206",
+      "odds_source": "ESPN_PUBLIC_ODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "SOURCE_LABELED_MARKET",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401874995",
+      "home_ko": "AC 밀란",
+      "away_ko": "파르마",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "Serie A",
+        "competition_games": 3345,
+        "home_team_games": 335,
+        "away_team_games": 202,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-SOCCER-401876383",
+      "provider_event_id": "401876383",
+      "domain": "SPORTS",
+      "sport": "SOCCER",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "Ligue 1",
+      "event_date": "2026-12-07",
+      "start_time": "04:45",
+      "start_label": "04:45",
+      "start_timestamp": 1796586300,
+      "time_known": true,
+      "status": "SCHEDULED",
+      "title": "Marseille vs Nice",
+      "home": "Marseille",
+      "away": "Nice",
+      "market_type": "THREE_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Marseille",
+          "odds": 2.05,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.666993+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "마르세유",
+          "model_p": 0.5030370947601223,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "DRAW",
+          "name": "무승부",
+          "odds": 3.6,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.666993+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "무승부",
+          "model_p": 0.23314847976134856,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Nice",
+          "odds": 3.45,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.666993+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "니스",
+          "model_p": 0.2638144254785293,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/scoreboard?dates=20261206",
+      "odds_source": "ESPN_PUBLIC_ODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "SOURCE_LABELED_MARKET",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876383",
+      "home_ko": "마르세유",
+      "away_ko": "니스",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "Ligue 1",
+        "competition_games": 3022,
+        "home_team_games": 311,
+        "away_team_games": 312,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-SOCCER-401882784",
+      "provider_event_id": "401882784",
+      "domain": "SPORTS",
+      "sport": "SOCCER",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "LaLiga",
+      "event_date": "2026-12-07",
+      "start_time": "05:00",
+      "start_label": "05:00",
+      "start_timestamp": 1796587200,
+      "time_known": true,
+      "status": "SCHEDULED",
+      "title": "Atlético Madrid vs Real Betis",
+      "home": "Atlético Madrid",
+      "away": "Real Betis",
+      "market_type": "THREE_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Atlético Madrid",
+          "odds": 1.5128,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.729440+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "아틀레티코 마드리드",
+          "model_p": 0.4714776558099909,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "DRAW",
+          "name": "무승부",
+          "odds": 4.5,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.729440+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "무승부",
+          "model_p": 0.23939030231429526,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Real Betis",
+          "odds": 6.0,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.729440+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "레알 베티스",
+          "model_p": 0.28913204187571384,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/scoreboard?dates=20261206",
+      "odds_source": "ESPN_PUBLIC_ODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "SOURCE_LABELED_MARKET",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/esp.1/summary?event=401882784",
+      "home_ko": "아틀레티코 마드리드",
+      "away_ko": "레알 베티스",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "LaLiga",
+        "competition_games": 3376,
+        "home_team_games": 338,
+        "away_team_games": 336,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-BASKETBALL-401937096",
+      "provider_event_id": "401937096",
+      "domain": "SPORTS",
+      "sport": "BASKETBALL",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "NBA",
+      "event_date": "2026-12-07",
+      "start_time": "05:30",
+      "start_label": "05:30",
+      "start_timestamp": 1796589000,
+      "time_known": true,
+      "status": "SCHEDULED",
+      "title": "Houston Rockets vs Phoenix Suns",
+      "home": "Houston Rockets",
+      "away": "Phoenix Suns",
+      "market_type": "TWO_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Houston Rockets",
+          "odds": 1.2283,
+          "odds_source": "SPORTSGAMEODDS",
+          "odds_provider": "draftkings",
+          "odds_capture_mode": "PRE_GAME_MULTI_BOOK",
+          "odds_updated_at": "2026-12-06T17:45:03.658Z",
+          "odds_data_state": "FRESH",
+          "name_ko": "휴스턴 로키츠",
+          "bookmaker_odds": [
+            {
+              "bookmaker": "draftkings",
+              "odds": 1.2283,
+              "american_odds": "-438",
+              "updated_at": "2026-12-06T17:45:03.658Z",
+              "deeplink": "https://sportsbook.draftkings.com/event/35133633?outcomes=0ML87533854_1"
+            },
+            {
+              "bookmaker": "fanduel",
+              "odds": 1.2222,
+              "american_odds": "-450",
+              "updated_at": "2026-12-06T17:45:08.725Z",
+              "deeplink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630765401&selectionId=237488"
+            },
+            {
+              "bookmaker": "betmgm",
+              "odds": 1.2222,
+              "american_odds": "-450",
+              "updated_at": "2026-12-06T17:44:30.000Z",
+              "deeplink": "https://www.nj.betmgm.com/en/sports/events/6:51989?options=6:51989-4856575-8141692"
+            },
+            {
+              "bookmaker": "caesars",
+              "odds": 1.2381,
+              "american_odds": "-420",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": "https://sportsbook.caesars.com/us/nj/bet/betslip?selectionIds=e6322931-9a91-36fc-9ca6-f7802c13b429"
+            },
+            {
+              "bookmaker": "espnbet",
+              "odds": 1.2222,
+              "american_odds": "-450",
+              "updated_at": "2026-12-06T17:44:17.000Z",
+              "deeplink": "https://espnbet.app.link/?market_selection_id[0]=d199a0a2-cde6-4b41-b246-39c42a54c23b&odds_numerator[0]=2&odds_denominator[0]=1"
+            },
+            {
+              "bookmaker": "bovada",
+              "odds": 1.2273,
+              "american_odds": "-440",
+              "updated_at": "2026-12-06T17:43:57.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "unibet",
+              "odds": 1.2299,
+              "american_odds": "-435",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "pointsbet",
+              "odds": 1.2398,
+              "american_odds": "-417",
+              "updated_at": "2026-12-06T17:44:40.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "williamhill",
+              "odds": 1.2222,
+              "american_odds": "-450",
+              "updated_at": "2026-12-06T17:44:29.000Z",
+              "deeplink": null
+            }
+          ],
+          "model_p": 0.7337468300128774,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Phoenix Suns",
+          "odds": 4.41,
+          "odds_source": "SPORTSGAMEODDS",
+          "odds_provider": "draftkings",
+          "odds_capture_mode": "PRE_GAME_MULTI_BOOK",
+          "odds_updated_at": "2026-12-06T17:45:03.658Z",
+          "odds_data_state": "FRESH",
+          "name_ko": "피닉스 선스",
+          "bookmaker_odds": [
+            {
+              "bookmaker": "draftkings",
+              "odds": 4.41,
+              "american_odds": "+341",
+              "updated_at": "2026-12-06T17:45:03.658Z",
+              "deeplink": "https://sportsbook.draftkings.com/event/35133633?outcomes=0ML87533854_3"
+            },
+            {
+              "bookmaker": "fanduel",
+              "odds": 4.5,
+              "american_odds": "+350",
+              "updated_at": "2026-12-06T17:45:08.725Z",
+              "deeplink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630765401&selectionId=237487"
+            },
+            {
+              "bookmaker": "betmgm",
+              "odds": 4.4,
+              "american_odds": "+340",
+              "updated_at": "2026-12-06T17:44:30.000Z",
+              "deeplink": "https://www.nj.betmgm.com/en/sports/events/6:51989?options=6:51989-4856575-8141693"
+            },
+            {
+              "bookmaker": "caesars",
+              "odds": 4.2,
+              "american_odds": "+320",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": "https://sportsbook.caesars.com/us/nj/bet/betslip?selectionIds=55d17f8f-e475-34aa-965f-5b5359c1b282"
+            },
+            {
+              "bookmaker": "espnbet",
+              "odds": 4.4,
+              "american_odds": "+340",
+              "updated_at": "2026-12-06T17:44:17.000Z",
+              "deeplink": "https://espnbet.app.link/?market_selection_id[0]=74e0d7bc-1056-45f5-874a-3125a0e591c2&odds_numerator[0]=2&odds_denominator[0]=1"
+            },
+            {
+              "bookmaker": "bovada",
+              "odds": 4.3,
+              "american_odds": "+330",
+              "updated_at": "2026-12-06T17:43:57.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "unibet",
+              "odds": 4.25,
+              "american_odds": "+325",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "pointsbet",
+              "odds": 4.3,
+              "american_odds": "+330",
+              "updated_at": "2026-12-06T17:44:40.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "williamhill",
+              "odds": 4.2,
+              "american_odds": "+320",
+              "updated_at": "2026-12-06T17:44:29.000Z",
+              "deeplink": null
+            }
+          ],
+          "model_p": 0.26625316998712256,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261206",
+      "odds_source": "SPORTSGAMEODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "MULTI_BOOK_SOURCE_LABELED",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937096",
+      "home_ko": "휴스턴 로키츠",
+      "away_ko": "피닉스 선스",
+      "odds_event_id": "yGInJyTNebpL1hZx4PyL",
+      "odds_league_id": "NBA",
+      "odds_books": [
+        "betmgm",
+        "bovada",
+        "caesars",
+        "draftkings",
+        "espnbet",
+        "fanduel",
+        "pointsbet",
+        "unibet",
+        "williamhill"
+      ],
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "NBA",
+        "competition_games": 11967,
+        "home_team_games": 797,
+        "away_team_games": 798,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-BASKETBALL-401937097",
+      "provider_event_id": "401937097",
+      "domain": "SPORTS",
+      "sport": "BASKETBALL",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "NBA",
+      "event_date": "2026-12-07",
+      "start_time": "07:00",
+      "start_label": "07:00",
+      "start_timestamp": 1796594400,
+      "time_known": true,
+      "status": "SCHEDULED",
+      "title": "Utah Jazz vs Milwaukee Bucks",
+      "home": "Utah Jazz",
+      "away": "Milwaukee Bucks",
+      "market_type": "TWO_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Utah Jazz",
+          "odds": 1.6757,
+          "odds_source": "SPORTSGAMEODDS",
+          "odds_provider": "draftkings",
+          "odds_capture_mode": "PRE_GAME_MULTI_BOOK",
+          "odds_updated_at": "2026-12-06T17:45:03.658Z",
+          "odds_data_state": "FRESH",
+          "name_ko": "유타 재즈",
+          "bookmaker_odds": [
+            {
+              "bookmaker": "draftkings",
+              "odds": 1.6757,
+              "american_odds": "-148",
+              "updated_at": "2026-12-06T17:45:03.658Z",
+              "deeplink": "https://sportsbook.draftkings.com/event/35133634?outcomes=0ML87533855_1"
+            },
+            {
+              "bookmaker": "fanduel",
+              "odds": 1.6579,
+              "american_odds": "-152",
+              "updated_at": "2026-12-06T17:45:08.725Z",
+              "deeplink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630765398&selectionId=237484"
+            },
+            {
+              "bookmaker": "betmgm",
+              "odds": 1.6897,
+              "american_odds": "-145",
+              "updated_at": "2026-12-06T17:44:30.000Z",
+              "deeplink": "https://www.nj.betmgm.com/en/sports/events/6:51991?options=6:51991-4856577-8141696"
+            },
+            {
+              "bookmaker": "caesars",
+              "odds": 1.6667,
+              "american_odds": "-150",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": "https://sportsbook.caesars.com/us/nj/bet/betslip?selectionIds=51e761f5-4938-31cc-b5ff-1083a502a999"
+            },
+            {
+              "bookmaker": "espnbet",
+              "odds": 1.6897,
+              "american_odds": "-145",
+              "updated_at": "2026-12-06T17:44:17.000Z",
+              "deeplink": "https://espnbet.app.link/?market_selection_id[0]=8680cdba-d117-4820-af76-6e2824e9b91c&odds_numerator[0]=2&odds_denominator[0]=1"
+            },
+            {
+              "bookmaker": "bovada",
+              "odds": 1.6667,
+              "american_odds": "-150",
+              "updated_at": "2026-12-06T17:43:57.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "unibet",
+              "odds": 1.6211,
+              "american_odds": "-161",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "pointsbet",
+              "odds": 1.6897,
+              "american_odds": "-145",
+              "updated_at": "2026-12-06T17:44:40.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "williamhill",
+              "odds": 1.6667,
+              "american_odds": "-150",
+              "updated_at": "2026-12-06T17:44:29.000Z",
+              "deeplink": null
+            }
+          ],
+          "model_p": 0.5157309745048402,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Milwaukee Bucks",
+          "odds": 2.25,
+          "odds_source": "SPORTSGAMEODDS",
+          "odds_provider": "draftkings",
+          "odds_capture_mode": "PRE_GAME_MULTI_BOOK",
+          "odds_updated_at": "2026-12-06T17:45:03.658Z",
+          "odds_data_state": "FRESH",
+          "name_ko": "밀워키 벅스",
+          "bookmaker_odds": [
+            {
+              "bookmaker": "draftkings",
+              "odds": 2.25,
+              "american_odds": "+125",
+              "updated_at": "2026-12-06T17:45:03.658Z",
+              "deeplink": "https://sportsbook.draftkings.com/event/35133634?outcomes=0ML87533855_3"
+            },
+            {
+              "bookmaker": "fanduel",
+              "odds": 2.28,
+              "american_odds": "+128",
+              "updated_at": "2026-12-06T17:45:08.725Z",
+              "deeplink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630765398&selectionId=237477"
+            },
+            {
+              "bookmaker": "betmgm",
+              "odds": 2.2,
+              "american_odds": "+120",
+              "updated_at": "2026-12-06T17:44:30.000Z",
+              "deeplink": "https://www.nj.betmgm.com/en/sports/events/6:51991?options=6:51991-4856577-8141697"
+            },
+            {
+              "bookmaker": "caesars",
+              "odds": 2.26,
+              "american_odds": "+126",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": "https://sportsbook.caesars.com/us/nj/bet/betslip?selectionIds=cc7e31b6-63f6-37de-ba70-193de01ab0c0"
+            },
+            {
+              "bookmaker": "espnbet",
+              "odds": 2.25,
+              "american_odds": "+125",
+              "updated_at": "2026-12-06T17:44:17.000Z",
+              "deeplink": "https://espnbet.app.link/?market_selection_id[0]=6f458062-53f2-4014-b692-ffe53ffdeb04&odds_numerator[0]=2&odds_denominator[0]=1"
+            },
+            {
+              "bookmaker": "bovada",
+              "odds": 2.3,
+              "american_odds": "+130",
+              "updated_at": "2026-12-06T17:43:57.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "unibet",
+              "odds": 2.32,
+              "american_odds": "+132",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "pointsbet",
+              "odds": 2.25,
+              "american_odds": "+125",
+              "updated_at": "2026-12-06T17:44:40.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "williamhill",
+              "odds": 2.2,
+              "american_odds": "+120",
+              "updated_at": "2026-12-06T17:44:29.000Z",
+              "deeplink": null
+            }
+          ],
+          "model_p": 0.48426902549515977,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261206",
+      "odds_source": "SPORTSGAMEODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "MULTI_BOOK_SOURCE_LABELED",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937097",
+      "home_ko": "유타 재즈",
+      "away_ko": "밀워키 벅스",
+      "odds_event_id": "wu3dJEvrJjCkf1U8MN5l",
+      "odds_league_id": "NBA",
+      "odds_books": [
+        "betmgm",
+        "bovada",
+        "caesars",
+        "draftkings",
+        "espnbet",
+        "fanduel",
+        "pointsbet",
+        "unibet",
+        "williamhill"
+      ],
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "NBA",
+        "competition_games": 11967,
+        "home_team_games": 784,
+        "away_team_games": 831,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-BASKETBALL-401937098",
+      "provider_event_id": "401937098",
+      "domain": "SPORTS",
+      "sport": "BASKETBALL",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "NBA",
+      "event_date": "2026-12-07",
+      "start_time": "08:00",
+      "start_label": "08:00",
+      "start_timestamp": 1796598000,
+      "time_known": true,
+      "status": "SCHEDULED",
+      "title": "Cleveland Cavaliers vs Orlando Magic",
+      "home": "Cleveland Cavaliers",
+      "away": "Orlando Magic",
+      "market_type": "TWO_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Cleveland Cavaliers",
+          "odds": 1.9346,
+          "odds_source": "SPORTSGAMEODDS",
+          "odds_provider": "draftkings",
+          "odds_capture_mode": "PRE_GAME_MULTI_BOOK",
+          "odds_updated_at": "2026-12-06T17:45:03.658Z",
+          "odds_data_state": "FRESH",
+          "name_ko": "클리블랜드 캐벌리어스",
+          "bookmaker_odds": [
+            {
+              "bookmaker": "draftkings",
+              "odds": 1.9346,
+              "american_odds": "-107",
+              "updated_at": "2026-12-06T17:45:03.658Z",
+              "deeplink": "https://sportsbook.draftkings.com/event/35133645?outcomes=0ML87533866_1"
+            },
+            {
+              "bookmaker": "fanduel",
+              "odds": 1.8929,
+              "american_odds": "-112",
+              "updated_at": "2026-12-06T17:45:08.725Z",
+              "deeplink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630765405&selectionId=60424"
+            },
+            {
+              "bookmaker": "betmgm",
+              "odds": 1.8929,
+              "american_odds": "-112",
+              "updated_at": "2026-12-06T17:44:30.000Z",
+              "deeplink": "https://www.nj.betmgm.com/en/sports/events/6:51988?options=6:51988-4856574-8141690"
+            },
+            {
+              "bookmaker": "caesars",
+              "odds": 1.9091,
+              "american_odds": "-110",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": "https://sportsbook.caesars.com/us/nj/bet/betslip?selectionIds=15bd554b-6605-3ba7-97a2-ce4777559eef"
+            },
+            {
+              "bookmaker": "espnbet",
+              "odds": 1.9524,
+              "american_odds": "-105",
+              "updated_at": "2026-12-06T17:44:17.000Z",
+              "deeplink": "https://espnbet.app.link/?market_selection_id[0]=514d1d92-345f-4d83-8e4d-b02267b77fc2&odds_numerator[0]=2&odds_denominator[0]=1"
+            },
+            {
+              "bookmaker": "bovada",
+              "odds": 1.8696,
+              "american_odds": "-115",
+              "updated_at": "2026-12-06T17:43:57.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "unibet",
+              "odds": 1.8197,
+              "american_odds": "-122",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "pointsbet",
+              "odds": 1.9009,
+              "american_odds": "-111",
+              "updated_at": "2026-12-06T17:44:40.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "williamhill",
+              "odds": 1.9091,
+              "american_odds": "-110",
+              "updated_at": "2026-12-06T17:44:29.000Z",
+              "deeplink": null
+            }
+          ],
+          "model_p": 0.5135412149385974,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Orlando Magic",
+          "odds": 1.9009,
+          "odds_source": "SPORTSGAMEODDS",
+          "odds_provider": "draftkings",
+          "odds_capture_mode": "PRE_GAME_MULTI_BOOK",
+          "odds_updated_at": "2026-12-06T17:45:03.658Z",
+          "odds_data_state": "FRESH",
+          "name_ko": "올랜도 매직",
+          "bookmaker_odds": [
+            {
+              "bookmaker": "draftkings",
+              "odds": 1.9009,
+              "american_odds": "-111",
+              "updated_at": "2026-12-06T17:45:03.658Z",
+              "deeplink": "https://sportsbook.draftkings.com/event/35133645?outcomes=0ML87533866_3"
+            },
+            {
+              "bookmaker": "fanduel",
+              "odds": 1.9615,
+              "american_odds": "-104",
+              "updated_at": "2026-12-06T17:45:08.725Z",
+              "deeplink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630765405&selectionId=237475"
+            },
+            {
+              "bookmaker": "betmgm",
+              "odds": 1.9524,
+              "american_odds": "-105",
+              "updated_at": "2026-12-06T17:44:30.000Z",
+              "deeplink": "https://www.nj.betmgm.com/en/sports/events/6:51988?options=6:51988-4856574-8141691"
+            },
+            {
+              "bookmaker": "caesars",
+              "odds": 1.9091,
+              "american_odds": "-110",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": "https://sportsbook.caesars.com/us/nj/bet/betslip?selectionIds=eecbb598-3c23-3f72-b67a-6889cd1ae5a2"
+            },
+            {
+              "bookmaker": "espnbet",
+              "odds": 1.8696,
+              "american_odds": "-115",
+              "updated_at": "2026-12-06T17:44:17.000Z",
+              "deeplink": "https://espnbet.app.link/?market_selection_id[0]=a01f0f96-8a24-4b1a-b0e3-3faef3d06d45&odds_numerator[0]=2&odds_denominator[0]=1"
+            },
+            {
+              "bookmaker": "bovada",
+              "odds": 1.9524,
+              "american_odds": "-105",
+              "updated_at": "2026-12-06T17:43:57.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "unibet",
+              "odds": 2.0,
+              "american_odds": "+100",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "pointsbet",
+              "odds": 1.9009,
+              "american_odds": "-111",
+              "updated_at": "2026-12-06T17:44:40.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "williamhill",
+              "odds": 1.9091,
+              "american_odds": "-110",
+              "updated_at": "2026-12-06T17:44:29.000Z",
+              "deeplink": null
+            }
+          ],
+          "model_p": 0.48645878506140255,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261206",
+      "odds_source": "SPORTSGAMEODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "MULTI_BOOK_SOURCE_LABELED",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937098",
+      "home_ko": "클리블랜드 캐벌리어스",
+      "away_ko": "올랜도 매직",
+      "odds_event_id": "MvGsNSCCRYg6PX7a46Bz",
+      "odds_league_id": "NBA",
+      "odds_books": [
+        "betmgm",
+        "bovada",
+        "caesars",
+        "draftkings",
+        "espnbet",
+        "fanduel",
+        "pointsbet",
+        "unibet",
+        "williamhill"
+      ],
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "NBA",
+        "competition_games": 11967,
+        "home_team_games": 800,
+        "away_team_games": 772,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-BASKETBALL-401937099",
+      "provider_event_id": "401937099",
+      "domain": "SPORTS",
+      "sport": "BASKETBALL",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "NBA",
+      "event_date": "2026-12-07",
+      "start_time": "08:00",
+      "start_label": "08:00",
+      "start_timestamp": 1796598000,
+      "time_known": true,
+      "status": "SCHEDULED",
+      "title": "New York Knicks vs Washington Wizards",
+      "home": "New York Knicks",
+      "away": "Washington Wizards",
+      "market_type": "TWO_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "New York Knicks",
+          "odds": 1.2137,
+          "odds_source": "SPORTSGAMEODDS",
+          "odds_provider": "draftkings",
+          "odds_capture_mode": "PRE_GAME_MULTI_BOOK",
+          "odds_updated_at": "2026-12-06T17:45:03.658Z",
+          "odds_data_state": "FRESH",
+          "name_ko": "뉴욕 닉스",
+          "bookmaker_odds": [
+            {
+              "bookmaker": "draftkings",
+              "odds": 1.2137,
+              "american_odds": "-468",
+              "updated_at": "2026-12-06T17:45:03.658Z",
+              "deeplink": "https://sportsbook.draftkings.com/event/35133646?outcomes=0ML87533867_1"
+            },
+            {
+              "bookmaker": "fanduel",
+              "odds": 1.2083,
+              "american_odds": "-480",
+              "updated_at": "2026-12-06T17:45:08.725Z",
+              "deeplink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630765385&selectionId=237482"
+            },
+            {
+              "bookmaker": "betmgm",
+              "odds": 1.2105,
+              "american_odds": "-475",
+              "updated_at": "2026-12-06T17:44:30.000Z",
+              "deeplink": "https://www.nj.betmgm.com/en/sports/events/6:51990?options=6:51990-4856576-8141694"
+            },
+            {
+              "bookmaker": "caesars",
+              "odds": 1.2198,
+              "american_odds": "-455",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": "https://sportsbook.caesars.com/us/nj/bet/betslip?selectionIds=a7cdc7da-2e44-3f15-a791-27d77ec18d90"
+            },
+            {
+              "bookmaker": "espnbet",
+              "odds": 1.2,
+              "american_odds": "-500",
+              "updated_at": "2026-12-06T17:44:17.000Z",
+              "deeplink": "https://espnbet.app.link/?market_selection_id[0]=12a60d25-8888-4109-8873-3cd4ff3f0493&odds_numerator[0]=2&odds_denominator[0]=1"
+            },
+            {
+              "bookmaker": "bovada",
+              "odds": 1.2083,
+              "american_odds": "-480",
+              "updated_at": "2026-12-06T17:43:57.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "unibet",
+              "odds": 1.2101,
+              "american_odds": "-476",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "pointsbet",
+              "odds": 1.2,
+              "american_odds": "-500",
+              "updated_at": "2026-12-06T17:44:40.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "williamhill",
+              "odds": 1.2222,
+              "american_odds": "-450",
+              "updated_at": "2026-12-06T17:44:29.000Z",
+              "deeplink": null
+            }
+          ],
+          "model_p": 0.818278109098375,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Washington Wizards",
+          "odds": 4.61,
+          "odds_source": "SPORTSGAMEODDS",
+          "odds_provider": "draftkings",
+          "odds_capture_mode": "PRE_GAME_MULTI_BOOK",
+          "odds_updated_at": "2026-12-06T17:45:03.658Z",
+          "odds_data_state": "FRESH",
+          "name_ko": "워싱턴 위저즈",
+          "bookmaker_odds": [
+            {
+              "bookmaker": "draftkings",
+              "odds": 4.61,
+              "american_odds": "+361",
+              "updated_at": "2026-12-06T17:45:03.658Z",
+              "deeplink": "https://sportsbook.draftkings.com/event/35133646?outcomes=0ML87533867_3"
+            },
+            {
+              "bookmaker": "fanduel",
+              "odds": 4.7,
+              "american_odds": "+370",
+              "updated_at": "2026-12-06T17:45:08.725Z",
+              "deeplink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630765385&selectionId=237485"
+            },
+            {
+              "bookmaker": "betmgm",
+              "odds": 4.75,
+              "american_odds": "+375",
+              "updated_at": "2026-12-06T17:44:30.000Z",
+              "deeplink": "https://www.nj.betmgm.com/en/sports/events/6:51990?options=6:51990-4856576-8141695"
+            },
+            {
+              "bookmaker": "caesars",
+              "odds": 4.45,
+              "american_odds": "+345",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": "https://sportsbook.caesars.com/us/nj/bet/betslip?selectionIds=218fc970-97c9-3e8a-af96-556102ad6b62"
+            },
+            {
+              "bookmaker": "espnbet",
+              "odds": 4.6,
+              "american_odds": "+360",
+              "updated_at": "2026-12-06T17:44:17.000Z",
+              "deeplink": "https://espnbet.app.link/?market_selection_id[0]=a7c7404a-1e7d-4e36-a720-e7c56321eabd&odds_numerator[0]=2&odds_denominator[0]=1"
+            },
+            {
+              "bookmaker": "bovada",
+              "odds": 4.5,
+              "american_odds": "+350",
+              "updated_at": "2026-12-06T17:43:57.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "unibet",
+              "odds": 4.6,
+              "american_odds": "+360",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "pointsbet",
+              "odds": 4.75,
+              "american_odds": "+375",
+              "updated_at": "2026-12-06T17:44:40.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "williamhill",
+              "odds": 4.2,
+              "american_odds": "+320",
+              "updated_at": "2026-12-06T17:44:29.000Z",
+              "deeplink": null
+            }
+          ],
+          "model_p": 0.181721890901625,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261206",
+      "odds_source": "SPORTSGAMEODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "MULTI_BOOK_SOURCE_LABELED",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937099",
+      "home_ko": "뉴욕 닉스",
+      "away_ko": "워싱턴 위저즈",
+      "odds_event_id": "YoYzr93dzI3mphgT9PlN",
+      "odds_league_id": "NBA",
+      "odds_books": [
+        "betmgm",
+        "bovada",
+        "caesars",
+        "draftkings",
+        "espnbet",
+        "fanduel",
+        "pointsbet",
+        "unibet",
+        "williamhill"
+      ],
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "NBA",
+        "competition_games": 11967,
+        "home_team_games": 804,
+        "away_team_games": 753,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-BASKETBALL-401937100",
+      "provider_event_id": "401937100",
+      "domain": "SPORTS",
+      "sport": "BASKETBALL",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "NBA",
+      "event_date": "2026-12-07",
+      "start_time": "09:00",
+      "start_label": "09:00",
+      "start_timestamp": 1796601600,
+      "time_known": true,
+      "status": "SCHEDULED",
+      "title": "Minnesota Timberwolves vs LA Clippers",
+      "home": "Minnesota Timberwolves",
+      "away": "LA Clippers",
+      "market_type": "TWO_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Minnesota Timberwolves",
+          "odds": 1.2967,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:10.373245+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "미네소타 팀버울브스",
+          "model_p": 0.7557521947215917,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "LA Clippers",
+          "odds": 3.71,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:10.373245+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "LA 클리퍼스",
+          "model_p": 0.2442478052784083,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261206",
+      "odds_source": "ESPN_PUBLIC_ODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "SOURCE_LABELED_MARKET",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937100",
+      "home_ko": "미네소타 팀버울브스",
+      "away_ko": "LA 클리퍼스",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "NBA",
+        "competition_games": 11967,
+        "home_team_games": 801,
+        "away_team_games": 801,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-BASKETBALL-401937101",
+      "provider_event_id": "401937101",
+      "domain": "SPORTS",
+      "sport": "BASKETBALL",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "NBA",
+      "event_date": "2026-12-07",
+      "start_time": "09:00",
+      "start_label": "09:00",
+      "start_timestamp": 1796601600,
+      "time_known": true,
+      "status": "SCHEDULED",
+      "title": "Oklahoma City Thunder vs Los Angeles Lakers",
+      "home": "Oklahoma City Thunder",
+      "away": "Los Angeles Lakers",
+      "market_type": "TWO_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Oklahoma City Thunder",
+          "odds": 1.8547,
+          "odds_source": "SPORTSGAMEODDS",
+          "odds_provider": "draftkings",
+          "odds_capture_mode": "PRE_GAME_MULTI_BOOK",
+          "odds_updated_at": "2026-12-06T17:45:03.658Z",
+          "odds_data_state": "FRESH",
+          "name_ko": "오클라호마시티 선더",
+          "bookmaker_odds": [
+            {
+              "bookmaker": "draftkings",
+              "odds": 1.8547,
+              "american_odds": "-117",
+              "updated_at": "2026-12-06T17:45:03.658Z",
+              "deeplink": "https://sportsbook.draftkings.com/event/35139492?outcomes=0ML87548842_1"
+            },
+            {
+              "bookmaker": "fanduel",
+              "odds": 1.8621,
+              "american_odds": "-116",
+              "updated_at": "2026-12-06T17:45:08.725Z",
+              "deeplink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630765395&selectionId=3319741"
+            },
+            {
+              "bookmaker": "betmgm",
+              "odds": 1.8333,
+              "american_odds": "-120",
+              "updated_at": "2026-12-06T17:44:30.000Z",
+              "deeplink": "https://www.nj.betmgm.com/en/sports/events/6:51993?options=6:51993-4856578-8141698"
+            },
+            {
+              "bookmaker": "caesars",
+              "odds": 1.8333,
+              "american_odds": "-120",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": "https://sportsbook.caesars.com/us/nj/bet/betslip?selectionIds=5eaf1451-adc5-3f6d-9aea-00fa4af68baf"
+            },
+            {
+              "bookmaker": "espnbet",
+              "odds": 1.8333,
+              "american_odds": "-120",
+              "updated_at": "2026-12-06T17:44:17.000Z",
+              "deeplink": "https://espnbet.app.link/?market_selection_id[0]=cd01f1bc-cfa5-4403-b975-026d99452e55&odds_numerator[0]=2&odds_denominator[0]=1"
+            },
+            {
+              "bookmaker": "bovada",
+              "odds": 1.8696,
+              "american_odds": "-115",
+              "updated_at": "2026-12-06T17:43:57.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "unibet",
+              "odds": 1.9009,
+              "american_odds": "-111",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "pointsbet",
+              "odds": 1.8696,
+              "american_odds": "-115",
+              "updated_at": "2026-12-06T17:44:40.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "williamhill",
+              "odds": 1.8,
+              "american_odds": "-125",
+              "updated_at": "2026-12-06T17:44:29.000Z",
+              "deeplink": null
+            }
+          ],
+          "model_p": 0.4860127084345998,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Los Angeles Lakers",
+          "odds": 1.9901,
+          "odds_source": "SPORTSGAMEODDS",
+          "odds_provider": "draftkings",
+          "odds_capture_mode": "PRE_GAME_MULTI_BOOK",
+          "odds_updated_at": "2026-12-06T17:45:03.658Z",
+          "odds_data_state": "FRESH",
+          "name_ko": "LA 레이커스",
+          "bookmaker_odds": [
+            {
+              "bookmaker": "draftkings",
+              "odds": 1.9901,
+              "american_odds": "-101",
+              "updated_at": "2026-12-06T17:45:03.658Z",
+              "deeplink": "https://sportsbook.draftkings.com/event/35139492?outcomes=0ML87548842_3"
+            },
+            {
+              "bookmaker": "fanduel",
+              "odds": 1.9804,
+              "american_odds": "-102",
+              "updated_at": "2026-12-06T17:45:08.725Z",
+              "deeplink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630765395&selectionId=5368712"
+            },
+            {
+              "bookmaker": "betmgm",
+              "odds": 2.0,
+              "american_odds": "+100",
+              "updated_at": "2026-12-06T17:44:30.000Z",
+              "deeplink": "https://www.nj.betmgm.com/en/sports/events/6:51993?options=6:51993-4856578-8141699"
+            },
+            {
+              "bookmaker": "caesars",
+              "odds": 2.0,
+              "american_odds": "+100",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": "https://sportsbook.caesars.com/us/nj/bet/betslip?selectionIds=00d68816-2269-3db6-a37b-eb50073f362e"
+            },
+            {
+              "bookmaker": "espnbet",
+              "odds": 2.0,
+              "american_odds": "+100",
+              "updated_at": "2026-12-06T17:44:17.000Z",
+              "deeplink": "https://espnbet.app.link/?market_selection_id[0]=85e94604-87bc-412f-87cc-01e885ed6e38&odds_numerator[0]=2&odds_denominator[0]=1"
+            },
+            {
+              "bookmaker": "bovada",
+              "odds": 1.9524,
+              "american_odds": "-105",
+              "updated_at": "2026-12-06T17:43:57.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "unibet",
+              "odds": 1.9174,
+              "american_odds": "-109",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "pointsbet",
+              "odds": 1.9524,
+              "american_odds": "-105",
+              "updated_at": "2026-12-06T17:44:40.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "williamhill",
+              "odds": 2.0,
+              "american_odds": "+100",
+              "updated_at": "2026-12-06T17:44:29.000Z",
+              "deeplink": null
+            }
+          ],
+          "model_p": 0.5139872915654002,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261206",
+      "odds_source": "SPORTSGAMEODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "MULTI_BOOK_SOURCE_LABELED",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937101",
+      "home_ko": "오클라호마시티 선더",
+      "away_ko": "LA 레이커스",
+      "odds_event_id": "7yNB2a8prif3kHYAmtZs",
+      "odds_league_id": "NBA",
+      "odds_books": [
+        "betmgm",
+        "bovada",
+        "caesars",
+        "draftkings",
+        "espnbet",
+        "fanduel",
+        "pointsbet",
+        "unibet",
+        "williamhill"
+      ],
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "NBA",
+        "competition_games": 11967,
+        "home_team_games": 814,
+        "away_team_games": 822,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-BASKETBALL-401937102",
+      "provider_event_id": "401937102",
+      "domain": "SPORTS",
+      "sport": "BASKETBALL",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "NBA",
+      "event_date": "2026-12-07",
+      "start_time": "11:00",
+      "start_label": "11:00",
+      "start_timestamp": 1796608800,
+      "time_known": true,
+      "status": "SCHEDULED",
+      "title": "Denver Nuggets vs Sacramento Kings",
+      "home": "Denver Nuggets",
+      "away": "Sacramento Kings",
+      "market_type": "TWO_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Denver Nuggets",
+          "odds": 1.1124,
+          "odds_source": "SPORTSGAMEODDS",
+          "odds_provider": "draftkings",
+          "odds_capture_mode": "PRE_GAME_MULTI_BOOK",
+          "odds_updated_at": "2026-12-06T17:45:03.658Z",
+          "odds_data_state": "FRESH",
+          "name_ko": "덴버 너기츠",
+          "bookmaker_odds": [
+            {
+              "bookmaker": "draftkings",
+              "odds": 1.1124,
+              "american_odds": "-890",
+              "updated_at": "2026-12-06T17:45:03.658Z",
+              "deeplink": "https://sportsbook.draftkings.com/event/35139491?outcomes=0ML87548840_1"
+            },
+            {
+              "bookmaker": "fanduel",
+              "odds": 1.1111,
+              "american_odds": "-900",
+              "updated_at": "2026-12-06T17:45:08.725Z",
+              "deeplink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630765388&selectionId=237492"
+            },
+            {
+              "bookmaker": "betmgm",
+              "odds": 1.1111,
+              "american_odds": "-900",
+              "updated_at": "2026-12-06T17:44:30.000Z",
+              "deeplink": "https://www.nj.betmgm.com/en/sports/events/6:51997?options=6:51997-4856580-8141702"
+            },
+            {
+              "bookmaker": "caesars",
+              "odds": 1.1111,
+              "american_odds": "-900",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": "https://sportsbook.caesars.com/us/nj/bet/betslip?selectionIds=601ff95c-8e40-3893-923d-30f8de645c46"
+            },
+            {
+              "bookmaker": "espnbet",
+              "odds": 1.1,
+              "american_odds": "-1000",
+              "updated_at": "2026-12-06T17:44:17.000Z",
+              "deeplink": "https://espnbet.app.link/?market_selection_id[0]=e5498e95-d206-4d7b-ad1c-152c6693dcd4&odds_numerator[0]=2&odds_denominator[0]=1"
+            },
+            {
+              "bookmaker": "bovada",
+              "odds": 1.1111,
+              "american_odds": "-900",
+              "updated_at": "2026-12-06T17:43:57.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "unibet",
+              "odds": 1.1499,
+              "american_odds": "-667",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "pointsbet",
+              "odds": 1.1,
+              "american_odds": "-1000",
+              "updated_at": "2026-12-06T17:44:40.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "williamhill",
+              "odds": 1.1111,
+              "american_odds": "-900",
+              "updated_at": "2026-12-06T17:44:29.000Z",
+              "deeplink": null
+            }
+          ],
+          "model_p": 0.8121770317856427,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Sacramento Kings",
+          "odds": 7.0,
+          "odds_source": "SPORTSGAMEODDS",
+          "odds_provider": "draftkings",
+          "odds_capture_mode": "PRE_GAME_MULTI_BOOK",
+          "odds_updated_at": "2026-12-06T17:45:03.658Z",
+          "odds_data_state": "FRESH",
+          "name_ko": "새크라멘토 킹스",
+          "bookmaker_odds": [
+            {
+              "bookmaker": "draftkings",
+              "odds": 7.0,
+              "american_odds": "+600",
+              "updated_at": "2026-12-06T17:45:03.658Z",
+              "deeplink": "https://sportsbook.draftkings.com/event/35139491?outcomes=0ML87548840_3"
+            },
+            {
+              "bookmaker": "fanduel",
+              "odds": 7.1,
+              "american_odds": "+610",
+              "updated_at": "2026-12-06T17:45:08.725Z",
+              "deeplink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.630765388&selectionId=237470"
+            },
+            {
+              "bookmaker": "betmgm",
+              "odds": 7.5,
+              "american_odds": "+650",
+              "updated_at": "2026-12-06T17:44:30.000Z",
+              "deeplink": "https://www.nj.betmgm.com/en/sports/events/6:51997?options=6:51997-4856580-8141703"
+            },
+            {
+              "bookmaker": "caesars",
+              "odds": 7.0,
+              "american_odds": "+600",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": "https://sportsbook.caesars.com/us/nj/bet/betslip?selectionIds=5c8d4084-2b00-3486-b9e0-00462612a044"
+            },
+            {
+              "bookmaker": "espnbet",
+              "odds": 7.0,
+              "american_odds": "+600",
+              "updated_at": "2026-12-06T17:44:17.000Z",
+              "deeplink": "https://espnbet.app.link/?market_selection_id[0]=8f1c0f79-f348-4ca8-8a24-9ee2340451b7&odds_numerator[0]=2&odds_denominator[0]=1"
+            },
+            {
+              "bookmaker": "bovada",
+              "odds": 6.75,
+              "american_odds": "+575",
+              "updated_at": "2026-12-06T17:43:57.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "unibet",
+              "odds": 5.75,
+              "american_odds": "+475",
+              "updated_at": "2026-12-06T17:44:49.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "pointsbet",
+              "odds": 7.5,
+              "american_odds": "+650",
+              "updated_at": "2026-12-06T17:44:40.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "williamhill",
+              "odds": 6.5,
+              "american_odds": "+550",
+              "updated_at": "2026-12-06T17:44:29.000Z",
+              "deeplink": null
+            }
+          ],
+          "model_p": 0.1878229682143573,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261206",
+      "odds_source": "SPORTSGAMEODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "MULTI_BOOK_SOURCE_LABELED",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937102",
+      "home_ko": "덴버 너기츠",
+      "away_ko": "새크라멘토 킹스",
+      "odds_event_id": "PejHNhMLp15qhmTaKb21",
+      "odds_league_id": "NBA",
+      "odds_books": [
+        "betmgm",
+        "bovada",
+        "caesars",
+        "draftkings",
+        "espnbet",
+        "fanduel",
+        "pointsbet",
+        "unibet",
+        "williamhill"
+      ],
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "NBA",
+        "competition_games": 11967,
+        "home_team_games": 845,
+        "away_team_games": 755,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-BASKETBALL-KBL-S49G01N88",
+      "provider_event_id": "S49G01N88",
+      "domain": "SPORTS",
+      "sport": "BASKETBALL",
+      "provider": "KBL_OFFICIAL",
+      "provider_kind": "OFFICIAL_JSON_API",
+      "competition": "KBL",
+      "event_date": "2026-12-07",
+      "start_time": "19:00",
+      "start_label": "19:00",
+      "start_timestamp": 1796637600,
+      "time_known": true,
+      "status": "SCHEDULED",
+      "title": "창원 LG vs 서울 SK",
+      "home": "창원 LG",
+      "away": "서울 SK",
+      "market_type": "TWO_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "창원 LG",
+          "model_p": 0.515651021779746,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "서울 SK",
+          "model_p": 0.484348978220254,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "KBL_SEASON_GRADE_1",
+      "data_state": "FRESH",
+      "source_url": "https://api.kbl.or.kr/match/list?fromDate=20261207&toDate=20261207&tcodeList=all&seasonGrade=1",
+      "venue": "창원체육관",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "KBL",
+        "competition_games": 2252,
+        "home_team_games": 253,
+        "away_team_games": 271,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-SOCCER-401912580",
+      "provider_event_id": "401912580",
+      "domain": "SPORTS",
+      "sport": "SOCCER",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "AFC Champions League Elite",
+      "event_date": "2026-12-07",
+      "start_time": "22:45",
+      "start_label": "22:45",
+      "start_timestamp": 1796651100,
+      "time_known": true,
+      "status": "SCHEDULED",
+      "title": "Pakhtakor vs Tractor",
+      "home": "Pakhtakor",
+      "away": "Tractor",
+      "market_type": "THREE_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Pakhtakor",
+          "odds": 2.45,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.688628+09:00",
+          "odds_data_state": "FRESH",
+          "model_source": "sports_elo_v0.2",
+          "model_state": "INSUFFICIENT_LEAGUE_HISTORY"
+        },
+        {
+          "key": "DRAW",
+          "name": "무승부",
+          "odds": 3.25,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.688628+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "무승부",
+          "model_source": "sports_elo_v0.2",
+          "model_state": "INSUFFICIENT_LEAGUE_HISTORY"
+        },
+        {
+          "key": "AWAY",
+          "name": "Tractor",
+          "odds": 2.95,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-07T02:45:07.688628+09:00",
+          "odds_data_state": "FRESH",
+          "model_source": "sports_elo_v0.2",
+          "model_state": "INSUFFICIENT_LEAGUE_HISTORY"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/scoreboard?dates=20261207",
+      "odds_source": "ESPN_PUBLIC_ODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "SOURCE_LABELED_MARKET",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/afc.champions/summary?event=401912580",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "AFC Champions League Elite",
+        "competition_games": 929,
+        "home_team_games": 2,
+        "away_team_games": 3,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": false,
+      "model_state": "INSUFFICIENT_LEAGUE_HISTORY"
+    }
+  ],
+  "integrity": {
+    "policy": "CURRENT_SOURCE_AUTHORITATIVE_NO_PHANTOM_RECOVERY",
+    "hard_failures": [],
+    "stale_events": 0,
+    "sports_multibook_status": "PASS"
+  },
+  "team_name_localization": {
+    "language": "ko",
+    "translated_fields": 30,
+    "missing_team_names": [
+      "Pakhtakor",
+      "SV Elversberg",
+      "Stade Rennais",
+      "Tractor"
+    ]
+  },
+  "odds_provider": {
+    "provider": "SportsGameOdds",
+    "status": "PASS",
+    "plan_mode": "AMATEUR_LEAGUE_AWARE",
+    "events_enriched": 6,
+    "outcomes_enriched": 12,
+    "meta": [
+      {
+        "sport": "SOCCER",
+        "status": "SKIP",
+        "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+        "local_scheduled_competitions": [
+          "AFC Champions League Elite",
+          "LaLiga",
+          "Ligue 1",
+          "Serie A"
+        ],
+        "unsupported_on_amateur": [
+          "AFC Champions League Elite",
+          "LaLiga",
+          "Ligue 1",
+          "Serie A"
+        ],
+        "league_ids": [],
+        "events": 0
+      },
+      {
+        "sport": "BASEBALL",
+        "status": "SKIP",
+        "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+        "local_scheduled_competitions": [],
+        "unsupported_on_amateur": [],
+        "league_ids": [],
+        "events": 0
+      },
+      {
+        "sport": "BASKETBALL",
+        "status": "PASS",
+        "events": 7,
+        "next_cursor": null,
+        "league_ids": [
+          "NBA"
+        ],
+        "bookmaker_filter": "PLAN_ACCESSIBLE_BOOKMAKERS",
+        "query_mode": "AMATEUR_LEAGUE_AWARE_MAIN_MONEYLINE",
+        "local_scheduled_competitions": [
+          "KBL",
+          "NBA"
+        ],
+        "unsupported_on_amateur": [
+          "KBL"
+        ]
+      },
+      {
+        "sport": "VOLLEYBALL",
+        "status": "SKIP",
+        "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+        "local_scheduled_competitions": [],
+        "unsupported_on_amateur": [],
+        "league_ids": [],
+        "events": 0
+      }
+    ],
+    "errors": [],
+    "updated_at": "2026-12-07T02:45:17.881357+09:00",
+    "status_contract": "PASS_ONLY_WHEN_AT_LEAST_ONE_EVENT_ENRICHED; NO_ELIGIBLE_LEAGUE_AND_NO_MATCH_ARE_NON_ERROR_STATES"
+  }
+}
