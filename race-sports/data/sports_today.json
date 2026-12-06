@@ -2227,7 +2227,7 @@
       "start_label": "16:30",
       "start_timestamp": 1796542200,
       "time_known": true,
-      "status": "LIVE",
+      "status": "FINAL",
       "title": "원주 DB vs 울산 현대모비스",
       "home": "원주 DB",
       "away": "울산 현대모비스",
@@ -2253,10 +2253,6 @@
       "data_state": "FRESH",
       "source_url": "https://api.kbl.or.kr/match/list?fromDate=20261206&toDate=20261206&tcodeList=all&seasonGrade=1",
       "venue": "원주DB프로미아레나",
-      "score": {
-        "home": 65,
-        "away": 60
-      },
       "model_source": "sports_elo_v0.2",
       "value_enabled": false,
       "model_history_scope": {
@@ -2268,7 +2264,16 @@
         "min_team_games": 5
       },
       "model_validated": true,
-      "model_state": "VALIDATED_HOLDOUT"
+      "model_state": "VALIDATED_HOLDOUT",
+      "result": {
+        "official": true,
+        "status": "CONFIRMED",
+        "home_score": 79,
+        "away_score": 74,
+        "winner_key": "HOME",
+        "source": "KBL_OFFICIAL",
+        "updated_at": "2026-12-06T20:02:53.113846+09:00"
+      }
     },
     {
       "id": "SPORTS-SOCCER-401875017",
@@ -3222,25 +3227,25 @@
     },
     "performance": {
       "version": "SPORTS_TOP3_PERFORMANCE_V5_PENDING_SOURCE_RECHECK",
-      "updated_at": "2026-12-06T13:23:05+09:00",
+      "updated_at": "2026-12-06T20:02:56+09:00",
       "summary": {
         "overall": {
           "picks": 51,
-          "evaluated": 47,
-          "pending": 4,
+          "evaluated": 49,
+          "pending": 2,
           "hits": 28,
-          "misses": 19,
-          "hit_rate": 0.595745,
+          "misses": 21,
+          "hit_rate": 0.571429,
           "paper_roi": {
             "stake_per_pick_krw": 100000,
             "odds_locked_picks": 22,
-            "settled": 19,
-            "pending": 3,
+            "settled": 20,
+            "pending": 2,
             "excluded_no_locked_odds": 1,
-            "total_staked_krw": 1900000,
+            "total_staked_krw": 2000000,
             "total_return_krw": 1712120,
-            "net_profit_krw": -187880,
-            "roi": -0.098884
+            "net_profit_krw": -287880,
+            "roi": -0.14394
           }
         },
         "by_sport": {
@@ -3284,21 +3289,21 @@
           },
           "BASKETBALL": {
             "picks": 41,
-            "evaluated": 39,
-            "pending": 2,
+            "evaluated": 41,
+            "pending": 0,
             "hits": 23,
-            "misses": 16,
-            "hit_rate": 0.589744,
+            "misses": 18,
+            "hit_rate": 0.560976,
             "paper_roi": {
               "stake_per_pick_krw": 100000,
               "odds_locked_picks": 18,
-              "settled": 17,
-              "pending": 1,
+              "settled": 18,
+              "pending": 0,
               "excluded_no_locked_odds": 1,
-              "total_staked_krw": 1700000,
+              "total_staked_krw": 1800000,
               "total_return_krw": 1512120,
-              "net_profit_krw": -187880,
-              "roi": -0.110518
+              "net_profit_krw": -287880,
+              "roi": -0.159933
             }
           },
           "VOLLEYBALL": {
@@ -3335,9 +3340,9 @@
         },
         "BASKETBALL": {
           "state": "TIGHTEN_REVIEW",
-          "evaluated": 39,
+          "evaluated": 41,
           "hits": 23,
-          "hit_rate": 0.589744,
+          "hit_rate": 0.560976,
           "target_hit_rate": 0.7
         },
         "VOLLEYBALL": {
@@ -3396,7 +3401,14 @@
           "model_p": 0.70411176,
           "locked_odds": null,
           "locked_odds_provider": null,
-          "resolution_state": "PENDING_RESULT",
+          "resolution_state": "RESOLVED_CURRENT",
+          "evaluation": {
+            "winner_key": "AWAY",
+            "hit": false,
+            "evaluated_at": "2026-12-06T20:02:56+09:00",
+            "source": "CURRENT_SNAPSHOT",
+            "source_snapshot_date": "2026-12-06"
+          },
           "virtual_bet": {
             "state": "EXCLUDED_NO_LOCKED_ODDS",
             "stake_krw": 100000
@@ -3413,12 +3425,23 @@
           "model_p": 0.70526286,
           "locked_odds": 1.5208,
           "locked_odds_provider": "draftkings",
-          "resolution_state": "PENDING_RESULT",
+          "resolution_state": "RESOLVED_CURRENT",
+          "evaluation": {
+            "winner_key": "AWAY",
+            "hit": false,
+            "evaluated_at": "2026-12-06T20:02:56+09:00",
+            "source": "CURRENT_SNAPSHOT",
+            "source_snapshot_date": "2026-12-06"
+          },
           "virtual_bet": {
-            "state": "PENDING_RESULT",
+            "state": "SETTLED",
             "stake_krw": 100000,
             "locked_decimal_odds": 1.5208,
-            "odds_provider": "draftkings"
+            "odds_provider": "draftkings",
+            "hit": false,
+            "return_krw": 0,
+            "profit_krw": -100000,
+            "settled_at": "2026-12-06T20:02:56+09:00"
           }
         },
         {
@@ -3545,7 +3568,7 @@
       "carryover": {
         "resolved_from_history": 0,
         "conflicts": 0,
-        "pending_within_window": 4,
+        "pending_within_window": 2,
         "unresolved_after_window": 0,
         "window_days": 3
       },
@@ -3564,18 +3587,18 @@
     },
     "oos_probability_report": {
       "version": "SPORTS_TOP3_PROBABILITY_REPORT_V1_TRUE_OOS_WILSON95",
-      "generated_at": "2026-12-06T13:23:05+09:00",
+      "generated_at": "2026-12-06T20:02:56+09:00",
       "overall": {
         "observed": 619,
-        "evaluated": 513,
-        "pending": 106,
-        "hits": 291,
-        "misses": 222,
-        "hit_rate": 0.567251,
-        "mean_model_p": 0.6016,
-        "calibration_gap": -0.034349,
-        "wilson95_lower": 0.524034,
-        "wilson95_upper": 0.609469
+        "evaluated": 517,
+        "pending": 102,
+        "hits": 293,
+        "misses": 224,
+        "hit_rate": 0.566731,
+        "mean_model_p": 0.601881,
+        "calibration_gap": -0.03515,
+        "wilson95_lower": 0.52368,
+        "wilson95_upper": 0.608798
       },
       "bins": {
         "UNDER_50": {
@@ -3604,15 +3627,15 @@
         },
         "55_60": {
           "observed": 95,
-          "evaluated": 81,
-          "pending": 14,
-          "hits": 43,
+          "evaluated": 83,
+          "pending": 12,
+          "hits": 45,
           "misses": 38,
-          "hit_rate": 0.530864,
-          "mean_model_p": 0.571311,
-          "calibration_gap": -0.040447,
-          "wilson95_lower": 0.423267,
-          "wilson95_upper": 0.635666
+          "hit_rate": 0.542169,
+          "mean_model_p": 0.571306,
+          "calibration_gap": -0.029137,
+          "wilson95_lower": 0.4355,
+          "wilson95_upper": 0.645106
         },
         "60_65": {
           "observed": 76,
@@ -3640,15 +3663,15 @@
         },
         "70_75": {
           "observed": 52,
-          "evaluated": 46,
-          "pending": 6,
+          "evaluated": 48,
+          "pending": 4,
           "hits": 30,
-          "misses": 16,
-          "hit_rate": 0.652174,
-          "mean_model_p": 0.724066,
-          "calibration_gap": -0.071892,
-          "wilson95_lower": 0.507701,
-          "wilson95_upper": 0.77319
+          "misses": 18,
+          "hit_rate": 0.625,
+          "mean_model_p": 0.723259,
+          "calibration_gap": -0.098259,
+          "wilson95_lower": 0.483628,
+          "wilson95_upper": 0.747847
         },
         "75_PLUS": {
           "observed": 69,
@@ -3867,15 +3890,15 @@
         "BASKETBALL": {
           "overall": {
             "observed": 309,
-            "evaluated": 301,
-            "pending": 8,
-            "hits": 178,
-            "misses": 123,
-            "hit_rate": 0.591362,
-            "mean_model_p": 0.657417,
-            "calibration_gap": -0.066055,
-            "wilson95_lower": 0.535016,
-            "wilson95_upper": 0.645406
+            "evaluated": 305,
+            "pending": 4,
+            "hits": 180,
+            "misses": 125,
+            "hit_rate": 0.590164,
+            "mean_model_p": 0.657161,
+            "calibration_gap": -0.066997,
+            "wilson95_lower": 0.534182,
+            "wilson95_upper": 0.643903
           },
           "bins": {
             "UNDER_50": {
@@ -3904,15 +3927,15 @@
             },
             "55_60": {
               "observed": 52,
-              "evaluated": 49,
-              "pending": 3,
-              "hits": 26,
+              "evaluated": 51,
+              "pending": 1,
+              "hits": 28,
               "misses": 23,
-              "hit_rate": 0.530612,
-              "mean_model_p": 0.572373,
-              "calibration_gap": -0.041761,
-              "wilson95_lower": 0.393809,
-              "wilson95_upper": 0.662965
+              "hit_rate": 0.54902,
+              "mean_model_p": 0.572323,
+              "calibration_gap": -0.023303,
+              "wilson95_lower": 0.413847,
+              "wilson95_upper": 0.677325
             },
             "60_65": {
               "observed": 51,
@@ -3940,15 +3963,15 @@
             },
             "70_75": {
               "observed": 41,
-              "evaluated": 39,
-              "pending": 2,
+              "evaluated": 41,
+              "pending": 0,
               "hits": 23,
-              "misses": 16,
-              "hit_rate": 0.589744,
-              "mean_model_p": 0.724181,
-              "calibration_gap": -0.134437,
-              "wilson95_lower": 0.434186,
-              "wilson95_upper": 0.729207
+              "misses": 18,
+              "hit_rate": 0.560976,
+              "mean_model_p": 0.72323,
+              "calibration_gap": -0.162254,
+              "wilson95_lower": 0.410405,
+              "wilson95_upper": 0.701099
             },
             "75_PLUS": {
               "observed": 62,
@@ -4149,5 +4172,23 @@
     "errors": [],
     "updated_at": "2026-12-06T17:59:27.130964+09:00",
     "status_contract": "PASS_ONLY_WHEN_AT_LEAST_ONE_EVENT_ENRICHED; NO_ELIGIBLE_LEAGUE_AND_NO_MATCH_ARE_NON_ERROR_STATES"
+  },
+  "fast_results": {
+    "version": "SPORTS_FAST_RESULTS_V1_RESULT_ONLY",
+    "updated_at": "2026-12-06T20:02:52+09:00",
+    "polled_sports": [
+      "BASKETBALL"
+    ],
+    "field_changes": 3,
+    "providers": [
+      {
+        "sport": "BASKETBALL",
+        "status": "PASS",
+        "matched": 1,
+        "field_changes": 3,
+        "provider": "ESPN_PUBLIC+KBL_OFFICIAL"
+      }
+    ],
+    "policy": "RESULT_ONLY_DELTA; CURRENT_EVENT_IDS_ONLY; NO_EVENT_INSERT; NO_ODDS_OR_MODEL_MUTATION; NO_STATUS_DOWNGRADE"
   }
 }
