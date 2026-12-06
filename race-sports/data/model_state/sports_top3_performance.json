@@ -2519,13 +2519,32 @@
       "away": "Atalanta",
       "home_ko": "라치오",
       "away_ko": "아탈란타",
-      "resolution_state": "PENDING_RESULT",
+      "resolution_state": "RESOLVED_FROM_HISTORY",
       "virtual_bet": {
-        "state": "PENDING_RESULT",
+        "state": "SETTLED",
         "stake_krw": 100000,
         "locked_decimal_odds": 2.0,
-        "odds_provider": "DraftKings"
-      }
+        "odds_provider": "DraftKings",
+        "hit": false,
+        "return_krw": 0,
+        "profit_krw": -100000,
+        "settled_at": "2026-12-07T06:33:39+09:00"
+      },
+      "result_recheck": {
+        "checked_at": "2026-12-07T06:33:39+09:00",
+        "state": "FINAL_VERIFIED",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875029"
+      },
+      "evaluation": {
+        "winner_key": "DRAW",
+        "hit": false,
+        "evaluated_at": "2026-12-07T06:33:39+09:00",
+        "source": "ESPN_EVENT_SUMMARY_RECHECK",
+        "source_snapshot_date": "2026-12-07",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/ita.1/summary?event=401875029"
+      },
+      "final_home_score": 2,
+      "final_away_score": 2
     },
     "SPORTS-SOCCER-401876377": {
       "event_id": "SPORTS-SOCCER-401876377",
@@ -2558,13 +2577,32 @@
       "home": "Troyes",
       "away": "Lyon",
       "away_ko": "리옹",
-      "resolution_state": "PENDING_RESULT",
+      "resolution_state": "RESOLVED_FROM_HISTORY",
       "virtual_bet": {
-        "state": "PENDING_RESULT",
+        "state": "SETTLED",
         "stake_krw": 100000,
         "locked_decimal_odds": 1.9524,
-        "odds_provider": "DraftKings"
-      }
+        "odds_provider": "DraftKings",
+        "hit": true,
+        "return_krw": 195240,
+        "profit_krw": 95240,
+        "settled_at": "2026-12-07T06:33:39+09:00"
+      },
+      "result_recheck": {
+        "checked_at": "2026-12-07T06:33:39+09:00",
+        "state": "FINAL_VERIFIED",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876377"
+      },
+      "evaluation": {
+        "winner_key": "AWAY",
+        "hit": true,
+        "evaluated_at": "2026-12-07T06:33:39+09:00",
+        "source": "ESPN_EVENT_SUMMARY_RECHECK",
+        "source_snapshot_date": "2026-12-07",
+        "source_url": "https://site.api.espn.com/apis/site/v2/sports/soccer/fra.1/summary?event=401876377"
+      },
+      "final_home_score": 1,
+      "final_away_score": 2
     },
     "SPORTS-BASKETBALL-KBL-S49G01N85": {
       "event_id": "SPORTS-BASKETBALL-KBL-S49G01N85",
@@ -2664,45 +2702,45 @@
     }
   },
   "version": "SPORTS_TOP3_PERFORMANCE_V5_PENDING_SOURCE_RECHECK",
-  "updated_at": "2026-12-06T22:59:37+09:00",
+  "updated_at": "2026-12-07T06:33:40+09:00",
   "summary": {
     "overall": {
       "picks": 51,
-      "evaluated": 49,
-      "pending": 2,
-      "hits": 28,
-      "misses": 21,
-      "hit_rate": 0.571429,
+      "evaluated": 51,
+      "pending": 0,
+      "hits": 29,
+      "misses": 22,
+      "hit_rate": 0.568627,
       "paper_roi": {
         "stake_per_pick_krw": 100000,
         "odds_locked_picks": 22,
-        "settled": 20,
-        "pending": 2,
+        "settled": 22,
+        "pending": 0,
         "excluded_no_locked_odds": 1,
-        "total_staked_krw": 2000000,
-        "total_return_krw": 1712120,
-        "net_profit_krw": -287880,
-        "roi": -0.14394
+        "total_staked_krw": 2200000,
+        "total_return_krw": 1907360,
+        "net_profit_krw": -292640,
+        "roi": -0.133018
       }
     },
     "by_sport": {
       "SOCCER": {
         "picks": 10,
-        "evaluated": 8,
-        "pending": 2,
-        "hits": 5,
-        "misses": 3,
-        "hit_rate": 0.625,
+        "evaluated": 10,
+        "pending": 0,
+        "hits": 6,
+        "misses": 4,
+        "hit_rate": 0.6,
         "paper_roi": {
           "stake_per_pick_krw": 100000,
           "odds_locked_picks": 4,
-          "settled": 2,
-          "pending": 2,
+          "settled": 4,
+          "pending": 0,
           "excluded_no_locked_odds": 0,
-          "total_staked_krw": 200000,
-          "total_return_krw": 200000,
-          "net_profit_krw": 0,
-          "roi": 0.0
+          "total_staked_krw": 400000,
+          "total_return_krw": 395240,
+          "net_profit_krw": -4760,
+          "roi": -0.0119
         }
       },
       "BASEBALL": {
@@ -2767,7 +2805,7 @@
   "threshold_advice": {
     "SOCCER": {
       "state": "HOLD_SAMPLE",
-      "evaluated": 8,
+      "evaluated": 10,
       "required": 30
     },
     "BASEBALL": {
@@ -2792,7 +2830,7 @@
   "carryover": {
     "resolved_from_history": 0,
     "conflicts": 0,
-    "pending_within_window": 2,
+    "pending_within_window": 0,
     "unresolved_after_window": 0,
     "window_days": 3
   },
