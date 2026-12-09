@@ -1873,7 +1873,7 @@
   "sports_top3": {
     "version": "SPORTS_TOP3_V6_UNBIASED_OOS_CALIBRATED",
     "date": "2026-12-09",
-    "generated_at": "2026-12-09T00:30:12+09:00",
+    "generated_at": "2026-12-09T10:02:08+09:00",
     "selection_state": "HIGH_PRECISION_WITH_CIRCUIT_AND_UNBIASED_OOS_CALIBRATION",
     "policy": "MODEL_TOP_PICK_ONLY; VALIDATED_FRESH_ONLY; BASE_GATES_ARE_FLOORS; UNBIASED_PRE_EVENT_OOS_POOL_CAN_TIGHTEN_NEW_PICKS_ONLY; EXISTING_LOCKED_PICKS_GRANDFATHERED; CIRCUIT_BREAKER; NO_FORCED_FILL",
     "thresholds": {
@@ -1914,11 +1914,23 @@
           },
           "selection_score": 72.196,
           "confidence": "HIGH_PRECISION",
-          "status": "SCHEDULED",
+          "status": "FINAL",
           "locked_at": "2026-12-09T00:30:12+09:00",
           "rank": 1,
           "current_state": "FRESH",
-          "result": null,
+          "result": {
+            "official": false,
+            "status": "CONFIRMED",
+            "home_score": 1,
+            "away_score": 1,
+            "winner_key": "DRAW",
+            "source": "ESPN_PUBLIC",
+            "updated_at": "2026-12-09T09:26:58.088680+09:00"
+          },
+          "evaluation": {
+            "winner_key": "DRAW",
+            "hit": false
+          },
           "precision_gate": {
             "top_p": 0.58428729,
             "margin": 0.36753848,
@@ -1983,21 +1995,21 @@
     },
     "performance_safety": {
       "version": "SPORTS_TOP3_CIRCUIT_V1",
-      "generated_at": "2026-12-09T00:30:12+09:00",
+      "generated_at": "2026-12-09T10:02:08+09:00",
       "by_sport": {
         "SOCCER": {
           "state": "LEARNING",
           "allow_new_picks": 3,
-          "evaluated": 10,
+          "evaluated": 11,
           "pending": 0,
           "hits": 6,
-          "hit_rate": 0.6,
-          "wilson95_lower": 0.31267,
-          "wilson95_upper": 0.831822,
-          "recent_n": 10,
-          "recent_hit_rate": 0.6,
+          "hit_rate": 0.545455,
+          "wilson95_lower": 0.280088,
+          "wilson95_upper": 0.78729,
+          "recent_n": 11,
+          "recent_hit_rate": 0.545455,
           "evidence": [],
-          "latest_evaluated_at": "2026-12-07T06:33:39+09:00",
+          "latest_evaluated_at": "2026-12-09T10:02:08+09:00",
           "cooldown_hours": 24
         },
         "BASEBALL": {
@@ -2049,7 +2061,7 @@
     },
     "calibration": {
       "version": "SPORTS_TOP3_CALIBRATION_V2_UNBIASED_OOS_POOL",
-      "generated_at": "2026-12-09T00:30:12+09:00",
+      "generated_at": "2026-12-09T10:02:08+09:00",
       "by_sport": {
         "SOCCER": {
           "state": "HOLD_INSUFFICIENT_COVERAGE",
@@ -2077,52 +2089,52 @@
         }
       }
     },
-    "rejected_count": 5,
+    "rejected_count": 2,
     "rejected_reason_counts": {
-      "TOP_PROBABILITY_BELOW_PRECISION_GATE": 4,
-      "NOT_MODEL_TOP_PICK": 1
+      "NOT_MODEL_TOP_PICK": 1,
+      "TOP_PROBABILITY_BELOW_PRECISION_GATE": 1
     },
     "performance": {
       "version": "SPORTS_TOP3_PERFORMANCE_V5_PENDING_SOURCE_RECHECK",
-      "updated_at": "2026-12-09T05:58:59+09:00",
+      "updated_at": "2026-12-09T10:02:08+09:00",
       "summary": {
         "overall": {
           "picks": 52,
-          "evaluated": 51,
-          "pending": 1,
+          "evaluated": 52,
+          "pending": 0,
           "hits": 29,
-          "misses": 22,
-          "hit_rate": 0.568627,
+          "misses": 23,
+          "hit_rate": 0.557692,
           "paper_roi": {
             "stake_per_pick_krw": 100000,
             "odds_locked_picks": 23,
-            "settled": 22,
-            "pending": 1,
+            "settled": 23,
+            "pending": 0,
             "excluded_no_locked_odds": 1,
-            "total_staked_krw": 2200000,
+            "total_staked_krw": 2300000,
             "total_return_krw": 1907360,
-            "net_profit_krw": -292640,
-            "roi": -0.133018
+            "net_profit_krw": -392640,
+            "roi": -0.170713
           }
         },
         "by_sport": {
           "SOCCER": {
             "picks": 11,
-            "evaluated": 10,
-            "pending": 1,
+            "evaluated": 11,
+            "pending": 0,
             "hits": 6,
-            "misses": 4,
-            "hit_rate": 0.6,
+            "misses": 5,
+            "hit_rate": 0.545455,
             "paper_roi": {
               "stake_per_pick_krw": 100000,
               "odds_locked_picks": 5,
-              "settled": 4,
-              "pending": 1,
+              "settled": 5,
+              "pending": 0,
               "excluded_no_locked_odds": 0,
-              "total_staked_krw": 400000,
+              "total_staked_krw": 500000,
               "total_return_krw": 395240,
-              "net_profit_krw": -4760,
-              "roi": -0.0119
+              "net_profit_krw": -104760,
+              "roi": -0.20952
             }
           },
           "BASEBALL": {
@@ -2187,7 +2199,7 @@
       "threshold_advice": {
         "SOCCER": {
           "state": "HOLD_SAMPLE",
-          "evaluated": 10,
+          "evaluated": 11,
           "required": 30
         },
         "BASEBALL": {
@@ -2220,12 +2232,23 @@
           "model_p": 0.58428729,
           "locked_odds": 1.9524,
           "locked_odds_provider": "draftkings",
-          "resolution_state": "PENDING_RESULT",
+          "resolution_state": "RESOLVED_BOARD",
+          "evaluation": {
+            "winner_key": "DRAW",
+            "hit": false,
+            "evaluated_at": "2026-12-09T10:02:08+09:00",
+            "source": "LOCKED_BOARD",
+            "source_snapshot_date": "2026-12-09"
+          },
           "virtual_bet": {
-            "state": "PENDING_RESULT",
+            "state": "SETTLED",
             "stake_krw": 100000,
             "locked_decimal_odds": 1.9524,
-            "odds_provider": "draftkings"
+            "odds_provider": "draftkings",
+            "hit": false,
+            "return_krw": 0,
+            "profit_krw": -100000,
+            "settled_at": "2026-12-09T10:02:08+09:00"
           }
         },
         {
@@ -2436,7 +2459,7 @@
       "carryover": {
         "resolved_from_history": 0,
         "conflicts": 0,
-        "pending_within_window": 1,
+        "pending_within_window": 0,
         "unresolved_after_window": 0,
         "window_days": 3
       },
@@ -2455,31 +2478,31 @@
     },
     "oos_probability_report": {
       "version": "SPORTS_TOP3_PROBABILITY_REPORT_V1_TRUE_OOS_WILSON95",
-      "generated_at": "2026-12-09T05:59:00+09:00",
+      "generated_at": "2026-12-09T10:02:08+09:00",
       "overall": {
         "observed": 637,
-        "evaluated": 526,
-        "pending": 111,
-        "hits": 299,
-        "misses": 227,
-        "hit_rate": 0.568441,
-        "mean_model_p": 0.602154,
-        "calibration_gap": -0.033713,
-        "wilson95_lower": 0.525769,
-        "wilson95_upper": 0.610121
+        "evaluated": 533,
+        "pending": 104,
+        "hits": 301,
+        "misses": 232,
+        "hit_rate": 0.564728,
+        "mean_model_p": 0.601493,
+        "calibration_gap": -0.036765,
+        "wilson95_lower": 0.522323,
+        "wilson95_upper": 0.606207
       },
       "bins": {
         "UNDER_50": {
           "observed": 146,
-          "evaluated": 100,
-          "pending": 46,
-          "hits": 39,
-          "misses": 61,
-          "hit_rate": 0.39,
-          "mean_model_p": 0.436349,
-          "calibration_gap": -0.046349,
-          "wilson95_lower": 0.300169,
-          "wilson95_upper": 0.48797
+          "evaluated": 103,
+          "pending": 43,
+          "hits": 40,
+          "misses": 63,
+          "hit_rate": 0.38835,
+          "mean_model_p": 0.436714,
+          "calibration_gap": -0.048364,
+          "wilson95_lower": 0.299862,
+          "wilson95_upper": 0.484866
         },
         "50_55": {
           "observed": 112,
@@ -2495,15 +2518,15 @@
         },
         "55_60": {
           "observed": 98,
-          "evaluated": 83,
-          "pending": 15,
-          "hits": 45,
-          "misses": 38,
-          "hit_rate": 0.542169,
-          "mean_model_p": 0.571306,
-          "calibration_gap": -0.029137,
-          "wilson95_lower": 0.4355,
-          "wilson95_upper": 0.645106
+          "evaluated": 86,
+          "pending": 12,
+          "hits": 46,
+          "misses": 40,
+          "hit_rate": 0.534884,
+          "mean_model_p": 0.5714,
+          "calibration_gap": -0.036516,
+          "wilson95_lower": 0.430243,
+          "wilson95_upper": 0.636541
         },
         "60_65": {
           "observed": 77,
@@ -2543,43 +2566,43 @@
         },
         "75_PLUS": {
           "observed": 73,
-          "evaluated": 71,
-          "pending": 2,
+          "evaluated": 72,
+          "pending": 1,
           "hits": 56,
-          "misses": 15,
-          "hit_rate": 0.788732,
-          "mean_model_p": 0.791839,
-          "calibration_gap": -0.003106,
-          "wilson95_lower": 0.68025,
-          "wilson95_upper": 0.867574
+          "misses": 16,
+          "hit_rate": 0.777778,
+          "mean_model_p": 0.791867,
+          "calibration_gap": -0.014089,
+          "wilson95_lower": 0.66909,
+          "wilson95_upper": 0.858326
         }
       },
       "by_sport": {
         "SOCCER": {
           "overall": {
             "observed": 295,
-            "evaluated": 196,
-            "pending": 99,
-            "hits": 100,
-            "misses": 96,
-            "hit_rate": 0.510204,
-            "mean_model_p": 0.520721,
-            "calibration_gap": -0.010517,
-            "wilson95_lower": 0.440699,
-            "wilson95_upper": 0.579316
+            "evaluated": 203,
+            "pending": 92,
+            "hits": 102,
+            "misses": 101,
+            "hit_rate": 0.502463,
+            "mean_model_p": 0.521792,
+            "calibration_gap": -0.019329,
+            "wilson95_lower": 0.434279,
+            "wilson95_upper": 0.570556
           },
           "bins": {
             "UNDER_50": {
               "observed": 146,
-              "evaluated": 100,
-              "pending": 46,
-              "hits": 39,
-              "misses": 61,
-              "hit_rate": 0.39,
-              "mean_model_p": 0.436349,
-              "calibration_gap": -0.046349,
-              "wilson95_lower": 0.300169,
-              "wilson95_upper": 0.48797
+              "evaluated": 103,
+              "pending": 43,
+              "hits": 40,
+              "misses": 63,
+              "hit_rate": 0.38835,
+              "mean_model_p": 0.436714,
+              "calibration_gap": -0.048364,
+              "wilson95_lower": 0.299862,
+              "wilson95_upper": 0.484866
             },
             "50_55": {
               "observed": 42,
@@ -2595,15 +2618,15 @@
             },
             "55_60": {
               "observed": 40,
-              "evaluated": 26,
-              "pending": 14,
-              "hits": 12,
-              "misses": 14,
-              "hit_rate": 0.461538,
-              "mean_model_p": 0.569548,
-              "calibration_gap": -0.10801,
-              "wilson95_lower": 0.287559,
-              "wilson95_upper": 0.645421
+              "evaluated": 29,
+              "pending": 11,
+              "hits": 13,
+              "misses": 16,
+              "hit_rate": 0.448276,
+              "mean_model_p": 0.570008,
+              "calibration_gap": -0.121732,
+              "wilson95_lower": 0.284132,
+              "wilson95_upper": 0.62452
             },
             "60_65": {
               "observed": 25,
@@ -2643,15 +2666,15 @@
             },
             "75_PLUS": {
               "observed": 8,
-              "evaluated": 6,
-              "pending": 2,
+              "evaluated": 7,
+              "pending": 1,
               "hits": 4,
-              "misses": 2,
-              "hit_rate": 0.666667,
-              "mean_model_p": 0.784365,
-              "calibration_gap": -0.117699,
-              "wilson95_lower": 0.299993,
-              "wilson95_upper": 0.903229
+              "misses": 3,
+              "hit_rate": 0.571429,
+              "mean_model_p": 0.785721,
+              "calibration_gap": -0.214292,
+              "wilson95_lower": 0.250458,
+              "wilson95_upper": 0.84178
             }
           }
         },
@@ -2963,8 +2986,7 @@
         "state": "READABLE"
       },
       "policy": "TRUE_OOS_FIRST_PRE_EVENT_PREDICTIONS_ONLY; FINAL_RESULTS_ONLY; NO_TOP3_SELECTION_FILTER; FIXED_PROBABILITY_BINS; WILSON_95_INTERVAL; NO_THRESHOLD_AUTO_MUTATION"
-    },
-    "snapshot_preserved_at": "2026-12-09T09:26:57.863283+09:00"
+    }
   },
   "team_name_localization": {
     "language": "ko",
