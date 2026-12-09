@@ -1651,7 +1651,7 @@
       "start_label": "22:45",
       "start_timestamp": 1796823900,
       "time_known": true,
-      "status": "SCHEDULED",
+      "status": "FINAL",
       "title": "Arkadag FK vs Al Jazira Club",
       "home": "Arkadag FK",
       "away": "Al Jazira Club",
@@ -1692,7 +1692,16 @@
         "min_team_games": 5
       },
       "model_validated": false,
-      "model_state": "INSUFFICIENT_LEAGUE_HISTORY"
+      "model_state": "INSUFFICIENT_LEAGUE_HISTORY",
+      "result": {
+        "official": false,
+        "status": "CONFIRMED",
+        "home_score": 1,
+        "away_score": 2,
+        "winner_key": "AWAY",
+        "source": "ESPN_PUBLIC",
+        "updated_at": "2026-12-10T04:22:47.819724+09:00"
+      }
     },
     {
       "id": "SPORTS-SOCCER-401912729",
@@ -1707,7 +1716,7 @@
       "start_label": "22:45",
       "start_timestamp": 1796823900,
       "time_known": true,
-      "status": "SCHEDULED",
+      "status": "FINAL",
       "title": "Gol Gohar Sirjan FC vs Al-Muharraq SC",
       "home": "Gol Gohar Sirjan FC",
       "away": "Al-Muharraq SC",
@@ -1748,7 +1757,16 @@
         "min_team_games": 5
       },
       "model_validated": false,
-      "model_state": "INSUFFICIENT_LEAGUE_HISTORY"
+      "model_state": "INSUFFICIENT_LEAGUE_HISTORY",
+      "result": {
+        "official": false,
+        "status": "CONFIRMED",
+        "home_score": 0,
+        "away_score": 0,
+        "winner_key": "DRAW",
+        "source": "ESPN_PUBLIC",
+        "updated_at": "2026-12-10T04:22:47.819753+09:00"
+      }
     }
   ],
   "integrity": {
@@ -1980,7 +1998,7 @@
     "rejected_reason_counts": {},
     "performance": {
       "version": "SPORTS_TOP3_PERFORMANCE_V5_PENDING_SOURCE_RECHECK",
-      "updated_at": "2026-12-09T22:41:12+09:00",
+      "updated_at": "2026-12-10T04:22:51+09:00",
       "summary": {
         "overall": {
           "picks": 52,
@@ -2120,7 +2138,7 @@
           "evaluation": {
             "winner_key": "DRAW",
             "hit": false,
-            "evaluated_at": "2026-12-09T22:41:12+09:00",
+            "evaluated_at": "2026-12-10T04:22:51+09:00",
             "source": "LOCKED_BOARD",
             "source_snapshot_date": "2026-12-09"
           },
@@ -2132,7 +2150,7 @@
             "hit": false,
             "return_krw": 0,
             "profit_krw": -100000,
-            "settled_at": "2026-12-09T22:41:12+09:00"
+            "settled_at": "2026-12-10T04:22:51+09:00"
           }
         },
         {
@@ -2362,7 +2380,7 @@
     },
     "oos_probability_report": {
       "version": "SPORTS_TOP3_PROBABILITY_REPORT_V1_TRUE_OOS_WILSON95",
-      "generated_at": "2026-12-09T22:41:12+09:00",
+      "generated_at": "2026-12-10T04:22:51+09:00",
       "overall": {
         "observed": 637,
         "evaluated": 536,
@@ -2945,5 +2963,23 @@
     "errors": [],
     "updated_at": "2026-12-09T22:35:05.355574+09:00",
     "status_contract": "PASS_ONLY_WHEN_AT_LEAST_ONE_EVENT_ENRICHED; NO_ELIGIBLE_LEAGUE_AND_NO_MATCH_ARE_NON_ERROR_STATES"
+  },
+  "fast_results": {
+    "version": "SPORTS_FAST_RESULTS_V1_RESULT_ONLY",
+    "updated_at": "2026-12-10T04:22:47+09:00",
+    "polled_sports": [
+      "SOCCER"
+    ],
+    "field_changes": 4,
+    "providers": [
+      {
+        "sport": "SOCCER",
+        "status": "PASS",
+        "matched": 2,
+        "field_changes": 4,
+        "provider": "ESPN_PUBLIC+KLEAGUE_OFFICIAL"
+      }
+    ],
+    "policy": "RESULT_ONLY_DELTA; CURRENT_EVENT_IDS_ONLY; NO_EVENT_INSERT; NO_ODDS_OR_MODEL_MUTATION; NO_STATUS_DOWNGRADE"
   }
 }
