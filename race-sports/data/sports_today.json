@@ -1229,7 +1229,7 @@
   "sports_top3": {
     "version": "SPORTS_TOP3_V6_UNBIASED_OOS_CALIBRATED",
     "date": "2026-12-11",
-    "generated_at": "2026-12-11T18:55:07+09:00",
+    "generated_at": "2026-12-11T19:44:21+09:00",
     "selection_state": "HIGH_PRECISION_WITH_CIRCUIT_AND_UNBIASED_OOS_CALIBRATION",
     "policy": "MODEL_TOP_PICK_ONLY; VALIDATED_FRESH_ONLY; BASE_GATES_ARE_FLOORS; UNBIASED_PRE_EVENT_OOS_POOL_CAN_TIGHTEN_NEW_PICKS_ONLY; EXISTING_LOCKED_PICKS_GRANDFATHERED; CIRCUIT_BREAKER; NO_FORCED_FILL",
     "thresholds": {
@@ -1272,11 +1272,23 @@
           },
           "selection_score": 84.622,
           "confidence": "HIGH_PRECISION",
-          "status": "LIVE",
+          "status": "FINAL",
           "locked_at": "2026-12-11T05:14:21+09:00",
           "rank": 1,
           "current_state": "FRESH",
-          "result": null,
+          "result": {
+            "official": false,
+            "status": "CONFIRMED",
+            "home_score": 119,
+            "away_score": 120,
+            "winner_key": "AWAY",
+            "source": "ESPN_PUBLIC",
+            "updated_at": "2026-12-11T19:38:36.534137+09:00"
+          },
+          "evaluation": {
+            "winner_key": "AWAY",
+            "hit": false
+          },
           "precision_gate": {
             "top_p": 0.80803366,
             "margin": 0.61606731,
@@ -1339,7 +1351,7 @@
     },
     "performance_safety": {
       "version": "SPORTS_TOP3_CIRCUIT_V1",
-      "generated_at": "2026-12-11T18:55:06+09:00",
+      "generated_at": "2026-12-11T19:44:21+09:00",
       "by_sport": {
         "SOCCER": {
           "state": "LEARNING",
@@ -1385,7 +1397,7 @@
           "evidence": [
             "WILSON95_UPPER_BELOW_TARGET"
           ],
-          "latest_evaluated_at": "2026-12-11T18:55:06+09:00",
+          "latest_evaluated_at": "2026-12-11T19:44:21+09:00",
           "cooldown_hours": 24
         },
         "VOLLEYBALL": {
@@ -1407,7 +1419,7 @@
     },
     "calibration": {
       "version": "SPORTS_TOP3_CALIBRATION_V2_UNBIASED_OOS_POOL",
-      "generated_at": "2026-12-11T18:55:07+09:00",
+      "generated_at": "2026-12-11T19:44:21+09:00",
       "by_sport": {
         "SOCCER": {
           "state": "HOLD_INSUFFICIENT_COVERAGE",
@@ -1435,13 +1447,11 @@
         }
       }
     },
-    "rejected_count": 1,
-    "rejected_reason_counts": {
-      "TOP_PROBABILITY_BELOW_PRECISION_GATE": 1
-    },
+    "rejected_count": 0,
+    "rejected_reason_counts": {},
     "performance": {
       "version": "SPORTS_TOP3_PERFORMANCE_V5_PENDING_SOURCE_RECHECK",
-      "updated_at": "2026-12-11T18:55:07+09:00",
+      "updated_at": "2026-12-11T19:44:21+09:00",
       "summary": {
         "overall": {
           "picks": 53,
@@ -1577,12 +1587,12 @@
           "model_p": 0.80803366,
           "locked_odds": 1.4032,
           "locked_odds_provider": "draftkings",
-          "resolution_state": "RESOLVED_FROM_HISTORY",
+          "resolution_state": "RESOLVED_BOARD",
           "evaluation": {
             "winner_key": "AWAY",
             "hit": false,
-            "evaluated_at": "2026-12-11T18:55:06+09:00",
-            "source": "ESPN_EVENT_SUMMARY_RECHECK",
+            "evaluated_at": "2026-12-11T19:44:21+09:00",
+            "source": "LOCKED_BOARD",
             "source_snapshot_date": "2026-12-11"
           },
           "virtual_bet": {
@@ -1593,7 +1603,7 @@
             "hit": false,
             "return_krw": 0,
             "profit_krw": -100000,
-            "settled_at": "2026-12-11T18:55:06+09:00"
+            "settled_at": "2026-12-11T19:44:21+09:00"
           }
         },
         {
@@ -1823,18 +1833,18 @@
     },
     "oos_probability_report": {
       "version": "SPORTS_TOP3_PROBABILITY_REPORT_V1_TRUE_OOS_WILSON95",
-      "generated_at": "2026-12-11T18:55:07+09:00",
+      "generated_at": "2026-12-11T19:44:21+09:00",
       "overall": {
         "observed": 652,
-        "evaluated": 548,
-        "pending": 104,
-        "hits": 308,
-        "misses": 240,
-        "hit_rate": 0.562044,
-        "mean_model_p": 0.601731,
-        "calibration_gap": -0.039687,
-        "wilson95_lower": 0.520215,
-        "wilson95_upper": 0.603009
+        "evaluated": 550,
+        "pending": 102,
+        "hits": 309,
+        "misses": 241,
+        "hit_rate": 0.561818,
+        "mean_model_p": 0.602296,
+        "calibration_gap": -0.040478,
+        "wilson95_lower": 0.520065,
+        "wilson95_upper": 0.602714
       },
       "bins": {
         "UNDER_50": {
@@ -1899,27 +1909,27 @@
         },
         "70_75": {
           "observed": 54,
-          "evaluated": 49,
-          "pending": 5,
-          "hits": 30,
+          "evaluated": 50,
+          "pending": 4,
+          "hits": 31,
           "misses": 19,
-          "hit_rate": 0.612245,
-          "mean_model_p": 0.723278,
-          "calibration_gap": -0.111033,
-          "wilson95_lower": 0.47246,
-          "wilson95_upper": 0.73571
+          "hit_rate": 0.62,
+          "mean_model_p": 0.722934,
+          "calibration_gap": -0.102934,
+          "wilson95_lower": 0.481504,
+          "wilson95_upper": 0.741372
         },
         "75_PLUS": {
           "observed": 75,
-          "evaluated": 73,
-          "pending": 2,
+          "evaluated": 74,
+          "pending": 1,
           "hits": 56,
-          "misses": 17,
-          "hit_rate": 0.767123,
-          "mean_model_p": 0.79202,
-          "calibration_gap": -0.024896,
-          "wilson95_lower": 0.658327,
-          "wilson95_upper": 0.849211
+          "misses": 18,
+          "hit_rate": 0.756757,
+          "mean_model_p": 0.792236,
+          "calibration_gap": -0.035479,
+          "wilson95_lower": 0.647937,
+          "wilson95_upper": 0.840235
         }
       },
       "by_sport": {
@@ -2126,15 +2136,15 @@
         "BASKETBALL": {
           "overall": {
             "observed": 335,
-            "evaluated": 328,
-            "pending": 7,
-            "hits": 193,
-            "misses": 135,
-            "hit_rate": 0.588415,
-            "mean_model_p": 0.654626,
-            "calibration_gap": -0.066211,
-            "wilson95_lower": 0.534433,
-            "wilson95_upper": 0.64035
+            "evaluated": 330,
+            "pending": 5,
+            "hits": 194,
+            "misses": 136,
+            "hit_rate": 0.587879,
+            "mean_model_p": 0.655247,
+            "calibration_gap": -0.067368,
+            "wilson95_lower": 0.534058,
+            "wilson95_upper": 0.639677
           },
           "bins": {
             "UNDER_50": {
@@ -2199,27 +2209,27 @@
             },
             "70_75": {
               "observed": 43,
-              "evaluated": 42,
-              "pending": 1,
-              "hits": 23,
+              "evaluated": 43,
+              "pending": 0,
+              "hits": 24,
               "misses": 19,
-              "hit_rate": 0.547619,
-              "mean_model_p": 0.723253,
-              "calibration_gap": -0.175634,
-              "wilson95_lower": 0.399491,
-              "wilson95_upper": 0.687766
+              "hit_rate": 0.55814,
+              "mean_model_p": 0.722854,
+              "calibration_gap": -0.164714,
+              "wilson95_lower": 0.411076,
+              "wilson95_upper": 0.695667
             },
             "75_PLUS": {
               "observed": 67,
-              "evaluated": 66,
-              "pending": 1,
+              "evaluated": 67,
+              "pending": 0,
               "hits": 52,
-              "misses": 14,
-              "hit_rate": 0.787879,
-              "mean_model_p": 0.792688,
-              "calibration_gap": -0.004809,
-              "wilson95_lower": 0.674869,
-              "wilson95_upper": 0.86922
+              "misses": 15,
+              "hit_rate": 0.776119,
+              "mean_model_p": 0.792917,
+              "calibration_gap": -0.016797,
+              "wilson95_lower": 0.66293,
+              "wilson95_upper": 0.859363
             }
           }
         },
@@ -2331,8 +2341,7 @@
         "state": "READABLE"
       },
       "policy": "TRUE_OOS_FIRST_PRE_EVENT_PREDICTIONS_ONLY; FINAL_RESULTS_ONLY; NO_TOP3_SELECTION_FILTER; FIXED_PROBABILITY_BINS; WILSON_95_INTERVAL; NO_THRESHOLD_AUTO_MUTATION"
-    },
-    "snapshot_preserved_at": "2026-12-11T19:38:33.572991+09:00"
+    }
   },
   "team_name_localization": {
     "language": "ko",
