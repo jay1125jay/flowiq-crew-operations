@@ -1,24 +1,6 @@
 {
   "model": "sports_elo_v0.2",
   "validation": {
-    "SOCCER": {
-      "games": 21752,
-      "holdout_rows": 6526,
-      "walk_forward_rows": 6526,
-      "accuracy": 0.526969,
-      "log_loss": 0.988832,
-      "brier": 0.19644,
-      "uniform_log_loss": 1.098612,
-      "log_loss_edge": 0.10978,
-      "validated": true,
-      "selected_params": {
-        "k": 32.0,
-        "home_adv": 60.0,
-        "scale": 350.0,
-        "shrink": 1.0
-      },
-      "validation_contract": "CHRONOLOGICAL_70_30_HOLDOUT_NO_FUTURE_LEAKAGE"
-    },
     "BASEBALL": {
       "games": 29728,
       "holdout_rows": 8919,
@@ -34,6 +16,24 @@
         "home_adv": 30.0,
         "scale": 350.0,
         "shrink": 0.6
+      },
+      "validation_contract": "CHRONOLOGICAL_70_30_HOLDOUT_NO_FUTURE_LEAKAGE"
+    },
+    "BASKETBALL": {
+      "games": 14255,
+      "holdout_rows": 4277,
+      "walk_forward_rows": 4277,
+      "accuracy": 0.644845,
+      "log_loss": 0.630231,
+      "brier": 0.220097,
+      "uniform_log_loss": 0.693147,
+      "log_loss_edge": 0.062916,
+      "validated": true,
+      "selected_params": {
+        "k": 28.0,
+        "home_adv": 50.0,
+        "scale": 430.0,
+        "shrink": 0.8
       },
       "validation_contract": "CHRONOLOGICAL_70_30_HOLDOUT_NO_FUTURE_LEAKAGE"
     },
@@ -55,21 +55,21 @@
       },
       "validation_contract": "CHRONOLOGICAL_70_30_HOLDOUT_NO_FUTURE_LEAKAGE"
     },
-    "BASKETBALL": {
-      "games": 14255,
-      "holdout_rows": 4277,
-      "walk_forward_rows": 4277,
-      "accuracy": 0.644845,
-      "log_loss": 0.630231,
-      "brier": 0.220097,
-      "uniform_log_loss": 0.693147,
-      "log_loss_edge": 0.062916,
+    "SOCCER": {
+      "games": 21752,
+      "holdout_rows": 6526,
+      "walk_forward_rows": 6526,
+      "accuracy": 0.526969,
+      "log_loss": 0.988832,
+      "brier": 0.19644,
+      "uniform_log_loss": 1.098612,
+      "log_loss_edge": 0.10978,
       "validated": true,
       "selected_params": {
-        "k": 28.0,
-        "home_adv": 50.0,
-        "scale": 430.0,
-        "shrink": 0.8
+        "k": 32.0,
+        "home_adv": 60.0,
+        "scale": 350.0,
+        "shrink": 1.0
       },
       "validation_contract": "CHRONOLOGICAL_70_30_HOLDOUT_NO_FUTURE_LEAKAGE"
     }
