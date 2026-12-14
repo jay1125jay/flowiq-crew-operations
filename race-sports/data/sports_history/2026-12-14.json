@@ -1739,7 +1739,7 @@
       "start_label": "19:00",
       "start_timestamp": 1797242400,
       "time_known": true,
-      "status": "LIVE",
+      "status": "FINAL",
       "title": "창원 LG vs 서울 삼성",
       "home": "창원 LG",
       "away": "서울 삼성",
@@ -1765,10 +1765,6 @@
       "data_state": "FRESH",
       "source_url": "https://api.kbl.or.kr/match/list?fromDate=20261214&toDate=20261214&tcodeList=all&seasonGrade=1",
       "venue": "창원체육관",
-      "score": {
-        "home": 41,
-        "away": 35
-      },
       "model_source": "sports_elo_v0.2",
       "value_enabled": false,
       "model_history_scope": {
@@ -1780,7 +1776,16 @@
         "min_team_games": 5
       },
       "model_validated": true,
-      "model_state": "VALIDATED_HOLDOUT"
+      "model_state": "VALIDATED_HOLDOUT",
+      "result": {
+        "official": true,
+        "status": "CONFIRMED",
+        "home_score": 83,
+        "away_score": 69,
+        "winner_key": "HOME",
+        "source": "KBL_OFFICIAL",
+        "updated_at": "2026-12-15T08:16:41.330688+09:00"
+      }
     }
   ],
   "integrity": {
@@ -1957,7 +1962,7 @@
     "rejected_reason_counts": {},
     "performance": {
       "version": "SPORTS_TOP3_PERFORMANCE_V5_PENDING_SOURCE_RECHECK",
-      "updated_at": "2026-12-14T23:10:22+09:00",
+      "updated_at": "2026-12-15T08:16:44+09:00",
       "summary": {
         "overall": {
           "picks": 54,
@@ -2339,18 +2344,18 @@
     },
     "oos_probability_report": {
       "version": "SPORTS_TOP3_PROBABILITY_REPORT_V1_TRUE_OOS_WILSON95",
-      "generated_at": "2026-12-14T23:10:22+09:00",
+      "generated_at": "2026-12-15T08:16:44+09:00",
       "overall": {
         "observed": 684,
-        "evaluated": 570,
-        "pending": 114,
-        "hits": 322,
+        "evaluated": 571,
+        "pending": 113,
+        "hits": 323,
         "misses": 248,
-        "hit_rate": 0.564912,
-        "mean_model_p": 0.602243,
-        "calibration_gap": -0.037331,
-        "wilson95_lower": 0.523912,
-        "wilson95_upper": 0.605043
+        "hit_rate": 0.565674,
+        "mean_model_p": 0.60237,
+        "calibration_gap": -0.036695,
+        "wilson95_lower": 0.524713,
+        "wilson95_upper": 0.605757
       },
       "bins": {
         "UNDER_50": {
@@ -2403,15 +2408,15 @@
         },
         "65_70": {
           "observed": 87,
-          "evaluated": 76,
-          "pending": 11,
-          "hits": 52,
+          "evaluated": 77,
+          "pending": 10,
+          "hits": 53,
           "misses": 24,
-          "hit_rate": 0.684211,
-          "mean_model_p": 0.674709,
-          "calibration_gap": 0.009501,
-          "wilson95_lower": 0.573004,
-          "wilson95_upper": 0.777691
+          "hit_rate": 0.688312,
+          "mean_model_p": 0.674707,
+          "calibration_gap": 0.013605,
+          "wilson95_lower": 0.578,
+          "wilson95_upper": 0.780727
         },
         "70_75": {
           "observed": 56,
@@ -2642,15 +2647,15 @@
         "BASKETBALL": {
           "overall": {
             "observed": 353,
-            "evaluated": 348,
-            "pending": 5,
-            "hits": 206,
+            "evaluated": 349,
+            "pending": 4,
+            "hits": 207,
             "misses": 142,
-            "hit_rate": 0.591954,
-            "mean_model_p": 0.652742,
-            "calibration_gap": -0.060788,
-            "wilson95_lower": 0.539586,
-            "wilson95_upper": 0.642314
+            "hit_rate": 0.593123,
+            "mean_model_p": 0.652805,
+            "calibration_gap": -0.059682,
+            "wilson95_lower": 0.540841,
+            "wilson95_upper": 0.643377
           },
           "bins": {
             "UNDER_50": {
@@ -2703,15 +2708,15 @@
             },
             "65_70": {
               "observed": 62,
-              "evaluated": 60,
-              "pending": 2,
-              "hits": 41,
+              "evaluated": 61,
+              "pending": 1,
+              "hits": 42,
               "misses": 19,
-              "hit_rate": 0.683333,
-              "mean_model_p": 0.676503,
-              "calibration_gap": 0.00683,
-              "wilson95_lower": 0.557662,
-              "wilson95_upper": 0.786941
+              "hit_rate": 0.688525,
+              "mean_model_p": 0.676471,
+              "calibration_gap": 0.012054,
+              "wilson95_lower": 0.564086,
+              "wilson95_upper": 0.790626
             },
             "70_75": {
               "observed": 44,
@@ -2907,5 +2912,23 @@
     "errors": [],
     "updated_at": "2026-12-14T20:03:34.603948+09:00",
     "status_contract": "PASS_ONLY_WHEN_AT_LEAST_ONE_EVENT_ENRICHED; NO_ELIGIBLE_LEAGUE_AND_NO_MATCH_ARE_NON_ERROR_STATES"
+  },
+  "fast_results": {
+    "version": "SPORTS_FAST_RESULTS_V1_RESULT_ONLY",
+    "updated_at": "2026-12-15T08:16:40+09:00",
+    "polled_sports": [
+      "BASKETBALL"
+    ],
+    "field_changes": 3,
+    "providers": [
+      {
+        "sport": "BASKETBALL",
+        "status": "PASS",
+        "matched": 1,
+        "field_changes": 3,
+        "provider": "ESPN_PUBLIC+KBL_OFFICIAL"
+      }
+    ],
+    "policy": "RESULT_ONLY_DELTA; CURRENT_EVENT_IDS_ONLY; NO_EVENT_INSERT; NO_ODDS_OR_MODEL_MUTATION; NO_STATUS_DOWNGRADE"
   }
 }
