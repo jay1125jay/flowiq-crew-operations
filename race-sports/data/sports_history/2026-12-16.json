@@ -1,0 +1,534 @@
+{
+  "date": "2026-12-16",
+  "time": "11:49:52",
+  "generated_at": "2026-12-16T11:49:52.722229+09:00",
+  "domain": "SPORTS",
+  "source_contract": "CONFIGURED_TOP_TIER_SOURCE_LABELED",
+  "enabled_sports": [
+    "SOCCER",
+    "BASEBALL",
+    "BASKETBALL",
+    "VOLLEYBALL"
+  ],
+  "providers": [
+    {
+      "provider": "SPORTS_SOCCER_ESPN_PUBLIC+KLEAGUE_OFFICIAL",
+      "sport": "SOCCER",
+      "status": "PASS",
+      "requests": 23,
+      "successful_requests": 23,
+      "raw_events": 8,
+      "top_tier_events": 0,
+      "odds_events": 0,
+      "odds_summary_requests": 0,
+      "failures": []
+    },
+    {
+      "provider": "SPORTS_BASEBALL_ESPN_PUBLIC+KBO_OFFICIAL",
+      "sport": "BASEBALL",
+      "status": "PASS",
+      "requests": 3,
+      "successful_requests": 3,
+      "raw_events": 0,
+      "top_tier_events": 0,
+      "odds_events": 0,
+      "odds_summary_requests": 0,
+      "failures": []
+    },
+    {
+      "provider": "SPORTS_BASKETBALL_ESPN_PUBLIC+KBL_OFFICIAL",
+      "sport": "BASKETBALL",
+      "status": "PASS",
+      "requests": 5,
+      "successful_requests": 5,
+      "raw_events": 16,
+      "top_tier_events": 3,
+      "odds_events": 2,
+      "odds_summary_requests": 2,
+      "failures": []
+    },
+    {
+      "provider": "SPORTS_VOLLEYBALL_DAUM_SPORTS_PUBLIC_FALLBACK",
+      "sport": "VOLLEYBALL",
+      "status": "PASS",
+      "requests": 2,
+      "successful_requests": 2,
+      "raw_events": 0,
+      "top_tier_events": 0,
+      "odds_events": 0,
+      "odds_summary_requests": 0,
+      "failures": []
+    },
+    {
+      "provider": "SPORTS_ODDS_MULTIBOOK",
+      "sport": "ALL",
+      "status": "PASS",
+      "plan_mode": "AMATEUR_LEAGUE_AWARE",
+      "events_enriched": 1,
+      "outcomes_enriched": 2,
+      "meta": [
+        {
+          "sport": "SOCCER",
+          "status": "SKIP",
+          "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+          "local_scheduled_competitions": [],
+          "unsupported_on_amateur": [],
+          "league_ids": [],
+          "events": 0
+        },
+        {
+          "sport": "BASEBALL",
+          "status": "SKIP",
+          "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+          "local_scheduled_competitions": [],
+          "unsupported_on_amateur": [],
+          "league_ids": [],
+          "events": 0
+        },
+        {
+          "sport": "BASKETBALL",
+          "status": "PASS",
+          "events": 2,
+          "next_cursor": null,
+          "league_ids": [
+            "NBA"
+          ],
+          "bookmaker_filter": "PLAN_ACCESSIBLE_BOOKMAKERS",
+          "query_mode": "AMATEUR_LEAGUE_AWARE_MAIN_MONEYLINE",
+          "local_scheduled_competitions": [
+            "KBL",
+            "NBA"
+          ],
+          "unsupported_on_amateur": [
+            "KBL"
+          ]
+        },
+        {
+          "sport": "VOLLEYBALL",
+          "status": "SKIP",
+          "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+          "local_scheduled_competitions": [],
+          "unsupported_on_amateur": [],
+          "league_ids": [],
+          "events": 0
+        }
+      ],
+      "errors": [],
+      "updated_at": "2026-12-16T11:50:02.299028+09:00",
+      "status_contract": "PASS_ONLY_WHEN_AT_LEAST_ONE_EVENT_ENRICHED; NO_ELIGIBLE_LEAGUE_AND_NO_MATCH_ARE_NON_ERROR_STATES"
+    }
+  ],
+  "events": [
+    {
+      "id": "SPORTS-BASKETBALL-401910115",
+      "provider_event_id": "401910115",
+      "domain": "SPORTS",
+      "sport": "BASKETBALL",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "NBA",
+      "event_date": "2026-12-16",
+      "start_time": "10:00",
+      "start_label": "10:00",
+      "start_timestamp": 1797382800,
+      "time_known": true,
+      "status": "LIVE",
+      "title": "Cleveland Cavaliers vs San Antonio Spurs",
+      "home": "Cleveland Cavaliers",
+      "away": "San Antonio Spurs",
+      "market_type": "TWO_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Cleveland Cavaliers",
+          "odds": 2.39,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-16T11:49:56.073002+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "클리블랜드 캐벌리어스",
+          "model_p": 0.31544850190935103,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "San Antonio Spurs",
+          "odds": 1.6061,
+          "odds_source": "ESPN_PUBLIC_ODDS",
+          "odds_provider": "DraftKings",
+          "odds_capture_mode": "PRE_GAME_SOURCE_LABELED",
+          "odds_updated_at": "2026-12-16T11:49:56.073002+09:00",
+          "odds_data_state": "FRESH",
+          "name_ko": "샌안토니오 스퍼스",
+          "model_p": 0.684551498090649,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261215",
+      "score": {
+        "home": 72,
+        "away": 69
+      },
+      "odds_source": "ESPN_PUBLIC_ODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "SOURCE_LABELED_MARKET",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910115",
+      "home_ko": "클리블랜드 캐벌리어스",
+      "away_ko": "샌안토니오 스퍼스",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "NBA",
+        "competition_games": 12019,
+        "home_team_games": 803,
+        "away_team_games": 787,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-BASKETBALL-401910116",
+      "provider_event_id": "401910116",
+      "domain": "SPORTS",
+      "sport": "BASKETBALL",
+      "provider": "ESPN_PUBLIC",
+      "provider_kind": "PUBLIC_SCORE_FEED",
+      "competition": "NBA",
+      "event_date": "2026-12-16",
+      "start_time": "13:00",
+      "start_label": "13:00",
+      "start_timestamp": 1797393600,
+      "time_known": true,
+      "status": "SCHEDULED",
+      "title": "Portland Trail Blazers vs Denver Nuggets",
+      "home": "Portland Trail Blazers",
+      "away": "Denver Nuggets",
+      "market_type": "TWO_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "Portland Trail Blazers",
+          "odds": 2.2,
+          "odds_source": "SPORTSGAMEODDS",
+          "odds_provider": "draftkings",
+          "odds_capture_mode": "PRE_GAME_MULTI_BOOK",
+          "odds_updated_at": "2026-12-16T02:49:55.557Z",
+          "odds_data_state": "FRESH",
+          "name_ko": "포틀랜드 트레일블레이저스",
+          "bookmaker_odds": [
+            {
+              "bookmaker": "draftkings",
+              "odds": 2.2,
+              "american_odds": "+120",
+              "updated_at": "2026-12-16T02:49:55.557Z",
+              "deeplink": "https://sportsbook.draftkings.com/event/35189367?outcomes=0ML87672017_1"
+            },
+            {
+              "bookmaker": "fanduel",
+              "odds": 2.1,
+              "american_odds": "+110",
+              "updated_at": "2026-12-16T02:49:45.560Z",
+              "deeplink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633647486&selectionId=237480"
+            },
+            {
+              "bookmaker": "betmgm",
+              "odds": 2.15,
+              "american_odds": "+115",
+              "updated_at": "2026-12-16T02:49:59.419Z",
+              "deeplink": "https://www.nj.betmgm.com/en/sports/events/6:52737?options=6:52737-4988187-8408318"
+            },
+            {
+              "bookmaker": "caesars",
+              "odds": 2.2,
+              "american_odds": "+120",
+              "updated_at": "2026-12-16T02:49:15.000Z",
+              "deeplink": "https://sportsbook.caesars.com/us/nj/bet/betslip?selectionIds=74a93958-83fc-3b58-8dec-85a25d0a4438"
+            },
+            {
+              "bookmaker": "espnbet",
+              "odds": 2.25,
+              "american_odds": "+125",
+              "updated_at": "2026-12-16T02:49:25.000Z",
+              "deeplink": "https://espnbet.app.link/?market_selection_id[0]=2a7e5cc8-a9bc-43aa-88d9-0720d0630584&odds_numerator[0]=2&odds_denominator[0]=1"
+            },
+            {
+              "bookmaker": "bovada",
+              "odds": 2.2,
+              "american_odds": "+120",
+              "updated_at": "2026-12-16T02:49:17.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "unibet",
+              "odds": 2.12,
+              "american_odds": "+112",
+              "updated_at": "2026-12-16T02:49:16.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "pointsbet",
+              "odds": 2.15,
+              "american_odds": "+115",
+              "updated_at": "2026-12-16T02:49:17.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "williamhill",
+              "odds": 2.15,
+              "american_odds": "+115",
+              "updated_at": "2026-12-16T02:48:41.000Z",
+              "deeplink": null
+            }
+          ],
+          "model_p": 0.5575261726036337,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "Denver Nuggets",
+          "odds": 1.7042,
+          "odds_source": "SPORTSGAMEODDS",
+          "odds_provider": "draftkings",
+          "odds_capture_mode": "PRE_GAME_MULTI_BOOK",
+          "odds_updated_at": "2026-12-16T02:49:55.557Z",
+          "odds_data_state": "FRESH",
+          "name_ko": "덴버 너기츠",
+          "bookmaker_odds": [
+            {
+              "bookmaker": "draftkings",
+              "odds": 1.7042,
+              "american_odds": "-142",
+              "updated_at": "2026-12-16T02:49:55.557Z",
+              "deeplink": "https://sportsbook.draftkings.com/event/35189367?outcomes=0ML87672017_3"
+            },
+            {
+              "bookmaker": "fanduel",
+              "odds": 1.7692,
+              "american_odds": "-130",
+              "updated_at": "2026-12-16T02:49:45.560Z",
+              "deeplink": "https://sportsbook.fanduel.com/addToBetslip?marketId=42.633647486&selectionId=237492"
+            },
+            {
+              "bookmaker": "betmgm",
+              "odds": 1.7407,
+              "american_odds": "-135",
+              "updated_at": "2026-12-16T02:49:59.419Z",
+              "deeplink": "https://www.nj.betmgm.com/en/sports/events/6:52737?options=6:52737-4988187-8408319"
+            },
+            {
+              "bookmaker": "caesars",
+              "odds": 1.7092,
+              "american_odds": "-141",
+              "updated_at": "2026-12-16T02:49:15.000Z",
+              "deeplink": "https://sportsbook.caesars.com/us/nj/bet/betslip?selectionIds=882d2371-f8bd-3d43-8651-e06a8d939d22"
+            },
+            {
+              "bookmaker": "espnbet",
+              "odds": 1.6897,
+              "american_odds": "-145",
+              "updated_at": "2026-12-16T02:49:25.000Z",
+              "deeplink": "https://espnbet.app.link/?market_selection_id[0]=41497dac-956c-456e-8a58-32e29a74b9c2&odds_numerator[0]=2&odds_denominator[0]=1"
+            },
+            {
+              "bookmaker": "bovada",
+              "odds": 1.7143,
+              "american_odds": "-140",
+              "updated_at": "2026-12-16T02:49:17.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "unibet",
+              "odds": 1.7519,
+              "american_odds": "-133",
+              "updated_at": "2026-12-16T02:49:16.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "pointsbet",
+              "odds": 1.7407,
+              "american_odds": "-135",
+              "updated_at": "2026-12-16T02:49:17.000Z",
+              "deeplink": null
+            },
+            {
+              "bookmaker": "williamhill",
+              "odds": 1.6993,
+              "american_odds": "-143",
+              "updated_at": "2026-12-16T02:48:41.000Z",
+              "deeplink": null
+            }
+          ],
+          "model_p": 0.4424738273963663,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "CONFIGURED_TOP_TIER_LEAGUE",
+      "data_state": "FRESH",
+      "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261215",
+      "odds_source": "SPORTSGAMEODDS",
+      "odds_provider": "DraftKings",
+      "odds_state": "MULTI_BOOK_SOURCE_LABELED",
+      "odds_data_state": "FRESH",
+      "odds_source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910116",
+      "home_ko": "포틀랜드 트레일블레이저스",
+      "away_ko": "덴버 너기츠",
+      "odds_event_id": "aRJY74u7FYGOKZPlpkG1",
+      "odds_league_id": "NBA",
+      "odds_books": [
+        "betmgm",
+        "bovada",
+        "caesars",
+        "draftkings",
+        "espnbet",
+        "fanduel",
+        "pointsbet",
+        "unibet",
+        "williamhill"
+      ],
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "NBA",
+        "competition_games": 12019,
+        "home_team_games": 785,
+        "away_team_games": 848,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    },
+    {
+      "id": "SPORTS-BASKETBALL-KBL-S49G01N101",
+      "provider_event_id": "S49G01N101",
+      "domain": "SPORTS",
+      "sport": "BASKETBALL",
+      "provider": "KBL_OFFICIAL",
+      "provider_kind": "OFFICIAL_JSON_API",
+      "competition": "KBL",
+      "event_date": "2026-12-16",
+      "start_time": "19:00",
+      "start_label": "19:00",
+      "start_timestamp": 1797415200,
+      "time_known": true,
+      "status": "SCHEDULED",
+      "title": "부산 KCC vs 안양 정관장",
+      "home": "부산 KCC",
+      "away": "안양 정관장",
+      "market_type": "TWO_WAY",
+      "outcomes": [
+        {
+          "key": "HOME",
+          "name": "부산 KCC",
+          "model_p": 0.3858071647200721,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        },
+        {
+          "key": "AWAY",
+          "name": "안양 정관장",
+          "model_p": 0.614192835279928,
+          "model_source": "sports_elo_v0.2",
+          "model_state": "VALIDATED_HOLDOUT"
+        }
+      ],
+      "tier": "TOP",
+      "tier_filter": "KBL_SEASON_GRADE_1",
+      "data_state": "FRESH",
+      "source_url": "https://api.kbl.or.kr/match/list?fromDate=20261216&toDate=20261216&tcodeList=all&seasonGrade=1",
+      "venue": "부산사직체육관",
+      "model_source": "sports_elo_v0.2",
+      "value_enabled": false,
+      "model_history_scope": {
+        "competition": "KBL",
+        "competition_games": 2267,
+        "home_team_games": 144,
+        "away_team_games": 132,
+        "min_competition_games": 50,
+        "min_team_games": 5
+      },
+      "model_validated": true,
+      "model_state": "VALIDATED_HOLDOUT"
+    }
+  ],
+  "integrity": {
+    "policy": "CURRENT_SOURCE_AUTHORITATIVE_NO_PHANTOM_RECOVERY",
+    "hard_failures": [],
+    "stale_events": 0,
+    "sports_multibook_status": "PASS"
+  },
+  "team_name_localization": {
+    "language": "ko",
+    "translated_fields": 4,
+    "missing_team_names": []
+  },
+  "odds_provider": {
+    "provider": "SportsGameOdds",
+    "status": "PASS",
+    "plan_mode": "AMATEUR_LEAGUE_AWARE",
+    "events_enriched": 1,
+    "outcomes_enriched": 2,
+    "meta": [
+      {
+        "sport": "SOCCER",
+        "status": "SKIP",
+        "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+        "local_scheduled_competitions": [],
+        "unsupported_on_amateur": [],
+        "league_ids": [],
+        "events": 0
+      },
+      {
+        "sport": "BASEBALL",
+        "status": "SKIP",
+        "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+        "local_scheduled_competitions": [],
+        "unsupported_on_amateur": [],
+        "league_ids": [],
+        "events": 0
+      },
+      {
+        "sport": "BASKETBALL",
+        "status": "PASS",
+        "events": 2,
+        "next_cursor": null,
+        "league_ids": [
+          "NBA"
+        ],
+        "bookmaker_filter": "PLAN_ACCESSIBLE_BOOKMAKERS",
+        "query_mode": "AMATEUR_LEAGUE_AWARE_MAIN_MONEYLINE",
+        "local_scheduled_competitions": [
+          "KBL",
+          "NBA"
+        ],
+        "unsupported_on_amateur": [
+          "KBL"
+        ]
+      },
+      {
+        "sport": "VOLLEYBALL",
+        "status": "SKIP",
+        "reason": "NO_AMATEUR_SUPPORTED_SCHEDULED_LEAGUE",
+        "local_scheduled_competitions": [],
+        "unsupported_on_amateur": [],
+        "league_ids": [],
+        "events": 0
+      }
+    ],
+    "errors": [],
+    "updated_at": "2026-12-16T11:50:02.299028+09:00",
+    "status_contract": "PASS_ONLY_WHEN_AT_LEAST_ONE_EVENT_ENRICHED; NO_ELIGIBLE_LEAGUE_AND_NO_MATCH_ARE_NON_ERROR_STATES"
+  }
+}
