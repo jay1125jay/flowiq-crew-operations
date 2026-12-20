@@ -1,6 +1,42 @@
 {
   "model": "sports_elo_v0.2",
   "validation": {
+    "SOCCER": {
+      "games": 21794,
+      "holdout_rows": 6539,
+      "walk_forward_rows": 6539,
+      "accuracy": 0.527145,
+      "log_loss": 0.988638,
+      "brier": 0.196389,
+      "uniform_log_loss": 1.098612,
+      "log_loss_edge": 0.109974,
+      "validated": true,
+      "selected_params": {
+        "k": 32.0,
+        "home_adv": 60.0,
+        "scale": 350.0,
+        "shrink": 1.0
+      },
+      "validation_contract": "CHRONOLOGICAL_70_30_HOLDOUT_NO_FUTURE_LEAKAGE"
+    },
+    "BASKETBALL": {
+      "games": 14322,
+      "holdout_rows": 4297,
+      "walk_forward_rows": 4297,
+      "accuracy": 0.64417,
+      "log_loss": 0.630716,
+      "brier": 0.220324,
+      "uniform_log_loss": 0.693147,
+      "log_loss_edge": 0.062431,
+      "validated": true,
+      "selected_params": {
+        "k": 28.0,
+        "home_adv": 50.0,
+        "scale": 430.0,
+        "shrink": 0.8
+      },
+      "validation_contract": "CHRONOLOGICAL_70_30_HOLDOUT_NO_FUTURE_LEAKAGE"
+    },
     "BASEBALL": {
       "games": 29728,
       "holdout_rows": 8919,
@@ -34,42 +70,6 @@
         "home_adv": 20.0,
         "scale": 320.0,
         "shrink": 0.8
-      },
-      "validation_contract": "CHRONOLOGICAL_70_30_HOLDOUT_NO_FUTURE_LEAKAGE"
-    },
-    "BASKETBALL": {
-      "games": 14322,
-      "holdout_rows": 4297,
-      "walk_forward_rows": 4297,
-      "accuracy": 0.64417,
-      "log_loss": 0.630716,
-      "brier": 0.220324,
-      "uniform_log_loss": 0.693147,
-      "log_loss_edge": 0.062431,
-      "validated": true,
-      "selected_params": {
-        "k": 28.0,
-        "home_adv": 50.0,
-        "scale": 430.0,
-        "shrink": 0.8
-      },
-      "validation_contract": "CHRONOLOGICAL_70_30_HOLDOUT_NO_FUTURE_LEAKAGE"
-    },
-    "SOCCER": {
-      "games": 21794,
-      "holdout_rows": 6539,
-      "walk_forward_rows": 6539,
-      "accuracy": 0.527145,
-      "log_loss": 0.988638,
-      "brier": 0.196389,
-      "uniform_log_loss": 1.098612,
-      "log_loss_edge": 0.109974,
-      "validated": true,
-      "selected_params": {
-        "k": 32.0,
-        "home_adv": 60.0,
-        "scale": 350.0,
-        "shrink": 1.0
       },
       "validation_contract": "CHRONOLOGICAL_70_30_HOLDOUT_NO_FUTURE_LEAKAGE"
     }
