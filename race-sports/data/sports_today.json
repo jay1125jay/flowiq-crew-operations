@@ -298,7 +298,7 @@
   "sports_top3": {
     "version": "SPORTS_TOP3_V6_UNBIASED_OOS_CALIBRATED",
     "date": "2026-12-25",
-    "generated_at": "2026-12-25T10:56:25+09:00",
+    "generated_at": "2026-12-25T18:04:13+09:00",
     "selection_state": "HIGH_PRECISION_WITH_CIRCUIT_AND_UNBIASED_OOS_CALIBRATION",
     "policy": "MODEL_TOP_PICK_ONLY; VALIDATED_FRESH_ONLY; BASE_GATES_ARE_FLOORS; UNBIASED_PRE_EVENT_OOS_POOL_CAN_TIGHTEN_NEW_PICKS_ONLY; EXISTING_LOCKED_PICKS_GRANDFATHERED; CIRCUIT_BREAKER; NO_FORCED_FILL",
     "thresholds": {
@@ -363,7 +363,7 @@
     },
     "performance_safety": {
       "version": "SPORTS_TOP3_CIRCUIT_V1",
-      "generated_at": "2026-12-25T10:56:25+09:00",
+      "generated_at": "2026-12-25T18:04:13+09:00",
       "by_sport": {
         "SOCCER": {
           "state": "LEARNING",
@@ -396,8 +396,8 @@
           "cooldown_hours": 24
         },
         "BASKETBALL": {
-          "state": "BLOCK_24H",
-          "allow_new_picks": 0,
+          "state": "PROBATION_ONE_PICK",
+          "allow_new_picks": 1,
           "evaluated": 43,
           "pending": 0,
           "hits": 24,
@@ -431,7 +431,7 @@
     },
     "calibration": {
       "version": "SPORTS_TOP3_CALIBRATION_V2_UNBIASED_OOS_POOL",
-      "generated_at": "2026-12-25T10:56:25+09:00",
+      "generated_at": "2026-12-25T18:04:13+09:00",
       "by_sport": {
         "SOCCER": {
           "state": "HOLD_INSUFFICIENT_COVERAGE",
@@ -459,13 +459,11 @@
         }
       }
     },
-    "rejected_count": 3,
-    "rejected_reason_counts": {
-      "TOP_PROBABILITY_BELOW_PRECISION_GATE": 3
-    },
+    "rejected_count": 0,
+    "rejected_reason_counts": {},
     "performance": {
       "version": "SPORTS_TOP3_PERFORMANCE_V5_PENDING_SOURCE_RECHECK",
-      "updated_at": "2026-12-25T10:56:25+09:00",
+      "updated_at": "2026-12-25T18:04:13+09:00",
       "summary": {
         "overall": {
           "picks": 55,
@@ -847,18 +845,18 @@
     },
     "oos_probability_report": {
       "version": "SPORTS_TOP3_PROBABILITY_REPORT_V1_TRUE_OOS_WILSON95",
-      "generated_at": "2026-12-25T10:56:25+09:00",
+      "generated_at": "2026-12-25T18:04:13+09:00",
       "overall": {
         "observed": 798,
-        "evaluated": 672,
-        "pending": 126,
-        "hits": 382,
-        "misses": 290,
-        "hit_rate": 0.568452,
-        "mean_model_p": 0.605869,
-        "calibration_gap": -0.037416,
-        "wilson95_lower": 0.53072,
-        "wilson95_upper": 0.605406
+        "evaluated": 674,
+        "pending": 124,
+        "hits": 383,
+        "misses": 291,
+        "hit_rate": 0.568249,
+        "mean_model_p": 0.605864,
+        "calibration_gap": -0.037615,
+        "wilson95_lower": 0.530572,
+        "wilson95_upper": 0.605153
       },
       "bins": {
         "UNDER_50": {
@@ -899,15 +897,15 @@
         },
         "60_65": {
           "observed": 106,
-          "evaluated": 94,
-          "pending": 12,
-          "hits": 53,
-          "misses": 41,
-          "hit_rate": 0.56383,
-          "mean_model_p": 0.625835,
-          "calibration_gap": -0.062005,
-          "wilson95_lower": 0.463029,
-          "wilson95_upper": 0.659618
+          "evaluated": 96,
+          "pending": 10,
+          "hits": 54,
+          "misses": 42,
+          "hit_rate": 0.5625,
+          "mean_model_p": 0.625386,
+          "calibration_gap": -0.062886,
+          "wilson95_lower": 0.462759,
+          "wilson95_upper": 0.657432
         },
         "65_70": {
           "observed": 105,
@@ -1150,15 +1148,15 @@
         "BASKETBALL": {
           "overall": {
             "observed": 442,
-            "evaluated": 432,
-            "pending": 10,
-            "hits": 253,
-            "misses": 179,
-            "hit_rate": 0.585648,
-            "mean_model_p": 0.650837,
-            "calibration_gap": -0.065189,
-            "wilson95_lower": 0.53864,
-            "wilson95_upper": 0.631147
+            "evaluated": 434,
+            "pending": 8,
+            "hits": 254,
+            "misses": 180,
+            "hit_rate": 0.585253,
+            "mean_model_p": 0.650623,
+            "calibration_gap": -0.065369,
+            "wilson95_lower": 0.538351,
+            "wilson95_upper": 0.63066
           },
           "bins": {
             "UNDER_50": {
@@ -1199,15 +1197,15 @@
             },
             "60_65": {
               "observed": 77,
-              "evaluated": 74,
-              "pending": 3,
-              "hits": 38,
-              "misses": 36,
-              "hit_rate": 0.513514,
-              "mean_model_p": 0.626757,
-              "calibration_gap": -0.113244,
-              "wilson95_lower": 0.401811,
-              "wilson95_upper": 0.623882
+              "evaluated": 76,
+              "pending": 1,
+              "hits": 39,
+              "misses": 37,
+              "hit_rate": 0.513158,
+              "mean_model_p": 0.626165,
+              "calibration_gap": -0.113007,
+              "wilson95_lower": 0.402887,
+              "wilson95_upper": 0.622163
             },
             "65_70": {
               "observed": 77,
@@ -1355,8 +1353,7 @@
         "state": "READABLE"
       },
       "policy": "TRUE_OOS_FIRST_PRE_EVENT_PREDICTIONS_ONLY; FINAL_RESULTS_ONLY; NO_TOP3_SELECTION_FILTER; FIXED_PROBABILITY_BINS; WILSON_95_INTERVAL; NO_THRESHOLD_AUTO_MUTATION"
-    },
-    "snapshot_preserved_at": "2026-12-25T17:16:33.406609+09:00"
+    }
   },
   "team_name_localization": {
     "language": "ko",
