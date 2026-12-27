@@ -1,6 +1,24 @@
 {
   "model": "sports_elo_v0.2",
   "validation": {
+    "BASKETBALL": {
+      "games": 14390,
+      "holdout_rows": 4317,
+      "walk_forward_rows": 4317,
+      "accuracy": 0.643734,
+      "log_loss": 0.631641,
+      "brier": 0.220748,
+      "uniform_log_loss": 0.693147,
+      "log_loss_edge": 0.061506,
+      "validated": true,
+      "selected_params": {
+        "k": 28.0,
+        "home_adv": 50.0,
+        "scale": 430.0,
+        "shrink": 0.8
+      },
+      "validation_contract": "CHRONOLOGICAL_70_30_HOLDOUT_NO_FUTURE_LEAKAGE"
+    },
     "BASEBALL": {
       "games": 29728,
       "holdout_rows": 8919,
@@ -16,24 +34,6 @@
         "home_adv": 30.0,
         "scale": 350.0,
         "shrink": 0.6
-      },
-      "validation_contract": "CHRONOLOGICAL_70_30_HOLDOUT_NO_FUTURE_LEAKAGE"
-    },
-    "SOCCER": {
-      "games": 21817,
-      "holdout_rows": 6546,
-      "walk_forward_rows": 6546,
-      "accuracy": 0.527803,
-      "log_loss": 0.988162,
-      "brier": 0.196277,
-      "uniform_log_loss": 1.098612,
-      "log_loss_edge": 0.11045,
-      "validated": true,
-      "selected_params": {
-        "k": 32.0,
-        "home_adv": 60.0,
-        "scale": 350.0,
-        "shrink": 1.0
       },
       "validation_contract": "CHRONOLOGICAL_70_30_HOLDOUT_NO_FUTURE_LEAKAGE"
     },
@@ -55,33 +55,33 @@
       },
       "validation_contract": "CHRONOLOGICAL_70_30_HOLDOUT_NO_FUTURE_LEAKAGE"
     },
-    "BASKETBALL": {
-      "games": 14379,
-      "holdout_rows": 4314,
-      "walk_forward_rows": 4314,
-      "accuracy": 0.643718,
-      "log_loss": 0.631219,
-      "brier": 0.22056,
-      "uniform_log_loss": 0.693147,
-      "log_loss_edge": 0.061928,
+    "SOCCER": {
+      "games": 21824,
+      "holdout_rows": 6548,
+      "walk_forward_rows": 6548,
+      "accuracy": 0.527795,
+      "log_loss": 0.988099,
+      "brier": 0.196264,
+      "uniform_log_loss": 1.098612,
+      "log_loss_edge": 0.110513,
       "validated": true,
       "selected_params": {
-        "k": 28.0,
-        "home_adv": 50.0,
-        "scale": 430.0,
-        "shrink": 0.8
+        "k": 32.0,
+        "home_adv": 60.0,
+        "scale": 350.0,
+        "shrink": 1.0
       },
       "validation_contract": "CHRONOLOGICAL_70_30_HOLDOUT_NO_FUTURE_LEAKAGE"
     }
   },
-  "history_events": 67780,
-  "training_cutoff_exclusive": "2026-12-27",
+  "history_events": 67798,
+  "training_cutoff_exclusive": "2026-12-28",
   "same_day_results_excluded": true,
   "competition_history": {
     "BASEBALL::KBO": 5531,
     "BASEBALL::MLB": 24197,
-    "BASKETBALL::KBL": 2283,
-    "BASKETBALL::NBA": 12096,
+    "BASKETBALL::KBL": 2286,
+    "BASKETBALL::NBA": 12104,
     "SOCCER::AFC Asian Cup": 102,
     "SOCCER::AFC Champions League Elite": 936,
     "SOCCER::AFC Champions League Two": 405,
@@ -90,7 +90,7 @@
     "SOCCER::K League 1": 228,
     "SOCCER::LaLiga": 3398,
     "SOCCER::Ligue 1": 3032,
-    "SOCCER::Premier League": 3332,
+    "SOCCER::Premier League": 3339,
     "SOCCER::Serie A": 3365,
     "SOCCER::UEFA Champions League": 1441,
     "SOCCER::UEFA Nations League": 735,
