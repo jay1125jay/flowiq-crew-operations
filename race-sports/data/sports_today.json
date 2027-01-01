@@ -1190,7 +1190,7 @@
   "sports_top3": {
     "version": "SPORTS_TOP3_V6_UNBIASED_OOS_CALIBRATED",
     "date": "2027-01-02",
-    "generated_at": "2027-01-02T03:18:52+09:00",
+    "generated_at": "2027-01-02T07:18:49+09:00",
     "selection_state": "HIGH_PRECISION_WITH_CIRCUIT_AND_UNBIASED_OOS_CALIBRATION",
     "policy": "MODEL_TOP_PICK_ONLY; VALIDATED_FRESH_ONLY; BASE_GATES_ARE_FLOORS; UNBIASED_PRE_EVENT_OOS_POOL_CAN_TIGHTEN_NEW_PICKS_ONLY; EXISTING_LOCKED_PICKS_GRANDFATHERED; CIRCUIT_BREAKER; NO_FORCED_FILL",
     "thresholds": {
@@ -1247,13 +1247,58 @@
         }
       ],
       "BASEBALL": [],
-      "BASKETBALL": [],
+      "BASKETBALL": [
+        {
+          "event_id": "SPORTS-BASKETBALL-401910240",
+          "sport": "BASKETBALL",
+          "competition": "NBA",
+          "event_date": "2027-01-02",
+          "start_time": "11:30",
+          "start_label": "11:30",
+          "start_timestamp": 1798857000,
+          "title": "Utah Jazz vs Boston Celtics",
+          "home": "Utah Jazz",
+          "away": "Boston Celtics",
+          "home_ko": "유타 재즈",
+          "away_ko": "보스턴 셀틱스",
+          "pick_key": "AWAY",
+          "pick_name": "보스턴 셀틱스",
+          "pick_basis": "MODEL_HIGH_CONFIDENCE",
+          "selection_type": "HIT_RATE",
+          "model_p": 0.79417185,
+          "odds": 1.3236,
+          "market_p": 0.72559914,
+          "edge": 0.06857271,
+          "ev": 0.05116586,
+          "odds_provider": "Draft Kings",
+          "history": {
+            "competition_games": 12144,
+            "home_team_games": 795,
+            "away_team_games": 880
+          },
+          "selection_score": 65.247,
+          "confidence": "HIGH_PRECISION",
+          "status": "SCHEDULED",
+          "locked_at": "2027-01-02T07:18:49+09:00",
+          "rank": 1,
+          "current_state": "FRESH",
+          "result": null,
+          "precision_gate": {
+            "top_p": 0.79417185,
+            "margin": 0.5883437,
+            "min_top_p": 0.7,
+            "min_margin": 0.2,
+            "threshold_source": "BASE_HEURISTIC_FLOOR"
+          },
+          "performance_safety_state": "PROBATION_ONE_PICK"
+        }
+      ],
       "VOLLEYBALL": []
     },
     "counts": {
       "SOCCER": 1,
       "BASEBALL": 0,
-      "BASKETBALL": 0,
+      "BASKETBALL": 1,
       "VOLLEYBALL": 0
     },
     "precision_thresholds": {
@@ -1300,7 +1345,7 @@
     },
     "performance_safety": {
       "version": "SPORTS_TOP3_CIRCUIT_V1",
-      "generated_at": "2027-01-02T03:18:52+09:00",
+      "generated_at": "2027-01-02T07:18:49+09:00",
       "by_sport": {
         "SOCCER": {
           "state": "LEARNING",
@@ -1368,7 +1413,7 @@
     },
     "calibration": {
       "version": "SPORTS_TOP3_CALIBRATION_V2_UNBIASED_OOS_POOL",
-      "generated_at": "2027-01-02T03:18:52+09:00",
+      "generated_at": "2027-01-02T07:18:49+09:00",
       "by_sport": {
         "SOCCER": {
           "state": "HOLD_INSUFFICIENT_COVERAGE",
@@ -1396,27 +1441,27 @@
         }
       }
     },
-    "rejected_count": 5,
+    "rejected_count": 4,
     "rejected_reason_counts": {
       "TOP_PROBABILITY_BELOW_PRECISION_GATE": 2,
-      "NOT_MODEL_TOP_PICK": 3
+      "NOT_MODEL_TOP_PICK": 2
     },
     "performance": {
       "version": "SPORTS_TOP3_PERFORMANCE_V5_PENDING_SOURCE_RECHECK",
-      "updated_at": "2027-01-02T03:18:52+09:00",
+      "updated_at": "2027-01-02T07:18:49+09:00",
       "summary": {
         "overall": {
-          "picks": 58,
+          "picks": 59,
           "evaluated": 57,
-          "pending": 1,
+          "pending": 2,
           "hits": 32,
           "misses": 25,
           "hit_rate": 0.561404,
           "paper_roi": {
             "stake_per_pick_krw": 100000,
-            "odds_locked_picks": 28,
+            "odds_locked_picks": 29,
             "settled": 27,
-            "pending": 1,
+            "pending": 2,
             "excluded_no_locked_odds": 2,
             "total_staked_krw": 2700000,
             "total_return_krw": 2402380,
@@ -1464,17 +1509,17 @@
             }
           },
           "BASKETBALL": {
-            "picks": 45,
+            "picks": 46,
             "evaluated": 45,
-            "pending": 0,
+            "pending": 1,
             "hits": 25,
             "misses": 20,
             "hit_rate": 0.555556,
             "paper_roi": {
               "stake_per_pick_krw": 100000,
-              "odds_locked_picks": 21,
+              "odds_locked_picks": 22,
               "settled": 21,
-              "pending": 0,
+              "pending": 1,
               "excluded_no_locked_odds": 2,
               "total_staked_krw": 2100000,
               "total_return_krw": 1842620,
@@ -1528,6 +1573,25 @@
         }
       },
       "recent": [
+        {
+          "event_id": "SPORTS-BASKETBALL-401910240",
+          "date": "2027-01-02",
+          "sport": "BASKETBALL",
+          "competition": "NBA",
+          "title": "Utah Jazz vs Boston Celtics",
+          "pick_key": "AWAY",
+          "pick_name": "보스턴 셀틱스",
+          "model_p": 0.79417185,
+          "locked_odds": 1.3236,
+          "locked_odds_provider": "Draft Kings",
+          "resolution_state": "PENDING_RESULT",
+          "virtual_bet": {
+            "state": "PENDING_RESULT",
+            "stake_krw": 100000,
+            "locked_decimal_odds": 1.3236,
+            "odds_provider": "Draft Kings"
+          }
+        },
         {
           "event_id": "SPORTS-SOCCER-401875042",
           "date": "2027-01-02",
@@ -1720,42 +1784,12 @@
             "profit_krw": -100000,
             "settled_at": "2026-12-10T04:22:51+09:00"
           }
-        },
-        {
-          "event_id": "SPORTS-SOCCER-401875029",
-          "date": "2026-12-06",
-          "sport": "SOCCER",
-          "competition": "Serie A",
-          "title": "Lazio vs Atalanta",
-          "pick_key": "HOME",
-          "pick_name": "라치오",
-          "model_p": 0.59430244,
-          "locked_odds": 2.0,
-          "locked_odds_provider": "DraftKings",
-          "resolution_state": "RESOLVED_FROM_HISTORY",
-          "evaluation": {
-            "winner_key": "DRAW",
-            "hit": false,
-            "evaluated_at": "2026-12-07T06:33:39+09:00",
-            "source": "ESPN_EVENT_SUMMARY_RECHECK",
-            "source_snapshot_date": "2026-12-07"
-          },
-          "virtual_bet": {
-            "state": "SETTLED",
-            "stake_krw": 100000,
-            "locked_decimal_odds": 2.0,
-            "odds_provider": "DraftKings",
-            "hit": false,
-            "return_krw": 0,
-            "profit_krw": -100000,
-            "settled_at": "2026-12-07T06:33:39+09:00"
-          }
         }
       ],
       "carryover": {
         "resolved_from_history": 0,
         "conflicts": 0,
-        "pending_within_window": 1,
+        "pending_within_window": 2,
         "unresolved_after_window": 0,
         "window_days": 3
       },
@@ -1774,18 +1808,18 @@
     },
     "oos_probability_report": {
       "version": "SPORTS_TOP3_PROBABILITY_REPORT_V1_TRUE_OOS_WILSON95",
-      "generated_at": "2027-01-02T03:18:52+09:00",
+      "generated_at": "2027-01-02T07:18:49+09:00",
       "overall": {
         "observed": 885,
-        "evaluated": 746,
-        "pending": 139,
-        "hits": 436,
+        "evaluated": 747,
+        "pending": 138,
+        "hits": 437,
         "misses": 310,
-        "hit_rate": 0.58445,
-        "mean_model_p": 0.606708,
-        "calibration_gap": -0.022258,
-        "wilson95_lower": 0.548742,
-        "wilson95_upper": 0.619294
+        "hit_rate": 0.585007,
+        "mean_model_p": 0.606635,
+        "calibration_gap": -0.021629,
+        "wilson95_lower": 0.549326,
+        "wilson95_upper": 0.619818
       },
       "bins": {
         "UNDER_50": {
@@ -1814,15 +1848,15 @@
         },
         "55_60": {
           "observed": 154,
-          "evaluated": 134,
-          "pending": 20,
-          "hits": 69,
+          "evaluated": 135,
+          "pending": 19,
+          "hits": 70,
           "misses": 65,
-          "hit_rate": 0.514925,
-          "mean_model_p": 0.571273,
-          "calibration_gap": -0.056348,
-          "wilson95_lower": 0.431076,
-          "wilson95_upper": 0.597943
+          "hit_rate": 0.518519,
+          "mean_model_p": 0.571134,
+          "calibration_gap": -0.052615,
+          "wilson95_lower": 0.434893,
+          "wilson95_upper": 0.601119
         },
         "60_65": {
           "observed": 122,
@@ -1877,15 +1911,15 @@
         "SOCCER": {
           "overall": {
             "observed": 350,
-            "evaluated": 233,
-            "pending": 117,
-            "hits": 123,
+            "evaluated": 234,
+            "pending": 116,
+            "hits": 124,
             "misses": 110,
-            "hit_rate": 0.527897,
-            "mean_model_p": 0.522212,
-            "calibration_gap": 0.005685,
-            "wilson95_lower": 0.463864,
-            "wilson95_upper": 0.591025
+            "hit_rate": 0.529915,
+            "mean_model_p": 0.522341,
+            "calibration_gap": 0.007573,
+            "wilson95_lower": 0.465999,
+            "wilson95_upper": 0.592863
           },
           "bins": {
             "UNDER_50": {
@@ -1914,15 +1948,15 @@
             },
             "55_60": {
               "observed": 49,
-              "evaluated": 32,
-              "pending": 17,
-              "hits": 13,
+              "evaluated": 33,
+              "pending": 16,
+              "hits": 14,
               "misses": 19,
-              "hit_rate": 0.40625,
-              "mean_model_p": 0.569972,
-              "calibration_gap": -0.163722,
-              "wilson95_lower": 0.255196,
-              "wilson95_upper": 0.5774
+              "hit_rate": 0.424242,
+              "mean_model_p": 0.56944,
+              "calibration_gap": -0.145197,
+              "wilson95_lower": 0.272356,
+              "wilson95_upper": 0.591927
             },
             "60_65": {
               "observed": 30,
@@ -2282,8 +2316,7 @@
         "state": "READABLE"
       },
       "policy": "TRUE_OOS_FIRST_PRE_EVENT_PREDICTIONS_ONLY; FINAL_RESULTS_ONLY; NO_TOP3_SELECTION_FILTER; FIXED_PROBABILITY_BINS; WILSON_95_INTERVAL; NO_THRESHOLD_AUTO_MUTATION"
-    },
-    "snapshot_preserved_at": "2027-01-02T07:12:21.900440+09:00"
+    }
   },
   "team_name_localization": {
     "language": "ko",
