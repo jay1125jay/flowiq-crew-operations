@@ -1304,7 +1304,7 @@
   "sports_top3": {
     "version": "SPORTS_TOP3_V6_UNBIASED_OOS_CALIBRATED",
     "date": "2027-01-02",
-    "generated_at": "2027-01-02T19:56:34+09:00",
+    "generated_at": "2027-01-03T02:29:56+09:00",
     "selection_state": "HIGH_PRECISION_WITH_CIRCUIT_AND_UNBIASED_OOS_CALIBRATION",
     "policy": "MODEL_TOP_PICK_ONLY; VALIDATED_FRESH_ONLY; BASE_GATES_ARE_FLOORS; UNBIASED_PRE_EVENT_OOS_POOL_CAN_TIGHTEN_NEW_PICKS_ONLY; EXISTING_LOCKED_PICKS_GRANDFATHERED; CIRCUIT_BREAKER; NO_FORCED_FILL",
     "thresholds": {
@@ -1345,11 +1345,23 @@
           },
           "selection_score": 78.244,
           "confidence": "HIGH_PRECISION",
-          "status": "SCHEDULED",
+          "status": "FINAL",
           "locked_at": "2027-01-02T01:11:35+09:00",
           "rank": 1,
           "current_state": "FRESH",
-          "result": null,
+          "result": {
+            "official": false,
+            "status": "CONFIRMED",
+            "home_score": 2,
+            "away_score": 1,
+            "winner_key": "HOME",
+            "source": "ESPN_PUBLIC",
+            "updated_at": "2027-01-03T01:48:03.517118+09:00"
+          },
+          "evaluation": {
+            "winner_key": "HOME",
+            "hit": true
+          },
           "precision_gate": {
             "top_p": 0.58560464,
             "margin": 0.36913045,
@@ -1471,21 +1483,21 @@
     },
     "performance_safety": {
       "version": "SPORTS_TOP3_CIRCUIT_V1",
-      "generated_at": "2027-01-02T19:56:34+09:00",
+      "generated_at": "2027-01-03T02:29:56+09:00",
       "by_sport": {
         "SOCCER": {
           "state": "LEARNING",
           "allow_new_picks": 3,
-          "evaluated": 12,
-          "pending": 1,
-          "hits": 7,
-          "hit_rate": 0.583333,
-          "wilson95_lower": 0.319507,
-          "wilson95_upper": 0.806743,
-          "recent_n": 12,
-          "recent_hit_rate": 0.583333,
+          "evaluated": 13,
+          "pending": 0,
+          "hits": 8,
+          "hit_rate": 0.615385,
+          "wilson95_lower": 0.355225,
+          "wilson95_upper": 0.822906,
+          "recent_n": 13,
+          "recent_hit_rate": 0.615385,
           "evidence": [],
-          "latest_evaluated_at": "2026-12-14T08:51:43+09:00",
+          "latest_evaluated_at": "2027-01-03T02:29:55+09:00",
           "cooldown_hours": 24
         },
         "BASEBALL": {
@@ -1517,7 +1529,7 @@
           "evidence": [
             "WILSON95_UPPER_BELOW_TARGET"
           ],
-          "latest_evaluated_at": "2027-01-02T19:56:34+09:00",
+          "latest_evaluated_at": "2027-01-03T02:29:55+09:00",
           "cooldown_hours": 24
         },
         "VOLLEYBALL": {
@@ -1539,7 +1551,7 @@
     },
     "calibration": {
       "version": "SPORTS_TOP3_CALIBRATION_V2_UNBIASED_OOS_POOL",
-      "generated_at": "2027-01-02T19:56:34+09:00",
+      "generated_at": "2027-01-03T02:29:56+09:00",
       "by_sport": {
         "SOCCER": {
           "state": "HOLD_INSUFFICIENT_COVERAGE",
@@ -1567,13 +1579,11 @@
         }
       }
     },
-    "rejected_count": 2,
-    "rejected_reason_counts": {
-      "TOP_PROBABILITY_BELOW_PRECISION_GATE": 2
-    },
+    "rejected_count": 0,
+    "rejected_reason_counts": {},
     "performance": {
       "version": "SPORTS_TOP3_PERFORMANCE_V5_PENDING_SOURCE_RECHECK",
-      "updated_at": "2027-01-03T01:48:06+09:00",
+      "updated_at": "2027-01-03T02:29:56+09:00",
       "summary": {
         "overall": {
           "picks": 59,
@@ -1713,7 +1723,7 @@
           "evaluation": {
             "winner_key": "AWAY",
             "hit": true,
-            "evaluated_at": "2027-01-03T01:48:06+09:00",
+            "evaluated_at": "2027-01-03T02:29:56+09:00",
             "source": "LOCKED_BOARD",
             "source_snapshot_date": "2027-01-02"
           },
@@ -1725,7 +1735,7 @@
             "hit": true,
             "return_krw": 132360,
             "profit_krw": 32360,
-            "settled_at": "2027-01-03T01:48:06+09:00"
+            "settled_at": "2027-01-03T02:29:56+09:00"
           }
         },
         {
@@ -1739,12 +1749,12 @@
           "model_p": 0.58560464,
           "locked_odds": 2.2,
           "locked_odds_provider": "DraftKings",
-          "resolution_state": "RESOLVED_CURRENT",
+          "resolution_state": "RESOLVED_BOARD",
           "evaluation": {
             "winner_key": "HOME",
             "hit": true,
-            "evaluated_at": "2027-01-03T01:48:06+09:00",
-            "source": "CURRENT_SNAPSHOT",
+            "evaluated_at": "2027-01-03T02:29:56+09:00",
+            "source": "LOCKED_BOARD",
             "source_snapshot_date": "2027-01-02"
           },
           "virtual_bet": {
@@ -1755,7 +1765,7 @@
             "hit": true,
             "return_krw": 220000,
             "profit_krw": 120000,
-            "settled_at": "2027-01-03T01:48:06+09:00"
+            "settled_at": "2027-01-03T02:29:56+09:00"
           }
         },
         {
@@ -1955,7 +1965,7 @@
     },
     "oos_probability_report": {
       "version": "SPORTS_TOP3_PROBABILITY_REPORT_V1_TRUE_OOS_WILSON95",
-      "generated_at": "2027-01-03T01:48:06+09:00",
+      "generated_at": "2027-01-03T02:29:56+09:00",
       "overall": {
         "observed": 885,
         "evaluated": 760,
