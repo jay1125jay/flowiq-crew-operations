@@ -773,7 +773,7 @@
       "start_label": "14:00",
       "start_timestamp": 1798866000,
       "time_known": true,
-      "status": "LIVE",
+      "status": "FINAL",
       "title": "대구 한국가스공사 vs 수원 KT",
       "home": "대구 한국가스공사",
       "away": "수원 KT",
@@ -799,10 +799,6 @@
       "data_state": "FRESH",
       "source_url": "https://api.kbl.or.kr/match/list?fromDate=20270102&toDate=20270102&tcodeList=all&seasonGrade=1",
       "venue": "대구체육관",
-      "score": {
-        "home": 77,
-        "away": 74
-      },
       "model_source": "sports_elo_v0.2",
       "value_enabled": false,
       "model_history_scope": {
@@ -814,7 +810,16 @@
         "min_team_games": 5
       },
       "model_validated": true,
-      "model_state": "VALIDATED_HOLDOUT"
+      "model_state": "VALIDATED_HOLDOUT",
+      "result": {
+        "official": true,
+        "status": "CONFIRMED",
+        "home_score": 84,
+        "away_score": 82,
+        "winner_key": "HOME",
+        "source": "KBL_OFFICIAL",
+        "updated_at": "2027-01-02T18:54:16.525645+09:00"
+      }
     },
     {
       "id": "SPORTS-SOCCER-401875057",
@@ -1511,25 +1516,25 @@
     },
     "performance": {
       "version": "SPORTS_TOP3_PERFORMANCE_V5_PENDING_SOURCE_RECHECK",
-      "updated_at": "2027-01-02T12:46:15+09:00",
+      "updated_at": "2027-01-02T18:54:18+09:00",
       "summary": {
         "overall": {
           "picks": 59,
-          "evaluated": 57,
-          "pending": 2,
-          "hits": 32,
+          "evaluated": 58,
+          "pending": 1,
+          "hits": 33,
           "misses": 25,
-          "hit_rate": 0.561404,
+          "hit_rate": 0.568966,
           "paper_roi": {
             "stake_per_pick_krw": 100000,
             "odds_locked_picks": 29,
-            "settled": 27,
-            "pending": 2,
+            "settled": 28,
+            "pending": 1,
             "excluded_no_locked_odds": 2,
-            "total_staked_krw": 2700000,
-            "total_return_krw": 2402380,
-            "net_profit_krw": -297620,
-            "roi": -0.11023
+            "total_staked_krw": 2800000,
+            "total_return_krw": 2534740,
+            "net_profit_krw": -265260,
+            "roi": -0.094736
           }
         },
         "by_sport": {
@@ -1573,21 +1578,21 @@
           },
           "BASKETBALL": {
             "picks": 46,
-            "evaluated": 45,
-            "pending": 1,
-            "hits": 25,
+            "evaluated": 46,
+            "pending": 0,
+            "hits": 26,
             "misses": 20,
-            "hit_rate": 0.555556,
+            "hit_rate": 0.565217,
             "paper_roi": {
               "stake_per_pick_krw": 100000,
               "odds_locked_picks": 22,
-              "settled": 21,
-              "pending": 1,
+              "settled": 22,
+              "pending": 0,
               "excluded_no_locked_odds": 2,
-              "total_staked_krw": 2100000,
-              "total_return_krw": 1842620,
-              "net_profit_krw": -257380,
-              "roi": -0.122562
+              "total_staked_krw": 2200000,
+              "total_return_krw": 1974980,
+              "net_profit_krw": -225020,
+              "roi": -0.102282
             }
           },
           "VOLLEYBALL": {
@@ -1624,9 +1629,9 @@
         },
         "BASKETBALL": {
           "state": "TIGHTEN_REVIEW",
-          "evaluated": 45,
-          "hits": 25,
-          "hit_rate": 0.555556,
+          "evaluated": 46,
+          "hits": 26,
+          "hit_rate": 0.565217,
           "target_hit_rate": 0.7
         },
         "VOLLEYBALL": {
@@ -1647,12 +1652,23 @@
           "model_p": 0.79417185,
           "locked_odds": 1.3236,
           "locked_odds_provider": "Draft Kings",
-          "resolution_state": "PENDING_RESULT",
+          "resolution_state": "RESOLVED_CURRENT",
+          "evaluation": {
+            "winner_key": "AWAY",
+            "hit": true,
+            "evaluated_at": "2027-01-02T18:54:18+09:00",
+            "source": "CURRENT_SNAPSHOT",
+            "source_snapshot_date": "2027-01-02"
+          },
           "virtual_bet": {
-            "state": "PENDING_RESULT",
+            "state": "SETTLED",
             "stake_krw": 100000,
             "locked_decimal_odds": 1.3236,
-            "odds_provider": "Draft Kings"
+            "odds_provider": "Draft Kings",
+            "hit": true,
+            "return_krw": 132360,
+            "profit_krw": 32360,
+            "settled_at": "2027-01-02T18:54:18+09:00"
           }
         },
         {
@@ -1852,7 +1868,7 @@
       "carryover": {
         "resolved_from_history": 0,
         "conflicts": 0,
-        "pending_within_window": 2,
+        "pending_within_window": 1,
         "unresolved_after_window": 0,
         "window_days": 3
       },
@@ -1871,18 +1887,18 @@
     },
     "oos_probability_report": {
       "version": "SPORTS_TOP3_PROBABILITY_REPORT_V1_TRUE_OOS_WILSON95",
-      "generated_at": "2027-01-02T12:46:15+09:00",
+      "generated_at": "2027-01-02T18:54:18+09:00",
       "overall": {
         "observed": 885,
-        "evaluated": 750,
-        "pending": 135,
-        "hits": 440,
-        "misses": 310,
-        "hit_rate": 0.586667,
-        "mean_model_p": 0.607005,
-        "calibration_gap": -0.020338,
-        "wilson95_lower": 0.55107,
-        "wilson95_upper": 0.62138
+        "evaluated": 755,
+        "pending": 130,
+        "hits": 444,
+        "misses": 311,
+        "hit_rate": 0.588079,
+        "mean_model_p": 0.607471,
+        "calibration_gap": -0.019391,
+        "wilson95_lower": 0.552612,
+        "wilson95_upper": 0.622655
       },
       "bins": {
         "UNDER_50": {
@@ -1911,27 +1927,27 @@
         },
         "55_60": {
           "observed": 154,
-          "evaluated": 135,
-          "pending": 19,
-          "hits": 70,
+          "evaluated": 136,
+          "pending": 18,
+          "hits": 71,
           "misses": 65,
-          "hit_rate": 0.518519,
-          "mean_model_p": 0.571134,
-          "calibration_gap": -0.052615,
-          "wilson95_lower": 0.434893,
-          "wilson95_upper": 0.601119
+          "hit_rate": 0.522059,
+          "mean_model_p": 0.571275,
+          "calibration_gap": -0.049216,
+          "wilson95_lower": 0.438661,
+          "wilson95_upper": 0.604245
         },
         "60_65": {
           "observed": 122,
-          "evaluated": 109,
-          "pending": 13,
-          "hits": 64,
-          "misses": 45,
-          "hit_rate": 0.587156,
-          "mean_model_p": 0.625328,
-          "calibration_gap": -0.038172,
-          "wilson95_lower": 0.493299,
-          "wilson95_upper": 0.675079
+          "evaluated": 111,
+          "pending": 11,
+          "hits": 65,
+          "misses": 46,
+          "hit_rate": 0.585586,
+          "mean_model_p": 0.625408,
+          "calibration_gap": -0.039822,
+          "wilson95_lower": 0.49258,
+          "wilson95_upper": 0.672865
         },
         "65_70": {
           "observed": 118,
@@ -1947,27 +1963,27 @@
         },
         "70_75": {
           "observed": 74,
-          "evaluated": 67,
-          "pending": 7,
-          "hits": 46,
+          "evaluated": 68,
+          "pending": 6,
+          "hits": 47,
           "misses": 21,
-          "hit_rate": 0.686567,
-          "mean_model_p": 0.721391,
-          "calibration_gap": -0.034824,
-          "wilson95_lower": 0.567954,
-          "wilson95_upper": 0.784947
+          "hit_rate": 0.691176,
+          "mean_model_p": 0.721702,
+          "calibration_gap": -0.030526,
+          "wilson95_lower": 0.573632,
+          "wilson95_upper": 0.788276
         },
         "75_PLUS": {
           "observed": 98,
-          "evaluated": 96,
-          "pending": 2,
-          "hits": 75,
+          "evaluated": 97,
+          "pending": 1,
+          "hits": 76,
           "misses": 21,
-          "hit_rate": 0.78125,
-          "mean_model_p": 0.792867,
-          "calibration_gap": -0.011617,
-          "wilson95_lower": 0.688621,
-          "wilson95_upper": 0.852237
+          "hit_rate": 0.783505,
+          "mean_model_p": 0.79288,
+          "calibration_gap": -0.009375,
+          "wilson95_lower": 0.691598,
+          "wilson95_upper": 0.853812
         }
       },
       "by_sport": {
@@ -2174,15 +2190,15 @@
         "BASKETBALL": {
           "overall": {
             "observed": 513,
-            "evaluated": 499,
-            "pending": 14,
-            "hits": 303,
-            "misses": 196,
-            "hit_rate": 0.607214,
-            "mean_model_p": 0.649135,
-            "calibration_gap": -0.041921,
-            "wilson95_lower": 0.563702,
-            "wilson95_upper": 0.649089
+            "evaluated": 504,
+            "pending": 9,
+            "hits": 307,
+            "misses": 197,
+            "hit_rate": 0.609127,
+            "mean_model_p": 0.649415,
+            "calibration_gap": -0.040288,
+            "wilson95_lower": 0.565855,
+            "wilson95_upper": 0.650748
           },
           "bins": {
             "UNDER_50": {
@@ -2211,27 +2227,27 @@
             },
             "55_60": {
               "observed": 99,
-              "evaluated": 96,
-              "pending": 3,
-              "hits": 51,
+              "evaluated": 97,
+              "pending": 2,
+              "hits": 52,
               "misses": 45,
-              "hit_rate": 0.53125,
-              "mean_model_p": 0.57177,
-              "calibration_gap": -0.04052,
-              "wilson95_lower": 0.432156,
-              "wilson95_upper": 0.627939
+              "hit_rate": 0.536082,
+              "mean_model_p": 0.571961,
+              "calibration_gap": -0.035879,
+              "wilson95_lower": 0.437364,
+              "wilson95_upper": 0.632052
             },
             "60_65": {
               "observed": 92,
-              "evaluated": 88,
-              "pending": 4,
-              "hits": 48,
-              "misses": 40,
-              "hit_rate": 0.545455,
-              "mean_model_p": 0.625938,
-              "calibration_gap": -0.080483,
-              "wilson95_lower": 0.441701,
-              "wilson95_upper": 0.645406
+              "evaluated": 90,
+              "pending": 2,
+              "hits": 49,
+              "misses": 41,
+              "hit_rate": 0.544444,
+              "mean_model_p": 0.626022,
+              "calibration_gap": -0.081578,
+              "wilson95_lower": 0.441846,
+              "wilson95_upper": 0.643404
             },
             "65_70": {
               "observed": 90,
@@ -2247,27 +2263,27 @@
             },
             "70_75": {
               "observed": 60,
-              "evaluated": 59,
-              "pending": 1,
-              "hits": 38,
+              "evaluated": 60,
+              "pending": 0,
+              "hits": 39,
               "misses": 21,
-              "hit_rate": 0.644068,
-              "mean_model_p": 0.720934,
-              "calibration_gap": -0.076867,
-              "wilson95_lower": 0.516555,
-              "wilson95_upper": 0.753967
+              "hit_rate": 0.65,
+              "mean_model_p": 0.721295,
+              "calibration_gap": -0.071295,
+              "wilson95_lower": 0.523626,
+              "wilson95_upper": 0.758322
             },
             "75_PLUS": {
               "observed": 89,
-              "evaluated": 88,
-              "pending": 1,
-              "hits": 70,
+              "evaluated": 89,
+              "pending": 0,
+              "hits": 71,
               "misses": 18,
-              "hit_rate": 0.795455,
-              "mean_model_p": 0.793672,
-              "calibration_gap": 0.001782,
-              "wilson95_lower": 0.69968,
-              "wilson95_upper": 0.866513
+              "hit_rate": 0.797753,
+              "mean_model_p": 0.793678,
+              "calibration_gap": 0.004075,
+              "wilson95_lower": 0.702803,
+              "wilson95_upper": 0.868062
             }
           }
         },
@@ -2444,5 +2460,23 @@
     "errors": [],
     "updated_at": "2027-01-02T16:02:02.683361+09:00",
     "status_contract": "PASS_ONLY_WHEN_AT_LEAST_ONE_EVENT_ENRICHED; NO_ELIGIBLE_LEAGUE_AND_NO_MATCH_ARE_NON_ERROR_STATES"
+  },
+  "fast_results": {
+    "version": "SPORTS_FAST_RESULTS_V1_RESULT_ONLY",
+    "updated_at": "2027-01-02T18:54:15+09:00",
+    "polled_sports": [
+      "BASKETBALL"
+    ],
+    "field_changes": 3,
+    "providers": [
+      {
+        "sport": "BASKETBALL",
+        "status": "PASS",
+        "matched": 1,
+        "field_changes": 3,
+        "provider": "ESPN_PUBLIC+KBL_OFFICIAL"
+      }
+    ],
+    "policy": "RESULT_ONLY_DELTA; CURRENT_EVENT_IDS_ONLY; NO_EVENT_INSERT; NO_ODDS_OR_MODEL_MUTATION; NO_STATUS_DOWNGRADE"
   }
 }
